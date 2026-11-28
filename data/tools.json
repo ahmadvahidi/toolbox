@@ -17,7 +17,7 @@
         "cuda",
         "windows"
       ],
-      "stars": 3994,
+      "stars": 3996,
       "forks": 521,
       "license": "NOASSERTION",
       "pushed": "2026-11-28",
@@ -38,7 +38,7 @@
         "comfyui",
         "weights-licence"
       ],
-      "stars": 98,
+      "stars": 100,
       "forks": 6,
       "license": "Apache-2.0",
       "pushed": "2026-11-24",
@@ -80,7 +80,7 @@
         "vm",
         "tiny11"
       ],
-      "stars": 22634,
+      "stars": 22635,
       "forks": 1710,
       "license": "none",
       "pushed": "2026-10-30",
@@ -123,7 +123,7 @@
         "cloudflare",
         "product-idea"
       ],
-      "stars": 2323,
+      "stars": 2325,
       "forks": 517,
       "license": "MIT",
       "pushed": "2026-11-27",
@@ -211,8 +211,8 @@
         "mcp",
         "harness"
       ],
-      "stars": 312248,
-      "forks": 45876,
+      "stars": 312276,
+      "forks": 45874,
       "license": "MIT",
       "pushed": "2026-11-23",
       "archived": false
@@ -265,7 +265,7 @@
         "thumbnails",
         "gpu"
       ],
-      "stars": 3319,
+      "stars": 3318,
       "forks": 322,
       "license": "MIT",
       "pushed": "2026-09-24",
@@ -281,7 +281,7 @@
       "tags": [
         "animation"
       ],
-      "stars": 7857,
+      "stars": 7859,
       "forks": 759,
       "license": "MIT",
       "pushed": "2026-11-28",
@@ -297,7 +297,7 @@
       "tags": [
         "animation"
       ],
-      "stars": 2105,
+      "stars": 2106,
       "forks": 184,
       "license": "Apache-2.0",
       "pushed": "2026-11-05",
@@ -314,7 +314,7 @@
         "animation",
         "design"
       ],
-      "stars": 1596,
+      "stars": 1597,
       "forks": 329,
       "license": "NOASSERTION",
       "pushed": "2026-11-05",
@@ -330,7 +330,7 @@
       "tags": [
         "desktop"
       ],
-      "stars": 4964,
+      "stars": 4971,
       "forks": 405,
       "license": "GPL-3.0",
       "pushed": "2026-11-28",
@@ -428,8 +428,8 @@
         "llm",
         "local"
       ],
-      "stars": 136477,
-      "forks": 26202,
+      "stars": 136478,
+      "forks": 26204,
       "license": "MIT",
       "pushed": "2026-11-28",
       "archived": false,
@@ -481,8 +481,8 @@
         "audio",
         "gpu"
       ],
-      "stars": 119664,
-      "forks": 13365,
+      "stars": 119684,
+      "forks": 13366,
       "license": "AGPL-3.0",
       "pushed": "2026-11-28",
       "archived": false
@@ -497,7 +497,7 @@
       "tags": [
         "business"
       ],
-      "stars": 50458,
+      "stars": 50456,
       "forks": 15787,
       "license": "MIT",
       "pushed": "2026-11-13",
@@ -513,7 +513,7 @@
       "tags": [
         "productivity"
       ],
-      "stars": 79704,
+      "stars": 79703,
       "forks": 6394,
       "license": "AGPL-3.0",
       "pushed": "2026-11-15",
@@ -529,8 +529,8 @@
       "tags": [
         "productivity"
       ],
-      "stars": 63311,
-      "forks": 6564,
+      "stars": 63312,
+      "forks": 6562,
       "license": "AGPL-3.0",
       "pushed": "2026-11-27",
       "archived": false
@@ -545,8 +545,8 @@
       "tags": [
         "business"
       ],
-      "stars": 40721,
-      "forks": 9916,
+      "stars": 40723,
+      "forks": 9917,
       "license": "NOASSERTION",
       "pushed": "2026-11-28",
       "archived": false
@@ -561,7 +561,7 @@
       "tags": [
         "video"
       ],
-      "stars": 25729,
+      "stars": 25730,
       "forks": 2458,
       "license": "NOASSERTION",
       "pushed": "2026-11-27",
@@ -578,7 +578,7 @@
         "dev"
       ],
       "stars": 22471,
-      "forks": 2856,
+      "forks": 2857,
       "license": "NOASSERTION",
       "pushed": "2026-11-24",
       "archived": false
@@ -687,7 +687,7 @@
         "agents",
         "research"
       ],
-      "stars": 8147,
+      "stars": 8145,
       "forks": 951,
       "license": "MIT",
       "pushed": "2026-11-12",
@@ -749,7 +749,7 @@
         "templates",
         "content"
       ],
-      "stars": 146018,
+      "stars": 146019,
       "forks": 21510,
       "license": "Apache-2.0",
       "pushed": "2026-11-28",
@@ -794,7 +794,7 @@
         "video",
         "crop"
       ],
-      "stars": 6612,
+      "stars": 6613,
       "forks": 1222,
       "license": "MIT",
       "pushed": "2026-11-24",
@@ -823,7 +823,7 @@
         "product",
         "video-format"
       ],
-      "stars": 10874,
+      "stars": 10879,
       "forks": 2010,
       "license": "MIT",
       "pushed": "2026-10-03",
@@ -845,7 +845,7 @@
         "rust",
         "censorship"
       ],
-      "stars": 290,
+      "stars": 291,
       "forks": 16,
       "license": "NOASSERTION",
       "pushed": "2026-11-28",
@@ -867,7 +867,7 @@
         "quantization",
         "video-subject"
       ],
-      "stars": 10952,
+      "stars": 10953,
       "forks": 1664,
       "license": "Apache-2.0",
       "pushed": "2026-11-28",
@@ -889,7 +889,7 @@
         "mcp",
         "writing"
       ],
-      "stars": 178754,
+      "stars": 178758,
       "forks": 22772,
       "license": "NOASSERTION",
       "pushed": "2026-11-28",
@@ -909,8 +909,8 @@
         "cpu",
         "no-gpu"
       ],
-      "stars": 53833,
-      "forks": 6515,
+      "stars": 53837,
+      "forks": 6516,
       "license": "Apache-2.0",
       "pushed": "2026-11-28",
       "archived": false
@@ -922,7 +922,7 @@
       "what": "94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, plus an MCP route from blockout to engine export.",
       "verdict": "use",
       "verdict_note": "2026-11-17: shipped the 40 s tool-promo built from this repo - ALGORHYTHM youtube NuwRsp-nPRw, Instagram 18159702259524741. Facts re-verified on api.github.com (4,097 stars, MIT, 94 skills, last push 2026-11-06). Blender is not installed here, so the piece is a format-and-facts review, not a hands-on test.",
-      "stars": 5287,
+      "stars": 5289,
       "license": "MIT",
       "pushed": "2026-11-06",
       "tags": [
@@ -943,7 +943,7 @@
       "what": "Topic or keyword in, finished 9:16 video out: LLM script -> footage search keywords -> stock clips -> subtitles -> BGM -> render. WebUI plus HTTP API; provider-agnostic (many LLM keys, Pexels/Pixabay/Coverr or local material for footage).",
       "verdict": "consider",
       "verdict_note": "Checked 2026-11-18 by cloning it (341 MB, 359 py files, deps: moviepy 2.2.1, streamlit, faster-whisper, edge-tts, openai). Verified on api.github.com: 144,268 stars, MIT, created 2024-03-11, pushed 2026-11-18, not archived. NOT adopted as our engine, and the reason is measured, not aesthetic: it produces stock-footage explainers, and our channel's own retention data says the format that holds viewers is a made-up-looking claim proven by motion (35 s clip 53 % retention, 1038 views), not a stock-clip montage. Volume was never our bottleneck - topic consistency and retention were. It needs one free key we do not have (Pexels/Pixabay) OR video_source='local' with our own clips. Its 29 bundled mp3 beds under resource/songs are NOT usable: the repo is MIT for CODE, the audio provenance is unstated, so lifting them into monetised videos is a copyright risk. BEST POSITION: content. It is a strong dev-lane story (144k stars, one-keyword-to-video) and the cards for that short are built at team/formats/demo-moneyprinter/.",
-      "stars": 146128,
+      "stars": 146142,
       "license": "MIT",
       "pushed": "2026-11-28",
       "tags": [
@@ -955,7 +955,7 @@
       ],
       "status": "carded",
       "date": "2026-11-18",
-      "forks": 23562,
+      "forks": 23563,
       "archived": false
     },
     {
@@ -1068,9 +1068,9 @@
       "name": "video-shotcraft",
       "repo": "kingselyjoe/video-shotcraft-dsh",
       "what": "Agent skill for cinematic product/launch videos: 152 shot recipe cards, 209 motion-style previews, 149 SFX + 5 BGM, and a Remotion 4 template; DeepSeek Harness / Claude Code / Codex skill format, Apache-2.0",
-      "verdict": "consider",
-      "why": "Ran it here 2026-11-28, not read from the reel: shallow clone 95 MB, one commit ('Initial DeepSeek Harness release', 2026-08-19, author kingselyjoe), 179 stars / 20 forks, no releases, no issues. Claims counted from the tree, not the badge: references/shots holds 153 .md = 152 shot cards + ATTRIBUTION (exact), assets/audio/sfx 149 mp3 + bgm 5 = 154 (exact), gallery/api/library.json stats says cardCount 152 / styleCount 209 with 209 style objects (exact). Template works on this CPU-only box: cd template && npm install (315 MB) then npx remotion still ... AiflPromo --frame=90 -> a finished 1920x1080 product-UI frame, and a 90-frame render took 7 s at 960x540 / 10 s at 1920x1080 with concurrency 4 = ~9 fps, i.e. a 60 s promo in ~3.5 min here. Remotion pulled chrome-headless-shell 92 MB itself. The gap: the gallery is half-dead - .gitignore line 8 is 'gallery/media/*.mp4', so 0 of the 209 preview clips shipped (only 64 posters), and gallery/source/ (152 md copies) is absent too; the browse-the-styles path the README sells needs a rebuild of the media. Cards are written in Chinese with English labels (README has EN/CN/JA), so the recipe text needs translating before a writer can use it. Why consider and not use: nothing of our pipeline calls it - our shorts are Manim/canvas and the long-form is chart-driven; the value here is the storyboard vocabulary (152 timed shot recipes with energy/intention fields) plus a Remotion path that is fast enough on this box, and that only becomes real when a promo is built with it.",
-      "status": "tested",
+      "verdict": "use",
+      "why": "Ran it and shipped with it 2026-11-28, not just read from the reel. Claims counted from the tree, not the badge: references/shots 153 .md = 152 shot cards + ATTRIBUTION (exact), assets/audio/sfx 149 mp3 + bgm 5 = 154 (exact), gallery/api/library.json stats cardCount 152 / styleCount 209, 209 style objects (exact). SHIPPED WITH IT: a 48.6 s 1080x1920 trailer for ALGORHYTHM built from the template's own components (DigitRoll odometer, kinetic type, its 149 SFX library), with our edge-tts VO and our numpy music bed — template/out/algo-final.mp4, review verdict ok, motion gate MOTION_OK median 8.07, -14.6 LUFS. Render cost on this CPU-only box: 1450 frames at 1080x1920 in ~8 min, a 90-frame 1920x1080 test in 10 s (~9 fps); Remotion pulls its own chrome-headless-shell (92 MB). What it cost us in know-how is now written down in workspace/video-shotcraft/LOCAL-NOTES.md: a dark minimal type design FAILS our motion gate (median 0.93) even with drifting grids, particles and 9% push, and film grain only reached 2.4; the fix was a full-frame low-frequency feTurbulence plasma layer with a per-frame seed = 8.1. Gaps: .gitignore ignores gallery/media/*.mp4 so 0 of the 209 preview clips ship (64 posters only) and gallery/source/ is absent — the gallery the README sells needs its media rebuilt; the 152 cards are written in Chinese. Repo has one commit (2026-08-19), no releases, 179 stars.",
+      "status": "used",
       "date": "2026-11-28",
       "tags": [
         "video",
@@ -1080,7 +1080,7 @@
         "intake"
       ],
       "stars": 179,
-      "forks": 20,
+      "forks": 21,
       "license": "Apache-2.0",
       "pushed": "2026-08-18",
       "archived": false

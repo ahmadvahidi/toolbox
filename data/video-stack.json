@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-11",
+ "updated": "2026-11-28",
  "note": "Every project we can make a video with, what it is good for, and the exact command. Pick by job, then mix: one clip is rarely the video.",
  "items": [
   {
@@ -210,6 +210,19 @@
    "cost": "CPU only; 6 tok/s on i5-10500T; 42 GB disk for the assets",
    "status": "in use",
    "shipped": "ALGORHYTHM 2026-11-11 · https://youtube.com/shorts/0YF6DU4SJsk (EN) · DOPEAK cut ready in edge0-video/out/edge0-de.mp4"
+  },
+  {
+   "id": "video-shotcraft",
+   "name": "video-shotcraft (Remotion product promos)",
+   "kind": "engine",
+   "repo": "kingselyjoe/video-shotcraft-dsh",
+   "license": "Apache-2.0",
+   "path": "/opt/data/workspace/video-shotcraft",
+   "makes": "kinetic-type product/brand promos at 1920x1080 or 1080x1920 (odometer numbers, camera moves, beat-synced cuts) from 152 shot recipe cards; ships its own 149-clip SFX library",
+   "when": "a promo, trailer or brand card needs real motion-design typography rather than chart animation",
+   "cmd": "cd /opt/data/workspace/video-shotcraft/template && npx remotion render src/index.ts AlgoTrailer out/x.mp4 --concurrency=4",
+   "cost": "CPU only. 90 frames 1080p = 10 s; 1450 frames 1080x1920 = ~8 min. npm install 315 MB once, chrome-headless-shell 92 MB auto.",
+   "status": "in use"
   }
  ],
  "mix_recipes": [
@@ -252,6 +265,11 @@
    "job": "Character motion B-roll (no footage)",
    "use": "MotionBricks CPU port generates a 40-frame skeleton walk from a T-pose + goal pose, render_clip.py draws it, mb_broll.py crops and loops it to 1080x1920, ffmpeg adds the cards",
    "example": "motionbricks/out/mb_walk_loop_vertical.mp4 — 4 s, 1080x1920, root travels 2.81 m, 0.80 ms/frame"
+  },
+  {
+   "job": "Brand trailer / channel identity card (vertical)",
+   "use": "Remotion composition for the type and number scenes, our edge-tts VO split one clip per scene, our numpy pad (bg_music.py variant 3) as the bed, the repo's own SFX library pinned to scene changes, then loudnorm to -14 LUFS",
+   "example": "video-shotcraft/template/out/algo-final.mp4 — 48.6 s, 1080x1920, 6 scenes + brand card, motion gate 8.07"
   }
  ]
 }
