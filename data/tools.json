@@ -211,7 +211,7 @@
         "mcp",
         "harness"
       ],
-      "stars": 312166,
+      "stars": 312167,
       "forks": 45867,
       "license": "MIT",
       "pushed": "2026-11-23",
@@ -513,7 +513,7 @@
       "tags": [
         "productivity"
       ],
-      "stars": 79698,
+      "stars": 79699,
       "forks": 6394,
       "license": "AGPL-3.0",
       "pushed": "2026-11-15",
@@ -987,7 +987,7 @@
       "what": "Streams MoE experts from SSD so models far larger than RAM/VRAM run on ordinary machines. Built on llama.cpp, standard GGUF, browser chat + OpenAI-compatible API. Runs DeepSeek-V4.1-Flash-1017 (763B total), Muse-Spark-Open (816B), Qwen3.6-35B-A3B, Gemma4 E4B.",
       "verdict": "watch",
       "verdict_note": "Checked 2026-11-19 after Ahmad's reel (@reporadarai, README-scroll format). api.github.com: 1,235 stars, Apache-2.0, created 2026-10-22, pushed 2026-11-19 - alive and shipping. It is a DIRECT competitor to colibri (which we already shipped a short about) and benchmarks itself against it. Every published hardware row is a GPU box or an M5 Max: RTX 5060 Ti 8+16 GB, RTX 5090 32+32 GB, DGX Spark 128 GB, MacBook 48-128 GB. Our box is 6 cores / 7 GB / no GPU, below every row, so the 164.5 tok/s headline is not reachable here and the 763B model is out of reach by an order of magnitude. BEST POSITION: content, not our stack - 'two engines, one SSD' head-to-head against colibri is a genuinely strong ALGORHYTHM short, and we have first-hand numbers for one side of that comparison.",
-      "stars": 1178,
+      "stars": 1179,
       "license": "Apache-2.0",
       "pushed": "2026-11-28",
       "tags": [
