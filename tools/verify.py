@@ -158,14 +158,17 @@ def main():
     print(f"{len(data['tools'])} entries, checked {data['checked']}")
 
     if a.push:
-        if not changed and subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode == 0:
-            print("nothing to push")
-            return 0
+        # Commit whatever the day left in the tree (daily-use records, new job scripts),
+        # not only the star refresh, then always push: an unpushed commit is not a backup.
         subprocess.run(["git", "add", "-A"], cwd=ROOT, check=True)
-        subprocess.run(["git", "-c", "user.name=toolbox-bot",
-                        "-c", "user.email=bot@dopeak.dev",
-                        "commit", "-qm", f"refresh: {data['checked']} ({len(changed)} changes)"],
-                       cwd=ROOT, check=True)
+        if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode != 0:
+            subprocess.run(["git", "-c", "user.name=toolbox-bot",
+                            "-c", "user.email=bot@dopeak.dev",
+                            "commit", "-qm", f"refresh: {data['checked']} ({len(changed)} changes)"],
+                           cwd=ROOT, check=True)
+            print("committed")
+        else:
+            print("nothing new to commit")
         tok = token()
         url = f"https://x-access-token:{tok}@github.com/ahmadvahidi/toolbox.git"
         r = subprocess.run(["git", "push", "-q", url, "HEAD:main"], cwd=ROOT)
