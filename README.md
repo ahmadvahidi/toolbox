@@ -92,3 +92,10 @@ Append an object to `data/tools.json`:
 
 `repo` may be omitted for things that are not on GitHub (a model on Hugging Face, a claim from a
 reel). `why` is the part that matters: the verdict without a reason rots into folklore.
+
+## Intake rule (standing order)
+
+Everything Ahmad forwards that touches our work gets **run, documented here with evidence, used for
+a real output, and scheduled** — the same day. A repo stored and never used counts as a debt, not an
+asset. Tools: `tools/intake_repo.py <owner/name> --verdict use|watch|park --commit` and
+`tools/intake_backlog.py --limit 10 --commit` for the old backlog.
