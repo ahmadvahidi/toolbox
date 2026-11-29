@@ -943,7 +943,7 @@
       "what": "Topic or keyword in, finished 9:16 video out: LLM script -> footage search keywords -> stock clips -> subtitles -> BGM -> render. WebUI plus HTTP API; provider-agnostic (many LLM keys, Pexels/Pixabay/Coverr or local material for footage).",
       "verdict": "consider",
       "verdict_note": "Checked 2026-11-18 by cloning it (341 MB, 359 py files, deps: moviepy 2.2.1, streamlit, faster-whisper, edge-tts, openai). Verified on api.github.com: 144,268 stars, MIT, created 2024-03-11, pushed 2026-11-18, not archived. NOT adopted as our engine, and the reason is measured, not aesthetic: it produces stock-footage explainers, and our channel's own retention data says the format that holds viewers is a made-up-looking claim proven by motion (35 s clip 53 % retention, 1038 views), not a stock-clip montage. Volume was never our bottleneck - topic consistency and retention were. It needs one free key we do not have (Pexels/Pixabay) OR video_source='local' with our own clips. Its 29 bundled mp3 beds under resource/songs are NOT usable: the repo is MIT for CODE, the audio provenance is unstated, so lifting them into monetised videos is a copyright risk. BEST POSITION: content. It is a strong dev-lane story (144k stars, one-keyword-to-video) and the cards for that short are built at team/formats/demo-moneyprinter/.",
-      "stars": 146548,
+      "stars": 146549,
       "license": "MIT",
       "pushed": "2026-11-29",
       "tags": [
@@ -1105,6 +1105,29 @@
       "forks": 12,
       "license": "MIT",
       "pushed": "2026-11-17",
+      "archived": false
+    },
+    {
+      "name": "spritefusion-sprite-normals",
+      "repo": "Hugo-Dz/spritefusion-sprite-normals",
+      "what": "Rust CLI + WASM library that generates normal maps from a pixel-art sprite, sprite sheet or GIF/APNG, keeping pixel resolution and transparency, so 2D art reacts to dynamic lighting (2.5D games, lit pixel inserts)",
+      "verdict": "use",
+      "why": "Built and run here 2026-11-29, not read from the reel. rustup minimal -> cargo 1.100.1 / rustc 1.100.1; `cargo build --release --locked` finished in 16.2 s giving one 1.5 MB binary with no runtime dependencies. Runs as documented: a 1080x1920 diorama frame (ep01 f00575.png) went in and a 391 KB normal PNG came out; on a 32x32 RGBA sprite the output is 32x32 RGBA with alpha extrema 0-255, so resolution and transparency pass through untouched. Honest limit found by running: on a full scene render with no alpha the map is edge-derived and nearly flat across broad surfaces (sign, canopy, counter all sit at the same blue-violet), which is the intended behaviour for sprites but not a substitute for real normals - feed it per-sprite art or a sheet with --frame-size WxH. Wired: tools/jobs/sprite_normals.py emits the normal map plus a relit 3-panel comparison and is registered as the 'sprite-normals' job in tools/toolbox_daily_use.py. First artefact: out/normals-2026-11-29.jpg (1920x1137, original | normal | relit). Repo is young (one author, MIT, 871 stars, pushed 2026-10-20); the hosted tool and an MCP endpoint exist at spritefusion.com if the local build is unwanted.",
+      "status": "used",
+      "date": "2026-11-29",
+      "tags": [
+        "pixel-art",
+        "normal-map",
+        "lighting",
+        "rust",
+        "intake",
+        "diorama"
+      ],
+      "artifact": "/opt/data/workspace/toolbox-repo/out/normals-2026-11-29.jpg",
+      "stars": 871,
+      "forks": 69,
+      "license": "MIT",
+      "pushed": "2026-10-20",
       "archived": false
     }
   ]
