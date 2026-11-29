@@ -26,5 +26,18 @@
   ],
   "rc": 0,
   "out": "/opt/data/workspace/toolbox-repo/out/blender-2026-11-28.png"
+ },
+ {
+  "date": "2026-11-29",
+  "tool": "blender-skills",
+  "what": "one vertical 720x1280 Cycles render from a real bpy scene (hero prop, 3-point light)",
+  "cmd": [
+   "/opt/data/skills/.venv/bin/python",
+   "/opt/data/workspace/toolbox-repo/tools/jobs/blender_skills.py",
+   "--out",
+   "/opt/data/workspace/toolbox-repo/out/blender-2026-11-29.png"
+  ],
+  "rc": 0,
+  "out": "/opt/data/workspace/toolbox-repo/out/blender-2026-11-29.png"
  }
 ]
