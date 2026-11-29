@@ -51,6 +51,15 @@ JOBS = {
                         "explainer video", "youtube thumbnail"],
         "save": os.path.join(ROOT, "data", "notes", "prompts-{date}.md"),
     },
+    "pixelart-gaussiansplat": {
+        "what": "one vertical 1080x1920 pixel-art plate (48 frames, nearest 2x) from a coded 3D scene",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "pixelart_plate.py"),
+                "--scene", "{scene}", "--out", os.path.join(ROOT, "out", "pixelart-{date}.mp4")],
+        # only the scenes the repo generates itself: hello/lighthouse/shrine/caravan.
+        # the converted Kervan models (minotaur, toad, vulture, hyena, dragon shield) are
+        # outside the MIT licence and must not end up in an published artifact.
+        "scene_cycle": ["hello", "lighthouse"],
+    },
 }
 
 
