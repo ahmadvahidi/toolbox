@@ -26,6 +26,12 @@ PY_SKILLS = "/opt/data/skills/.venv/bin/python"
 
 # tool name -> concrete, verifiable unit of work on this box
 JOBS = {
+    "sprite-normals": {
+        "what": "one normal map + relit comparison panel from the newest diorama frame",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "sprite_normals.py"),
+                "--out", os.path.join(ROOT, "out", "normals-{date}.jpg")],
+        "topic_cycle": ["diorama-frame"],
+    },
     "blender-skills": {
         "what": "one vertical 720x1280 Cycles render from a real bpy scene (hero prop, 3-point light)",
         "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "blender_skills.py"),
