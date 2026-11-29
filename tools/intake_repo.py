@@ -21,6 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / "index.md"
+DATA = ROOT / "data" / "tools.json"
 VERDICTS = {"use", "consider", "watch", "park", "skip", "dead"}
 
 
@@ -66,6 +67,40 @@ def main() -> int:
     if repo.lower() in text.lower():
         print(f"already documented: {repo}")
         return 0
+
+    # data/tools.json is the source of truth: tools/verify.py regenerates index.md and README
+    # from it, so a line appended to index.md alone is deleted by the next refresh.
+    if DATA.exists():
+        data = json.loads(DATA.read_text(encoding="utf-8"))
+        tools = data.setdefault("tools", [])
+        if any(t.get("repo", "").lower() == repo.lower() for t in tools):
+            print(f"already documented: {repo}")
+            return 0
+        tools.append({
+            "name": repo.split("/")[-1],
+            "repo": repo,
+            "what": note if a.note else (d.get("description") or "").strip()[:220],
+            "verdict": a.verdict,
+            "why": note,
+            "status": "used" if a.verdict == "use" else "checked",
+            "date": date.today().isoformat(),
+            "tags": ["intake"],
+            "stars": d.get("stargazers_count"),
+            "forks": d.get("forks_count"),
+            "license": lic if lic != "no licence" else None,
+            "pushed": (d.get("pushed_at") or "")[:10] or None,
+            "archived": bool(d.get("archived")),
+        })
+        DATA.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(f"added to data/tools.json: {repo} ({a.verdict}) — run tools/verify.py to regenerate index.md")
+        if a.commit:
+            subprocess.run(["git", "-C", str(ROOT), "add", "data/tools.json"], check=True)
+            subprocess.run(["git", "-C", str(ROOT), "-c", "user.name=Gabimaru",
+                            "-c", "user.email=gabimaru@dopeak.local", "commit",
+                            "-qm", f"intake {repo} ({a.verdict})"], check=True)
+            print("committed")
+        return 0
+
     INDEX.write_text(text.rstrip("\n") + "\n" + line + "\n", encoding="utf-8")
     print("added:", line[:160])
 
