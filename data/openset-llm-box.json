@@ -1,0 +1,51 @@
+{
+  "tool": "openset-llm",
+  "repo": "opensetlabs/openset-llm",
+  "release": "v0.3.4",
+  "engine_commit": "e3de71522",
+  "date": "2026-11-30",
+  "box": {
+    "cpu": "AMD EPYC-Milan",
+    "vcpu": 6,
+    "flags": ["avx", "avx2", "fma", "f16c"],
+    "avx512": false,
+    "mem_total_kb": 8043404,
+    "mem_available_kb_at_start": 4500000,
+    "swap_kb": 0,
+    "root": false,
+    "install_check": "AVX2, no AVX-512: the 256-bit kernels (0.7x of the AVX-512 path's plain decoding speed on an Ice Lake server with AVX-512 disabled)"
+  },
+  "model": {
+    "repo": "prism-ml/Ternary-Bonsai-2-27B-gguf",
+    "file": "Ternary-Bonsai-2-27B-PTQ1_0.gguf",
+    "bytes": 5946648928,
+    "sha256": "53107f530aa52eb00912263ab1ee29bd199261c87cd7b4ad4ca1318c1fe33ee3",
+    "hf_linked_etag_match": true
+  },
+  "attempts": [
+    {"cfg": "serve --ctx 2048 --threads 6", "result": "SIGKILL (OOM) at ~14s in load_model", "peak_stage": "llama threadpool init"},
+    {"cfg": "serve --ctx 512 --threads 4 --no-resume", "result": "SIGKILL (OOM) at ~14s in load_model", "peak_stage": "llama threadpool init"}
+  ],
+  "cgroup": {"memory_max": "max", "oom_kill": 2},
+  "engine_sanity_run": {
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M (491,400,032 B)",
+    "threads": 6,
+    "ctx": 2048,
+    "prompt_tokens": 55,
+    "prompt_per_second": 242.44,
+    "predicted_tokens": 80,
+    "predicted_per_second": 83.32,
+    "total_ms": 1175.03
+  },
+  "vendor_claims_read": {
+    "decode_tok_s_avx512_8vcpu_8gb": "17-19.7",
+    "ik_llama_cpp_ratio": "4.2-4.33x",
+    "prismml_fork_ratio": "5.9-6.10x",
+    "gsm8k_40": "39/40",
+    "coding_pass_at_1_160": "0.831",
+    "avx2_only_decode_tok_s": "6.1-7.7 (0.7x of AVX-512 path, Ice Lake with AVX-512 disabled)",
+    "server_resident_set_gb": 7.0
+  },
+  "verdict": "watch",
+  "gate": "needs ~7 GB of RAM free for the server; this container has 4.3 GB free of 8.0 GB (agent stack uses 3.5 GB), no swap"
+}
