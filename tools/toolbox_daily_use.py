@@ -44,6 +44,11 @@ JOBS = {
                 "--out", f"{KIT}/out/{{date}}-{{scene}}.png"],
         "scene_cycle": True,
     },
+    "Pocket TTS": {
+        "what": "one German narration line spoken by the local 100M CPU model (mp3 + measured duration/RTF)",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "pocket_tts.py"),
+                "--out-dir", os.path.join(ROOT, "out")],
+    },
     "llama.cpp": {
         "what": "local-model sanity run (prompt -> answer) proving the stack still answers",
         "cmd": None,
@@ -130,9 +135,18 @@ def main():
         return 0
     r = subprocess.run(cmd, capture_output=True, text=True)
     print(r.stdout.strip()[-600:] or r.stderr.strip()[-600:])
+    out_path = cmd[-1] if cmd else None
+    # jobs may print a JSON evidence line; trust its artefact path over the last argv token
+    for line in reversed(r.stdout.strip().splitlines()):
+        try:
+            j = json.loads(line)
+        except ValueError:
+            continue
+        if isinstance(j, dict) and j.get("out"):
+            out_path = j["out"]
+            break
     rec = {"date": today.isoformat(), "tool": name, "what": job["what"],
-           "cmd": cmd, "rc": r.returncode,
-           "out": cmd[-1] if cmd else None}
+           "cmd": cmd, "rc": r.returncode, "out": out_path}
     if job.get("save") and r.returncode == 0:
         # the run only counts if it leaves something readable behind
         path = job["save"].replace("{date}", today.isoformat()).replace("{topic}", topic)
