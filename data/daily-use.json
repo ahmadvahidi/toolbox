@@ -52,5 +52,35 @@
   ],
   "rc": 0,
   "out": "/opt/data/workspace/toolbox-repo/out/pockettts-2026-11-30.mp3"
+ },
+ {
+  "date": "2026-12-01",
+  "tool": "Animation Handbook",
+  "what": "one clean 1080x1920 plate from one zero-dependency handbook effect (real browser render)",
+  "cmd": [
+   "/opt/data/skills/.venv/bin/python",
+   "/opt/data/workspace/animation-handbook-kit/effect_plate.py",
+   "topographic-lines",
+   "--still",
+   "--out",
+   "/opt/data/workspace/toolbox-repo/out/handbook-2026-12-01-topographic-lines.png"
+  ],
+  "rc": 1,
+  "out": "/opt/data/workspace/toolbox-repo/out/handbook-2026-12-01-topographic-lines.png"
+ },
+ {
+  "date": "2026-12-01",
+  "tool": "Animation Handbook",
+  "what": "one clean 1080x1920 plate from one zero-dependency handbook effect (real browser render)",
+  "cmd": [
+   "/opt/data/skills/.venv/bin/python",
+   "/opt/data/workspace/animation-handbook-kit/effect_plate.py",
+   "topographic-lines",
+   "--still",
+   "--out",
+   "/opt/data/workspace/toolbox-repo/out/handbook-2026-12-01-topographic-lines.png"
+  ],
+  "rc": 0,
+  "out": "/opt/data/workspace/toolbox-repo/out/handbook-2026-12-01-topographic-lines.png"
  }
 ]

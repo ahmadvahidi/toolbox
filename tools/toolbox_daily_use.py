@@ -44,6 +44,17 @@ JOBS = {
                 "--out", f"{KIT}/out/{{date}}-{{scene}}.png"],
         "scene_cycle": True,
     },
+    "Animation Handbook": {
+        "what": "one clean 1080x1920 plate from one zero-dependency handbook effect (real browser render)",
+        "cmd": [PY_SKILLS, "/opt/data/workspace/animation-handbook-kit/effect_plate.py",
+                "{effect}", "--still", "--out",
+                os.path.join(ROOT, "out", "handbook-{date}-{effect}.png")],
+        # only effects that survive the plate crop (stage fills the frame, no furniture)
+        "effect_cycle": ["aurora", "fire-effect", "particle-constellation", "plasma",
+                         "flow-field", "starfield", "mesh-gradient", "topographic-lines",
+                         "volumetric-smoke", "liquid-glass", "gpgpu-particle-system",
+                         "webgl-shader-animation"],
+    },
     "Pocket TTS": {
         "what": "one German narration line spoken by the local 100M CPU model (mp3 + measured duration/RTF)",
         "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "pocket_tts.py"),
@@ -121,6 +132,11 @@ def main():
             sys.exit("codevember-kit has no material yet (run codevember_material.py sync)")
         cmd = [c.replace("{scene}", scene).replace("{date}", today.isoformat()) for c in cmd]
         os.makedirs(os.path.join(KIT, "out"), exist_ok=True)
+    if cmd and job.get("effect_cycle"):
+        cyc = job["effect_cycle"]
+        effect = cyc[today.toordinal() % len(cyc)]
+        cmd = [c.replace("{effect}", effect).replace("{date}", today.isoformat()) for c in cmd]
+        os.makedirs(os.path.join(ROOT, "out"), exist_ok=True)
     if cmd and job.get("topic_cycle"):
         cyc = job["topic_cycle"]
         topic = cyc[today.toordinal() % len(cyc)]
