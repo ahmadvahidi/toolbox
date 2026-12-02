@@ -481,7 +481,7 @@
         "audio",
         "gpu"
       ],
-      "stars": 121421,
+      "stars": 121422,
       "forks": 13555,
       "license": "AGPL-3.0",
       "pushed": "2026-12-01",
@@ -909,7 +909,7 @@
         "cpu",
         "no-gpu"
       ],
-      "stars": 54230,
+      "stars": 54231,
       "forks": 6550,
       "license": "Apache-2.0",
       "pushed": "2026-12-01",
@@ -943,7 +943,7 @@
       "what": "Topic or keyword in, finished 9:16 video out: LLM script -> footage search keywords -> stock clips -> subtitles -> BGM -> render. WebUI plus HTTP API; provider-agnostic (many LLM keys, Pexels/Pixabay/Coverr or local material for footage).",
       "verdict": "consider",
       "verdict_note": "Checked 2026-11-18 by cloning it (341 MB, 359 py files, deps: moviepy 2.2.1, streamlit, faster-whisper, edge-tts, openai). Verified on api.github.com: 144,268 stars, MIT, created 2024-03-11, pushed 2026-11-18, not archived. NOT adopted as our engine, and the reason is measured, not aesthetic: it produces stock-footage explainers, and our channel's own retention data says the format that holds viewers is a made-up-looking claim proven by motion (35 s clip 53 % retention, 1038 views), not a stock-clip montage. Volume was never our bottleneck - topic consistency and retention were. It needs one free key we do not have (Pexels/Pixabay) OR video_source='local' with our own clips. Its 29 bundled mp3 beds under resource/songs are NOT usable: the repo is MIT for CODE, the audio provenance is unstated, so lifting them into monetised videos is a copyright risk. BEST POSITION: content. It is a strong dev-lane story (144k stars, one-keyword-to-video) and the cards for that short are built at team/formats/demo-moneyprinter/.",
-      "stars": 147106,
+      "stars": 147107,
       "license": "MIT",
       "pushed": "2026-12-01",
       "tags": [
@@ -1352,7 +1352,7 @@
         "editing",
         "agent"
       ],
-      "stars": 31811,
+      "stars": 31812,
       "forks": 3683,
       "license": "MIT",
       "pushed": "2026-10-08",
@@ -1704,7 +1704,7 @@
         "motion",
         "principles"
       ],
-      "stars": 4016,
+      "stars": 4017,
       "forks": 309,
       "license": "MIT",
       "pushed": "2026-11-23",
