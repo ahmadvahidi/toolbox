@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "tools": [
     {
       "name": "RGB MoCap",
@@ -17,8 +17,8 @@
         "cuda",
         "windows"
       ],
-      "stars": 4371,
-      "forks": 573,
+      "stars": 4390,
+      "forks": 575,
       "license": "NOASSERTION",
       "pushed": "2026-12-01",
       "archived": false
@@ -38,7 +38,7 @@
         "comfyui",
         "weights-licence"
       ],
-      "stars": 144,
+      "stars": 147,
       "forks": 8,
       "license": "Apache-2.0",
       "pushed": "2026-11-24",
@@ -59,7 +59,7 @@
         "german",
         "local-ai"
       ],
-      "stars": 10469,
+      "stars": 10471,
       "forks": 1131,
       "license": "MIT",
       "pushed": "2026-12-01",
@@ -80,7 +80,7 @@
         "vm",
         "tiny11"
       ],
-      "stars": 22735,
+      "stars": 22739,
       "forks": 1717,
       "license": "none",
       "pushed": "2026-10-30",
@@ -101,7 +101,7 @@
         "diffusion",
         "helios"
       ],
-      "stars": 2289,
+      "stars": 2290,
       "forks": 207,
       "license": "Apache-2.0",
       "pushed": "2026-11-01",
@@ -123,7 +123,7 @@
         "cloudflare",
         "product-idea"
       ],
-      "stars": 2444,
+      "stars": 2445,
       "forks": 536,
       "license": "MIT",
       "pushed": "2026-11-29",
@@ -167,7 +167,7 @@
         "b-roll",
         "nextjs"
       ],
-      "stars": 165,
+      "stars": 166,
       "forks": 39,
       "license": "MIT",
       "pushed": "2026-12-01",
@@ -211,10 +211,10 @@
         "mcp",
         "harness"
       ],
-      "stars": 314463,
-      "forks": 46136,
+      "stars": 314553,
+      "forks": 46144,
       "license": "MIT",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "archived": false
     },
     {
@@ -229,7 +229,7 @@
         "design",
         "video"
       ],
-      "stars": 1323,
+      "stars": 1324,
       "forks": 79,
       "license": "MIT",
       "pushed": "2026-11-15",
@@ -265,8 +265,8 @@
         "thumbnails",
         "gpu"
       ],
-      "stars": 3388,
-      "forks": 330,
+      "stars": 3390,
+      "forks": 331,
       "license": "MIT",
       "pushed": "2026-09-24",
       "archived": false
@@ -281,8 +281,8 @@
       "tags": [
         "animation"
       ],
-      "stars": 8077,
-      "forks": 780,
+      "stars": 8081,
+      "forks": 781,
       "license": "MIT",
       "pushed": "2026-11-28",
       "archived": false
@@ -297,7 +297,7 @@
       "tags": [
         "animation"
       ],
-      "stars": 2557,
+      "stars": 2562,
       "forks": 228,
       "license": "Apache-2.0",
       "pushed": "2026-11-05",
@@ -314,7 +314,7 @@
         "animation",
         "design"
       ],
-      "stars": 1674,
+      "stars": 1676,
       "forks": 336,
       "license": "NOASSERTION",
       "pushed": "2026-11-05",
@@ -330,8 +330,8 @@
       "tags": [
         "desktop"
       ],
-      "stars": 5231,
-      "forks": 429,
+      "stars": 5235,
+      "forks": 430,
       "license": "GPL-3.0",
       "pushed": "2026-12-01",
       "archived": false
@@ -411,7 +411,7 @@
       "tags": [
         "network"
       ],
-      "stars": 1570,
+      "stars": 1571,
       "forks": 205,
       "license": "MIT",
       "pushed": "2026-07-20",
@@ -428,8 +428,8 @@
         "llm",
         "local"
       ],
-      "stars": 136931,
-      "forks": 26356,
+      "stars": 136944,
+      "forks": 26364,
       "license": "MIT",
       "pushed": "2026-12-01",
       "archived": false,
@@ -464,8 +464,8 @@
       "tags": [
         "video"
       ],
-      "stars": 99721,
-      "forks": 9986,
+      "stars": 99725,
+      "forks": 9987,
       "license": "MIT",
       "pushed": "2026-09-24",
       "archived": false
@@ -481,8 +481,8 @@
         "audio",
         "gpu"
       ],
-      "stars": 121398,
-      "forks": 13553,
+      "stars": 121421,
+      "forks": 13555,
       "license": "AGPL-3.0",
       "pushed": "2026-12-01",
       "archived": false
@@ -497,7 +497,7 @@
       "tags": [
         "business"
       ],
-      "stars": 50530,
+      "stars": 50532,
       "forks": 15821,
       "license": "MIT",
       "pushed": "2026-11-13",
@@ -513,7 +513,7 @@
       "tags": [
         "productivity"
       ],
-      "stars": 79845,
+      "stars": 79851,
       "forks": 6416,
       "license": "AGPL-3.0",
       "pushed": "2026-11-15",
@@ -529,8 +529,8 @@
       "tags": [
         "productivity"
       ],
-      "stars": 63577,
-      "forks": 6583,
+      "stars": 63584,
+      "forks": 6582,
       "license": "AGPL-3.0",
       "pushed": "2026-12-01",
       "archived": false
@@ -546,9 +546,9 @@
         "business"
       ],
       "stars": 40883,
-      "forks": 9970,
+      "forks": 9971,
       "license": "NOASSERTION",
-      "pushed": "2026-12-01",
+      "pushed": "2026-12-02",
       "archived": false
     },
     {
@@ -561,10 +561,10 @@
       "tags": [
         "video"
       ],
-      "stars": 25850,
-      "forks": 2480,
+      "stars": 25852,
+      "forks": 2479,
       "license": "NOASSERTION",
-      "pushed": "2026-12-01",
+      "pushed": "2026-12-02",
       "archived": false
     },
     {
@@ -577,8 +577,8 @@
       "tags": [
         "dev"
       ],
-      "stars": 22501,
-      "forks": 2855,
+      "stars": 22500,
+      "forks": 2856,
       "license": "NOASSERTION",
       "pushed": "2026-12-01",
       "archived": false
@@ -728,8 +728,8 @@
         "urdf",
         "animation"
       ],
-      "stars": 18647,
-      "forks": 2251,
+      "stars": 18649,
+      "forks": 2252,
       "license": "Apache-2.0",
       "pushed": "2026-12-01",
       "archived": false
@@ -749,8 +749,8 @@
         "templates",
         "content"
       ],
-      "stars": 146506,
-      "forks": 21595,
+      "stars": 146511,
+      "forks": 21602,
       "license": "Apache-2.0",
       "pushed": "2026-11-29",
       "archived": false,
@@ -794,7 +794,7 @@
         "video",
         "crop"
       ],
-      "stars": 6675,
+      "stars": 6678,
       "forks": 1223,
       "license": "MIT",
       "pushed": "2026-11-30",
@@ -823,8 +823,8 @@
         "product",
         "video-format"
       ],
-      "stars": 11125,
-      "forks": 2054,
+      "stars": 11140,
+      "forks": 2055,
       "license": "MIT",
       "pushed": "2026-10-03",
       "archived": false
@@ -867,8 +867,8 @@
         "quantization",
         "video-subject"
       ],
-      "stars": 9724,
-      "forks": 1544,
+      "stars": 9728,
+      "forks": 1545,
       "license": "Apache-2.0",
       "pushed": "2026-12-01",
       "archived": false,
@@ -889,7 +889,7 @@
         "mcp",
         "writing"
       ],
-      "stars": 179033,
+      "stars": 179038,
       "forks": 22790,
       "license": "NOASSERTION",
       "pushed": "2026-12-01",
@@ -909,7 +909,7 @@
         "cpu",
         "no-gpu"
       ],
-      "stars": 54217,
+      "stars": 54230,
       "forks": 6550,
       "license": "Apache-2.0",
       "pushed": "2026-12-01",
@@ -922,7 +922,7 @@
       "what": "94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, plus an MCP route from blockout to engine export.",
       "verdict": "use",
       "verdict_note": "2026-11-17: shipped the 40 s tool-promo built from this repo - ALGORHYTHM youtube NuwRsp-nPRw, Instagram 18159702259524741. Facts re-verified on api.github.com (4,097 stars, MIT, 94 skills, last push 2026-11-06). Blender is not installed here, so the piece is a format-and-facts review, not a hands-on test.",
-      "stars": 5603,
+      "stars": 5617,
       "license": "MIT",
       "pushed": "2026-11-06",
       "tags": [
@@ -943,7 +943,7 @@
       "what": "Topic or keyword in, finished 9:16 video out: LLM script -> footage search keywords -> stock clips -> subtitles -> BGM -> render. WebUI plus HTTP API; provider-agnostic (many LLM keys, Pexels/Pixabay/Coverr or local material for footage).",
       "verdict": "consider",
       "verdict_note": "Checked 2026-11-18 by cloning it (341 MB, 359 py files, deps: moviepy 2.2.1, streamlit, faster-whisper, edge-tts, openai). Verified on api.github.com: 144,268 stars, MIT, created 2024-03-11, pushed 2026-11-18, not archived. NOT adopted as our engine, and the reason is measured, not aesthetic: it produces stock-footage explainers, and our channel's own retention data says the format that holds viewers is a made-up-looking claim proven by motion (35 s clip 53 % retention, 1038 views), not a stock-clip montage. Volume was never our bottleneck - topic consistency and retention were. It needs one free key we do not have (Pexels/Pixabay) OR video_source='local' with our own clips. Its 29 bundled mp3 beds under resource/songs are NOT usable: the repo is MIT for CODE, the audio provenance is unstated, so lifting them into monetised videos is a copyright risk. BEST POSITION: content. It is a strong dev-lane story (144k stars, one-keyword-to-video) and the cards for that short are built at team/formats/demo-moneyprinter/.",
-      "stars": 147089,
+      "stars": 147106,
       "license": "MIT",
       "pushed": "2026-12-01",
       "tags": [
@@ -999,7 +999,7 @@
       ],
       "status": "documented",
       "date": "2026-11-19",
-      "forks": 127,
+      "forks": 128,
       "archived": false
     },
     {
@@ -1037,7 +1037,7 @@
         "agents",
         "faceless"
       ],
-      "stars": 813,
+      "stars": 814,
       "forks": 121,
       "license": "MIT",
       "pushed": "2026-11-29",
@@ -1101,7 +1101,7 @@
         "intake"
       ],
       "artifact": "/opt/data/workspace/pixelart-gaussiansplat/out/pixelart_hello_loop.mp4",
-      "stars": 175,
+      "stars": 176,
       "forks": 12,
       "license": "MIT",
       "pushed": "2026-11-17",
@@ -1124,8 +1124,8 @@
         "diorama"
       ],
       "artifact": "/opt/data/workspace/toolbox-repo/out/normals-2026-11-29.jpg",
-      "stars": 875,
-      "forks": 69,
+      "stars": 876,
+      "forks": 68,
       "license": "MIT",
       "pushed": "2026-10-20",
       "archived": false
@@ -1146,8 +1146,8 @@
         "quantization",
         "ternary"
       ],
-      "stars": 3068,
-      "forks": 321,
+      "stars": 3082,
+      "forks": 324,
       "license": "MIT",
       "pushed": "2026-11-30",
       "archived": false
@@ -1165,10 +1165,10 @@
         "motion",
         "html"
       ],
-      "stars": 94056,
-      "forks": 8809,
+      "stars": 94116,
+      "forks": 8817,
       "license": "Apache-2.0",
-      "pushed": "2026-12-01",
+      "pushed": "2026-12-02",
       "archived": false
     },
     {
@@ -1184,8 +1184,8 @@
         "ffmpeg",
         "agent-tooling"
       ],
-      "stars": 13347,
-      "forks": 1062,
+      "stars": 13374,
+      "forks": 1063,
       "license": "MIT",
       "pushed": "2026-12-01",
       "archived": false
@@ -1202,8 +1202,8 @@
         "asr",
         "transcription"
       ],
-      "stars": 113924,
-      "forks": 13790,
+      "stars": 113935,
+      "forks": 13791,
       "license": "MIT",
       "pushed": "2026-08-31",
       "archived": false
@@ -1220,8 +1220,8 @@
         "download",
         "media"
       ],
-      "stars": 212160,
-      "forks": 18820,
+      "stars": 212181,
+      "forks": 18823,
       "license": "Unlicense",
       "pushed": "2026-12-01",
       "archived": false
@@ -1239,7 +1239,7 @@
         "shorts",
         "skill"
       ],
-      "stars": 658,
+      "stars": 659,
       "forks": 125,
       "license": "MIT",
       "pushed": "2026-07-11",
@@ -1258,7 +1258,7 @@
         "reels",
         "talking-head"
       ],
-      "stars": 1011,
+      "stars": 1013,
       "forks": 179,
       "license": "MIT",
       "pushed": "2026-12-01",
@@ -1277,8 +1277,8 @@
         "motion",
         "claim-check"
       ],
-      "stars": 2501,
-      "forks": 275,
+      "stars": 2505,
+      "forks": 276,
       "license": "MIT",
       "pushed": "2026-11-18",
       "archived": false
@@ -1295,7 +1295,7 @@
         "list",
         "awesome"
       ],
-      "stars": 3188,
+      "stars": 3193,
       "forks": 305,
       "license": "NOASSERTION",
       "pushed": "2026-11-30",
@@ -1314,8 +1314,8 @@
         "skills",
         "3d"
       ],
-      "stars": 4639,
-      "forks": 534,
+      "stars": 4641,
+      "forks": 535,
       "license": "MIT",
       "pushed": "2026-10-19",
       "archived": false
@@ -1352,7 +1352,7 @@
         "editing",
         "agent"
       ],
-      "stars": 31810,
+      "stars": 31811,
       "forks": 3683,
       "license": "MIT",
       "pushed": "2026-10-08",
@@ -1390,7 +1390,7 @@
         "subtitles",
         "diarization"
       ],
-      "stars": 26351,
+      "stars": 26354,
       "forks": 2678,
       "license": "BSD-2-Clause",
       "pushed": "2026-11-21",
@@ -1409,7 +1409,7 @@
         "audio",
         "silence"
       ],
-      "stars": 10811,
+      "stars": 10812,
       "forks": 908,
       "license": "MIT",
       "pushed": "2026-11-26",
@@ -1428,7 +1428,7 @@
         "editing",
         "silence"
       ],
-      "stars": 6255,
+      "stars": 6257,
       "forks": 797,
       "license": "Unlicense",
       "pushed": "2026-11-30",
@@ -1501,7 +1501,7 @@
         "mcp",
         "editing"
       ],
-      "stars": 4531,
+      "stars": 4535,
       "forks": 517,
       "license": "MIT",
       "pushed": "2026-12-01",
@@ -1557,7 +1557,7 @@
         "short-film",
         "generation"
       ],
-      "stars": 515,
+      "stars": 516,
       "forks": 66,
       "license": "MIT",
       "pushed": "2026-11-24",
@@ -1575,10 +1575,10 @@
         "video",
         "core"
       ],
-      "stars": 68649,
-      "forks": 14819,
+      "stars": 68659,
+      "forks": 14820,
       "license": "NOASSERTION",
-      "pushed": "2026-12-01",
+      "pushed": "2026-12-02",
       "archived": false
     },
     {
@@ -1593,8 +1593,8 @@
         "video",
         "react"
       ],
-      "stars": 77044,
-      "forks": 6653,
+      "stars": 77059,
+      "forks": 6654,
       "license": "NOASSERTION",
       "pushed": "2026-12-01",
       "archived": false
@@ -1611,7 +1611,7 @@
         "skills",
         "remotion"
       ],
-      "stars": 8555,
+      "stars": 8560,
       "forks": 947,
       "license": "none",
       "pushed": "2026-11-30",
@@ -1630,8 +1630,8 @@
         "hyperframes",
         "shorts"
       ],
-      "stars": 3313,
-      "forks": 760,
+      "stars": 3316,
+      "forks": 759,
       "license": "NOASSERTION",
       "pushed": "2026-10-14",
       "archived": false
@@ -1649,8 +1649,8 @@
         "react",
         "ui"
       ],
-      "stars": 35961,
-      "forks": 1657,
+      "stars": 35964,
+      "forks": 1658,
       "license": "MIT",
       "pushed": "2026-12-01",
       "archived": false
@@ -1667,7 +1667,7 @@
         "animation",
         "lottie"
       ],
-      "stars": 32752,
+      "stars": 32754,
       "forks": 3007,
       "license": "MIT",
       "pushed": "2025-09-01",
@@ -1685,8 +1685,8 @@
         "animation",
         "js"
       ],
-      "stars": 31630,
-      "forks": 2514,
+      "stars": 31636,
+      "forks": 2515,
       "license": "none",
       "pushed": "2026-11-04",
       "archived": false
@@ -1704,7 +1704,7 @@
         "motion",
         "principles"
       ],
-      "stars": 4015,
+      "stars": 4016,
       "forks": 309,
       "license": "MIT",
       "pushed": "2026-11-23",
@@ -1722,7 +1722,7 @@
         "skills",
         "motion-graphics"
       ],
-      "stars": 1635,
+      "stars": 1637,
       "forks": 209,
       "license": "NOASSERTION",
       "pushed": "2026-10-13",
@@ -1819,7 +1819,7 @@
         "agent-skill",
         "shorts"
       ],
-      "stars": 184,
+      "stars": 199,
       "forks": 15,
       "license": "Apache-2.0",
       "pushed": "2026-11-30",
@@ -1840,7 +1840,7 @@
         "video",
         "agents"
       ],
-      "stars": 697,
+      "stars": 699,
       "forks": 10,
       "license": "BSD-2-Clause",
       "pushed": "2026-11-18",
@@ -1860,10 +1860,29 @@
         "modding",
         "pipeline"
       ],
-      "stars": 77,
+      "stars": 78,
       "forks": 6,
       "license": "Apache-2.0",
       "pushed": "2026-11-24",
+      "archived": false
+    },
+    {
+      "name": "mundo",
+      "repo": "Luo-Yihang/Mundo",
+      "what": "Customizable world model: context views -> editable scene program (objects + physical properties, reconstructed by a Codex/Claude agent) -> MuJoCo simulation -> proxy frames that condition a MiniMax-H3 video DiT render",
+      "verdict": "watch",
+      "why": "Real (Apache-2.0 code, 370 stars, inference + weights released 2026-11-30), but the renderer is an 8-GPU tensor-parallel job by default and the weights are ~132 GB (66.3 GB MiniMax-H3 ref2va bf16 + 51.5 GB Qwen3-VL-32B text encoder + 17.5 GB captioner + 5.4 GB Pi3X + SAM3 6.9 GB + Boxer 2.0 GB), CUDA 12.6 + flash-attn; weights licences are 'other', not Apache. Verified on this box: shallow clone 226 MB, `python -m mundo --help` runs, `preview` dies in mujoco.egl -> 'NoneType has no attribute eglQueryString' (no EGL/GL context) and render is hard-coded device cuda:0; box has no GPU, 7 GB RAM, 67 GB free. Runnable today only through the ZeroGPU demo space hugging-apps/mundo-world-model.hf.space (zero-a10g, RUNNING). The reusable part is the architecture: physics in MuJoCo, looks from the video model, proxy frames as the bridge - same split our own motion gate needs.",
+      "date": "2026-12-01",
+      "tags": [
+        "video",
+        "world-model",
+        "physics",
+        "research"
+      ],
+      "stars": 370,
+      "forks": 21,
+      "license": "Apache-2.0",
+      "pushed": "2026-11-30",
       "archived": false
     }
   ]
