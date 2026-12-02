@@ -73,7 +73,7 @@ def main() -> int:
     if DATA.exists():
         data = json.loads(DATA.read_text(encoding="utf-8"))
         tools = data.setdefault("tools", [])
-        if any(t.get("repo", "").lower() == repo.lower() for t in tools):
+        if any((t.get("repo") or "").lower() == repo.lower() for t in tools):
             print(f"already documented: {repo}")
             return 0
         tools.append({
