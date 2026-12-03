@@ -82,6 +82,12 @@ JOBS = {
         # outside the MIT licence and must not end up in an published artifact.
         "scene_cycle": ["hello", "lighthouse"],
     },
+    "ffmpeg-skill": {
+        "what": "one Reels delivery from a real clip (540x960 -> 1080x1920, 15 s trim, -14 LUFS) "
+                "plus the skill's own delivery check and a contact sheet",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "ffmpeg_skill.py"),
+                "--out", os.path.join(ROOT, "out", "reels-{date}.mp4")],
+    },
 }
 
 
@@ -143,6 +149,7 @@ def main():
         cmd = [c.replace("{topic}", topic).replace("{date}", today.isoformat()) for c in cmd]
     else:
         topic = "-"
+    cmd = [c.replace("{date}", today.isoformat()) for c in cmd] if cmd else cmd
     print("  what:", job["what"])
     print("  cmd :", " ".join(cmd) if cmd else "(not runnable here)")
     if a.mode == "plan" or not cmd:
@@ -152,7 +159,7 @@ def main():
     r = subprocess.run(cmd, capture_output=True, text=True)
     print(r.stdout.strip()[-600:] or r.stderr.strip()[-600:])
     out_path = cmd[-1] if cmd else None
-    # jobs may print a JSON evidence line; trust its artefact path over the last argv token
+    evidence = None
     for line in reversed(r.stdout.strip().splitlines()):
         try:
             j = json.loads(line)
@@ -160,9 +167,13 @@ def main():
             continue
         if isinstance(j, dict) and j.get("out"):
             out_path = j["out"]
+            evidence = j
             break
     rec = {"date": today.isoformat(), "tool": name, "what": job["what"],
            "cmd": cmd, "rc": r.returncode, "out": out_path}
+    if evidence:
+        # keep the job's measured numbers with the run: a path alone proves nothing later
+        rec["evidence"] = {k: v for k, v in evidence.items() if k != "out"}
     if job.get("save") and r.returncode == 0:
         # the run only counts if it leaves something readable behind
         path = job["save"].replace("{date}", today.isoformat()).replace("{topic}", topic)
