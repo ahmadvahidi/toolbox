@@ -17,8 +17,8 @@
         "cuda",
         "windows"
       ],
-      "stars": 4569,
-      "forks": 603,
+      "stars": 4571,
+      "forks": 604,
       "license": "NOASSERTION",
       "pushed": "2026-12-03",
       "archived": false
@@ -80,8 +80,8 @@
         "vm",
         "tiny11"
       ],
-      "stars": 22778,
-      "forks": 1717,
+      "stars": 22779,
+      "forks": 1718,
       "license": "none",
       "pushed": "2026-10-30",
       "archived": false
@@ -211,8 +211,8 @@
         "mcp",
         "harness"
       ],
-      "stars": 315739,
-      "forks": 46273,
+      "stars": 315769,
+      "forks": 46277,
       "license": "MIT",
       "pushed": "2026-12-01",
       "archived": false
@@ -265,7 +265,7 @@
         "thumbnails",
         "gpu"
       ],
-      "stars": 3440,
+      "stars": 3441,
       "forks": 334,
       "license": "MIT",
       "pushed": "2026-09-24",
@@ -281,8 +281,8 @@
       "tags": [
         "animation"
       ],
-      "stars": 8184,
-      "forks": 794,
+      "stars": 8186,
+      "forks": 795,
       "license": "MIT",
       "pushed": "2026-11-28",
       "archived": false
@@ -297,8 +297,8 @@
       "tags": [
         "animation"
       ],
-      "stars": 2645,
-      "forks": 237,
+      "stars": 2646,
+      "forks": 238,
       "license": "Apache-2.0",
       "pushed": "2026-11-05",
       "archived": false
@@ -330,7 +330,7 @@
       "tags": [
         "desktop"
       ],
-      "stars": 5371,
+      "stars": 5375,
       "forks": 446,
       "license": "GPL-3.0",
       "pushed": "2026-12-03",
@@ -428,8 +428,8 @@
         "llm",
         "local"
       ],
-      "stars": 137134,
-      "forks": 26458,
+      "stars": 137138,
+      "forks": 26463,
       "license": "MIT",
       "pushed": "2026-12-03",
       "archived": false,
@@ -464,7 +464,7 @@
       "tags": [
         "video"
       ],
-      "stars": 99822,
+      "stars": 99823,
       "forks": 9996,
       "license": "MIT",
       "pushed": "2026-09-24",
@@ -481,7 +481,7 @@
         "audio",
         "gpu"
       ],
-      "stars": 122177,
+      "stars": 122189,
       "forks": 13662,
       "license": "AGPL-3.0",
       "pushed": "2026-12-03",
@@ -498,7 +498,7 @@
         "business"
       ],
       "stars": 50570,
-      "forks": 15821,
+      "forks": 15822,
       "license": "MIT",
       "pushed": "2026-11-13",
       "archived": false
@@ -513,8 +513,8 @@
       "tags": [
         "productivity"
       ],
-      "stars": 79919,
-      "forks": 6423,
+      "stars": 79923,
+      "forks": 6424,
       "license": "AGPL-3.0",
       "pushed": "2026-11-15",
       "archived": false
@@ -545,8 +545,8 @@
       "tags": [
         "business"
       ],
-      "stars": 40953,
-      "forks": 9978,
+      "stars": 40954,
+      "forks": 9982,
       "license": "NOASSERTION",
       "pushed": "2026-12-03",
       "archived": false
@@ -561,8 +561,8 @@
       "tags": [
         "video"
       ],
-      "stars": 25913,
-      "forks": 2482,
+      "stars": 25916,
+      "forks": 2483,
       "license": "NOASSERTION",
       "pushed": "2026-12-03",
       "archived": false
@@ -749,7 +749,7 @@
         "templates",
         "content"
       ],
-      "stars": 146752,
+      "stars": 146755,
       "forks": 21653,
       "license": "Apache-2.0",
       "pushed": "2026-12-02",
@@ -794,7 +794,7 @@
         "video",
         "crop"
       ],
-      "stars": 6697,
+      "stars": 6698,
       "forks": 1230,
       "license": "MIT",
       "pushed": "2026-11-30",
@@ -823,8 +823,8 @@
         "product",
         "video-format"
       ],
-      "stars": 11297,
-      "forks": 2079,
+      "stars": 11304,
+      "forks": 2080,
       "license": "MIT",
       "pushed": "2026-10-03",
       "archived": false
@@ -867,8 +867,8 @@
         "quantization",
         "video-subject"
       ],
-      "stars": 10342,
-      "forks": 1612,
+      "stars": 10343,
+      "forks": 1613,
       "license": "Apache-2.0",
       "pushed": "2026-12-01",
       "archived": false,
@@ -889,7 +889,7 @@
         "mcp",
         "writing"
       ],
-      "stars": 179187,
+      "stars": 179190,
       "forks": 22798,
       "license": "NOASSERTION",
       "pushed": "2026-12-03",
@@ -909,8 +909,8 @@
         "cpu",
         "no-gpu"
       ],
-      "stars": 54475,
-      "forks": 6562,
+      "stars": 54483,
+      "forks": 6563,
       "license": "Apache-2.0",
       "pushed": "2026-12-03",
       "archived": false
@@ -922,7 +922,7 @@
       "what": "94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, plus an MCP route from blockout to engine export.",
       "verdict": "use",
       "verdict_note": "2026-11-17: shipped the 40 s tool-promo built from this repo - ALGORHYTHM youtube NuwRsp-nPRw, Instagram 18159702259524741. Facts re-verified on api.github.com (4,097 stars, MIT, 94 skills, last push 2026-11-06). Blender is not installed here, so the piece is a format-and-facts review, not a hands-on test.",
-      "stars": 5819,
+      "stars": 5820,
       "license": "MIT",
       "pushed": "2026-11-06",
       "tags": [
@@ -943,7 +943,7 @@
       "what": "Topic or keyword in, finished 9:16 video out: LLM script -> footage search keywords -> stock clips -> subtitles -> BGM -> render. WebUI plus HTTP API; provider-agnostic (many LLM keys, Pexels/Pixabay/Coverr or local material for footage).",
       "verdict": "consider",
       "verdict_note": "Checked 2026-11-18 by cloning it (341 MB, 359 py files, deps: moviepy 2.2.1, streamlit, faster-whisper, edge-tts, openai). Verified on api.github.com: 144,268 stars, MIT, created 2024-03-11, pushed 2026-11-18, not archived. NOT adopted as our engine, and the reason is measured, not aesthetic: it produces stock-footage explainers, and our channel's own retention data says the format that holds viewers is a made-up-looking claim proven by motion (35 s clip 53 % retention, 1038 views), not a stock-clip montage. Volume was never our bottleneck - topic consistency and retention were. It needs one free key we do not have (Pexels/Pixabay) OR video_source='local' with our own clips. Its 29 bundled mp3 beds under resource/songs are NOT usable: the repo is MIT for CODE, the audio provenance is unstated, so lifting them into monetised videos is a copyright risk. BEST POSITION: content. It is a strong dev-lane story (144k stars, one-keyword-to-video) and the cards for that short are built at team/formats/demo-moneyprinter/.",
-      "stars": 147422,
+      "stars": 147427,
       "license": "MIT",
       "pushed": "2026-12-03",
       "tags": [
@@ -955,7 +955,7 @@
       ],
       "status": "carded",
       "date": "2026-11-18",
-      "forks": 23799,
+      "forks": 23802,
       "archived": false
     },
     {
@@ -1037,7 +1037,7 @@
         "agents",
         "faceless"
       ],
-      "stars": 829,
+      "stars": 830,
       "forks": 124,
       "license": "MIT",
       "pushed": "2026-11-29",
@@ -1146,8 +1146,8 @@
         "quantization",
         "ternary"
       ],
-      "stars": 3287,
-      "forks": 357,
+      "stars": 3289,
+      "forks": 358,
       "license": "MIT",
       "pushed": "2026-12-02",
       "archived": false
@@ -1165,8 +1165,8 @@
         "motion",
         "html"
       ],
-      "stars": 95236,
-      "forks": 8983,
+      "stars": 95251,
+      "forks": 8986,
       "license": "Apache-2.0",
       "pushed": "2026-12-03",
       "archived": false
@@ -1184,7 +1184,7 @@
         "ffmpeg",
         "agent-tooling"
       ],
-      "stars": 13955,
+      "stars": 13963,
       "forks": 1097,
       "license": "MIT",
       "pushed": "2026-12-03",
@@ -1202,7 +1202,7 @@
         "asr",
         "transcription"
       ],
-      "stars": 114090,
+      "stars": 114094,
       "forks": 13808,
       "license": "MIT",
       "pushed": "2026-08-31",
@@ -1220,10 +1220,10 @@
         "download",
         "media"
       ],
-      "stars": 212624,
+      "stars": 212632,
       "forks": 18863,
       "license": "Unlicense",
-      "pushed": "2026-12-02",
+      "pushed": "2026-12-03",
       "archived": false
     },
     {
@@ -1239,7 +1239,7 @@
         "shorts",
         "skill"
       ],
-      "stars": 688,
+      "stars": 689,
       "forks": 130,
       "license": "MIT",
       "pushed": "2026-07-11",
@@ -1277,7 +1277,7 @@
         "motion",
         "claim-check"
       ],
-      "stars": 2588,
+      "stars": 2589,
       "forks": 285,
       "license": "MIT",
       "pushed": "2026-11-18",
@@ -1295,7 +1295,7 @@
         "list",
         "awesome"
       ],
-      "stars": 3310,
+      "stars": 3311,
       "forks": 318,
       "license": "NOASSERTION",
       "pushed": "2026-12-03",
@@ -1314,7 +1314,7 @@
         "skills",
         "3d"
       ],
-      "stars": 4771,
+      "stars": 4775,
       "forks": 547,
       "license": "MIT",
       "pushed": "2026-10-19",
@@ -1352,8 +1352,8 @@
         "editing",
         "agent"
       ],
-      "stars": 31892,
-      "forks": 3703,
+      "stars": 31893,
+      "forks": 3704,
       "license": "MIT",
       "pushed": "2026-10-08",
       "archived": false
@@ -1390,8 +1390,8 @@
         "subtitles",
         "diarization"
       ],
-      "stars": 26460,
-      "forks": 2689,
+      "stars": 26461,
+      "forks": 2690,
       "license": "BSD-2-Clause",
       "pushed": "2026-11-21",
       "archived": false
@@ -1501,7 +1501,7 @@
         "mcp",
         "editing"
       ],
-      "stars": 4575,
+      "stars": 4577,
       "forks": 518,
       "license": "MIT",
       "pushed": "2026-12-03",
@@ -1575,7 +1575,7 @@
         "video",
         "core"
       ],
-      "stars": 68802,
+      "stars": 68805,
       "forks": 14849,
       "license": "NOASSERTION",
       "pushed": "2026-12-03",
@@ -1593,7 +1593,7 @@
         "video",
         "react"
       ],
-      "stars": 77439,
+      "stars": 77443,
       "forks": 6709,
       "license": "NOASSERTION",
       "pushed": "2026-12-03",
@@ -1611,8 +1611,8 @@
         "skills",
         "remotion"
       ],
-      "stars": 8691,
-      "forks": 967,
+      "stars": 8694,
+      "forks": 969,
       "license": "none",
       "pushed": "2026-12-02",
       "archived": false
@@ -1630,7 +1630,7 @@
         "hyperframes",
         "shorts"
       ],
-      "stars": 3352,
+      "stars": 3353,
       "forks": 759,
       "license": "NOASSERTION",
       "pushed": "2026-10-14",
@@ -1649,7 +1649,7 @@
         "react",
         "ui"
       ],
-      "stars": 36049,
+      "stars": 36051,
       "forks": 1673,
       "license": "MIT",
       "pushed": "2026-12-03",
@@ -1685,7 +1685,7 @@
         "animation",
         "js"
       ],
-      "stars": 31756,
+      "stars": 31758,
       "forks": 2523,
       "license": "none",
       "pushed": "2026-11-04",
@@ -1704,7 +1704,7 @@
         "motion",
         "principles"
       ],
-      "stars": 4087,
+      "stars": 4089,
       "forks": 313,
       "license": "MIT",
       "pushed": "2026-11-23",
@@ -1722,7 +1722,7 @@
         "skills",
         "motion-graphics"
       ],
-      "stars": 1662,
+      "stars": 1663,
       "forks": 211,
       "license": "NOASSERTION",
       "pushed": "2026-10-13",
@@ -1741,7 +1741,7 @@
         "motion",
         "html"
       ],
-      "stars": 922,
+      "stars": 923,
       "forks": 117,
       "license": "MIT",
       "pushed": "2026-10-04",
@@ -1760,7 +1760,7 @@
         "promo",
         "brand"
       ],
-      "stars": 86,
+      "stars": 87,
       "forks": 5,
       "license": "NOASSERTION",
       "pushed": "2026-09-30",
@@ -1819,7 +1819,7 @@
         "agent-skill",
         "shorts"
       ],
-      "stars": 382,
+      "stars": 384,
       "forks": 25,
       "license": "Apache-2.0",
       "pushed": "2026-11-30",
@@ -2003,8 +2003,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 120180,
-      "forks": 37133,
+      "stars": 120182,
+      "forks": 37135,
       "license": "MIT",
       "pushed": "2026-12-03",
       "archived": false
@@ -2020,7 +2020,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 1923,
+      "stars": 1928,
       "forks": 150,
       "license": "MIT",
       "pushed": "2026-10-12",
@@ -2071,7 +2071,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 101687,
+      "stars": 101691,
       "forks": 7055,
       "license": "Apache-2.0",
       "pushed": "2026-12-03",
@@ -2118,7 +2118,7 @@
       "repo": "rtmandreyev/construct",
       "what": "Agent tool that turns a described or photographed thing into one exact, editable 3D description - named parts at real sizes, working joints, every measurement labelled verified/measured/inferred - then renders it as a self-contained holographic web page ('Measured Light'), glTF for Blender/Godot/Unity, CAD or print, and composes several constructs into a world.",
       "verdict": "consider",
-      "why": "Verified from the reel (githubsignals, 2026-12-03, 32.5 s, 62 likes, 0 comments, 1080x1920 vp9) and from the repo it names. Repo rtmandreyev/construct is real: 187 stars, 18 forks, Apache-2.0, created 2026-10-24, pushed 2026-11-24, 1,594 files (631 examples, 429 in the Hermes plugin, 80 skill files), pyproject.toml, gallery at rtmandreyev.github.io/construct. RAN IT: opened https://rtmandreyev.github.io/construct/examples/sainte-chapelle/ in the headless browser - the model renders live in an iframe (canvas inside construct.html, which is why a top-level canvas count is 0); the screenshot shows the cathedral with its own provenance banner 'Sainte-Chapelle - Paris - APPROXIMATE RECONSTRUCTION - 23988 LINES', i.e. the 'honest about what is known' claim is visible in the product, not just the README, and docs/PROVENANCE.md defines the Verified/Measured/Inferred vocabulary (HTTP 200, 6.4 KB). The reel itself is a README scroll with text overlays ('A HOLOGRAM OF THE' / 'LETS ANY LARGE' / 'LINE OF CODE' / 'IS LABELED SO YOU' / 'IS JUST ARTISTIC GUESSWORK') - no footage of a user prompting it, and a low-res read of the address bar can invent an owner (mellow-pomegranate/construct returns 404; the real repo is rtmandreyev/construct). Why consider and not use yet: the showcase constructs were made by Claude Opus 5.5 / GPT-6.1 in 'masterpiece mode', so the visual quality is the author's examples, not a measured result of ours; it is a one-developer project nine days off its last push. Fit for us: a Hermes plugin already exists (hermes plugins install rtmandreyev/construct#hermes/construct), it is stdlib + browser with no keys, and glTF/Blender export lands in the same lane as our three.js and Blender work.",
+      "why": "Verified from the reel (githubsignals, 2026-12-03, 32.5 s, 62 likes, 0 comments, 1080x1920 vp9) and from the repo it names. Repo rtmandreyev/construct is real: 187 stars, 18 forks, Apache-2.0, created 2026-10-24, pushed 2026-11-24, 1,594 files (631 examples, 429 in the Hermes plugin, 80 skill files), pyproject.toml, gallery at rtmandreyev.github.io/construct. RAN IT: opened https://rtmandreyev.github.io/construct/examples/sainte-chapelle/ in the headless browser - the model renders live in an iframe (canvas inside construct.html, which is why a top-level canvas count is 0); the screenshot shows the cathedral with its own provenance banner 'Sainte-Chapelle - Paris - APPROXIMATE RECONSTRUCTION - 23988 LINES', i.e. the 'honest about what is known' claim is visible in the product, not just the README, and docs/PROVENANCE.md defines the Verified/Measured/Inferred vocabulary (HTTP 200, 6.4 KB). The reel itself is a README scroll with text overlays ('A HOLOGRAM OF THE' / 'LETS ANY LARGE' / 'LINE OF CODE' / 'IS LABELED SO YOU' / 'IS JUST ARTISTIC GUESSWORK') - no footage of a user prompting it, and a low-res read of the address bar can invent an owner (mellow-pomegranate/construct returns 404; the real repo is rtmandreyev/construct). Why consider and not use yet: the showcase constructs were made by Claude Opus 5.5 / GPT-6.1 in 'masterpiece mode', so the visual quality is the author's examples, not a measured result of ours; it is a one-developer project nine days off its last push. Fit for us: a Hermes plugin already exists (hermes plugins install rtmandreyev/construct#hermes/construct), it is stdlib + browser with no keys, and glTF/Blender export lands in the same lane as our three.js and Blender work. FIRST REAL BUILD, 2026-12-03: authored a scene for our own cad-demo pipe flange (outer 120 mm, bore 50, 12 thick, 6 x 10 mm holes on a 90 mm circle - all read from workspace/cad-demo/src/pipe_flange.py and confirmed by the STL: extents 120 x 120 x 12 mm, watertight, 2,720 faces). The validator behaved exactly as advertised: 16 unknown-key errors on the first pass, each with a path and a fix ('tone' belongs under look; assembly takes seconds/style, not duration_ms), then zero errors after four repair rounds. Build produced out/construct.html (335 KB, 1,248 lines, 576 triangles); export produced flange.glb (135 KB, 14 mesh nodes, 1,872 triangles, 2,024 verts). MEASURED the GLB with trimesh: bounds 120.0 x 21.0 x 120.0 mm - the flange footprint plus the 2 mm raised face and 6 mm bolt heads, i.e. the real numbers survived the round trip. Opened construct.html in the headless browser: canvas renders, overlay reads 'DOCUMENTED RECONSTRUCTION - 1248 LINES'. Blender is NOT on this box, so the glTF import itself is unverified - trimesh loading it is the strongest check available here. Limitation found by looking: the scene language has no boolean cut, so the 6 bolt holes are drawn as dust-tone cylinders placed at the measured positions and the bolt heads sit on top - correct positions, wrong semantics for a hole. Artifacts: workspace/downloads/pipe-flange-construct/{scene.json,construct.html,flange.glb,preview.png}.",
       "status": "checked",
       "date": "2026-12-03",
       "tags": [
