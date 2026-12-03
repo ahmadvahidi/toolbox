@@ -481,7 +481,7 @@
         "audio",
         "gpu"
       ],
-      "stars": 122264,
+      "stars": 122265,
       "forks": 13672,
       "license": "AGPL-3.0",
       "pushed": "2026-12-03",
@@ -1202,7 +1202,7 @@
         "asr",
         "transcription"
       ],
-      "stars": 114107,
+      "stars": 114108,
       "forks": 13812,
       "license": "MIT",
       "pushed": "2026-08-31",
@@ -2136,13 +2136,18 @@
     {
       "name": "Gaussian-Splat-Lite",
       "repo": "WilliamLiu-1997/Gaussian-Splat-Lite",
-      "what": "Verified run 2026-12-03 on this box: their live viewer loaded the repo's own 16MB JunkShop-SH3.sog (1,000,000 splats) via WebGL2 in 1.09 s and held ~20 fps on the software rasteriser (navigator.gpu present but requestAdapter() returns null, so no WebGPU path here). Rendered still: /opt/data/workspace/downloads/Dge0DimiM7F/render-1M-splats.png (1600x900). Source: gitfinds.si reel Dge0DimiM7F, which is a README scroll with no demo footage and a 'comment SPLAT' DM funnel; the reel's on-screen URL owner read back as Open-Gaussian-Splat (404) - the real repo is WilliamLiu-1997/Gaussian-Splat-Lite, 515 stars, Apache-2.0, v1.11.1 on npm, Rust+WASM core, zero runtime deps, single maintainer (350/353 commits). Candidate: 3D B-roll stills for shorts from a scanned scene; not wired into a pipeline yet.",
+      "what": "3D Gaussian Splatting renderer for Three.js with WebGPU/WebGL2, PLY/SPZ loading and LOD streaming for SOG/RAD/LCC2, plus a Node CLI that converts PLY/SPZ into multi-LOD streamable scenes",
       "verdict": "consider",
-      "why": "Verified run 2026-12-03 on this box: their live viewer loaded the repo's own 16MB JunkShop-SH3.sog (1,000,000 splats) via WebGL2 in 1.09 s and held ~20 fps on the software rasteriser (navigator.gpu present but requestAdapter() returns null, so no WebGPU path here). Rendered still: /opt/data/workspace/downloads/Dge0DimiM7F/render-1M-splats.png (1600x900). Source: gitfinds.si reel Dge0DimiM7F, which is a README scroll with no demo footage and a 'comment SPLAT' DM funnel; the reel's on-screen URL owner read back as Open-Gaussian-Splat (404) - the real repo is WilliamLiu-1997/Gaussian-Splat-Lite, 515 stars, Apache-2.0, v1.11.1 on npm, Rust+WASM core, zero runtime deps, single maintainer (350/353 commits). Candidate: 3D B-roll stills for shorts from a scanned scene; not wired into a pipeline yet.",
+      "why": "Run, not read, on this box 2026-12-03: their own live viewer loaded the repo's 16 MB examples/JunkShop-SH3.sog (1,000,000 splats, 15.5 MB payload) from a local file input and drew the first frame in 1.09 s, then held ~20 rAF/s on the software rasteriser. navigator.gpu exists but requestAdapter() returns null here, so every frame went through WebGL2 - the WebGPU path of this renderer cannot be judged on this machine. Rendered still (1600x900): /opt/data/workspace/downloads/Dge0DimiM7F/render-1M-splats.png. Source reel gitfinds.si Dge0DimiM7F is a README scroll with zero demo footage and a 'comment SPLAT' DM funnel, and the URL visible in its frames read back as Open-Gaussian-Splat/gaussian-splat-lite, which 404s - the real repo is WilliamLiu-1997/Gaussian-Splat-Lite, confirmed by star-sorted search: 515 stars, Apache-2.0, 59 npm versions, v1.11.1 published 2026-11-28, Rust+WASM core with zero runtime dependencies and 7 test files, but a single maintainer (350 of 353 commits). Competing first choice for the same job is sparkjsdev/spark (4,019 stars, MIT, larger team). Slot: 3D B-roll stills for shorts from a scanned scene; not wired into a pipeline yet, so consider, not use.",
       "status": "checked",
       "date": "2026-12-03",
       "tags": [
-        "intake"
+        "3d",
+        "gaussian-splatting",
+        "threejs",
+        "webgpu",
+        "broll",
+        "renderer"
       ],
       "stars": 515,
       "forks": 60,
