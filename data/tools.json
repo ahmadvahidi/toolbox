@@ -17,8 +17,8 @@
         "cuda",
         "windows"
       ],
-      "stars": 4562,
-      "forks": 600,
+      "stars": 4564,
+      "forks": 601,
       "license": "NOASSERTION",
       "pushed": "2026-12-03",
       "archived": false
@@ -59,7 +59,7 @@
         "german",
         "local-ai"
       ],
-      "stars": 10491,
+      "stars": 10492,
       "forks": 1131,
       "license": "MIT",
       "pushed": "2026-12-01",
@@ -80,7 +80,7 @@
         "vm",
         "tiny11"
       ],
-      "stars": 22773,
+      "stars": 22776,
       "forks": 1717,
       "license": "none",
       "pushed": "2026-10-30",
@@ -123,7 +123,7 @@
         "cloudflare",
         "product-idea"
       ],
-      "stars": 2506,
+      "stars": 2507,
       "forks": 547,
       "license": "MIT",
       "pushed": "2026-12-03",
@@ -168,7 +168,7 @@
         "nextjs"
       ],
       "stars": 175,
-      "forks": 42,
+      "forks": 43,
       "license": "MIT",
       "pushed": "2026-12-01",
       "archived": false
@@ -211,8 +211,8 @@
         "mcp",
         "harness"
       ],
-      "stars": 315624,
-      "forks": 46261,
+      "stars": 315665,
+      "forks": 46269,
       "license": "MIT",
       "pushed": "2026-12-01",
       "archived": false
@@ -265,7 +265,7 @@
         "thumbnails",
         "gpu"
       ],
-      "stars": 3436,
+      "stars": 3438,
       "forks": 334,
       "license": "MIT",
       "pushed": "2026-09-24",
@@ -281,8 +281,8 @@
       "tags": [
         "animation"
       ],
-      "stars": 8173,
-      "forks": 792,
+      "stars": 8178,
+      "forks": 793,
       "license": "MIT",
       "pushed": "2026-11-28",
       "archived": false
@@ -297,7 +297,7 @@
       "tags": [
         "animation"
       ],
-      "stars": 2630,
+      "stars": 2637,
       "forks": 236,
       "license": "Apache-2.0",
       "pushed": "2026-11-05",
@@ -314,7 +314,7 @@
         "animation",
         "design"
       ],
-      "stars": 1719,
+      "stars": 1720,
       "forks": 342,
       "license": "NOASSERTION",
       "pushed": "2026-11-05",
@@ -330,8 +330,8 @@
       "tags": [
         "desktop"
       ],
-      "stars": 5366,
-      "forks": 443,
+      "stars": 5370,
+      "forks": 446,
       "license": "GPL-3.0",
       "pushed": "2026-12-03",
       "archived": false
@@ -411,7 +411,7 @@
       "tags": [
         "network"
       ],
-      "stars": 1580,
+      "stars": 1582,
       "forks": 206,
       "license": "MIT",
       "pushed": "2026-07-20",
@@ -428,8 +428,8 @@
         "llm",
         "local"
       ],
-      "stars": 137115,
-      "forks": 26450,
+      "stars": 137124,
+      "forks": 26455,
       "license": "MIT",
       "pushed": "2026-12-03",
       "archived": false,
@@ -464,7 +464,7 @@
       "tags": [
         "video"
       ],
-      "stars": 99811,
+      "stars": 99814,
       "forks": 9992,
       "license": "MIT",
       "pushed": "2026-09-24",
@@ -481,8 +481,8 @@
         "audio",
         "gpu"
       ],
-      "stars": 122080,
-      "forks": 13649,
+      "stars": 122123,
+      "forks": 13653,
       "license": "AGPL-3.0",
       "pushed": "2026-12-03",
       "archived": false
@@ -497,8 +497,8 @@
       "tags": [
         "business"
       ],
-      "stars": 50564,
-      "forks": 15823,
+      "stars": 50566,
+      "forks": 15821,
       "license": "MIT",
       "pushed": "2026-11-13",
       "archived": false
@@ -513,8 +513,8 @@
       "tags": [
         "productivity"
       ],
-      "stars": 79913,
-      "forks": 6421,
+      "stars": 79914,
+      "forks": 6422,
       "license": "AGPL-3.0",
       "pushed": "2026-11-15",
       "archived": false
@@ -529,8 +529,8 @@
       "tags": [
         "productivity"
       ],
-      "stars": 63682,
-      "forks": 6607,
+      "stars": 63695,
+      "forks": 6608,
       "license": "AGPL-3.0",
       "pushed": "2026-12-03",
       "archived": false
@@ -545,8 +545,8 @@
       "tags": [
         "business"
       ],
-      "stars": 40949,
-      "forks": 9978,
+      "stars": 40953,
+      "forks": 9977,
       "license": "NOASSERTION",
       "pushed": "2026-12-03",
       "archived": false
@@ -561,8 +561,8 @@
       "tags": [
         "video"
       ],
-      "stars": 25906,
-      "forks": 2481,
+      "stars": 25907,
+      "forks": 2482,
       "license": "NOASSERTION",
       "pushed": "2026-12-03",
       "archived": false
@@ -618,7 +618,7 @@
         "llm",
         "research"
       ],
-      "stars": 1323,
+      "stars": 1324,
       "forks": 174,
       "license": "NOASSERTION",
       "pushed": "2026-10-29",
@@ -707,7 +707,7 @@
         "webgl",
         "lip-sync"
       ],
-      "stars": 1671,
+      "stars": 1672,
       "forks": 174,
       "license": "Apache-2.0",
       "pushed": "2026-12-03",
@@ -728,8 +728,8 @@
         "urdf",
         "animation"
       ],
-      "stars": 18690,
-      "forks": 2255,
+      "stars": 18691,
+      "forks": 2256,
       "license": "Apache-2.0",
       "pushed": "2026-12-03",
       "archived": false
@@ -749,8 +749,8 @@
         "templates",
         "content"
       ],
-      "stars": 146718,
-      "forks": 21647,
+      "stars": 146725,
+      "forks": 21650,
       "license": "Apache-2.0",
       "pushed": "2026-12-02",
       "archived": false,
@@ -794,7 +794,7 @@
         "video",
         "crop"
       ],
-      "stars": 6695,
+      "stars": 6696,
       "forks": 1230,
       "license": "MIT",
       "pushed": "2026-11-30",
@@ -823,7 +823,7 @@
         "product",
         "video-format"
       ],
-      "stars": 11258,
+      "stars": 11271,
       "forks": 2075,
       "license": "MIT",
       "pushed": "2026-10-03",
@@ -867,7 +867,7 @@
         "quantization",
         "video-subject"
       ],
-      "stars": 10339,
+      "stars": 10340,
       "forks": 1610,
       "license": "Apache-2.0",
       "pushed": "2026-12-01",
@@ -890,7 +890,7 @@
         "writing"
       ],
       "stars": 179172,
-      "forks": 22800,
+      "forks": 22798,
       "license": "NOASSERTION",
       "pushed": "2026-12-03",
       "archived": false
@@ -909,8 +909,8 @@
         "cpu",
         "no-gpu"
       ],
-      "stars": 54446,
-      "forks": 6557,
+      "stars": 54456,
+      "forks": 6558,
       "license": "Apache-2.0",
       "pushed": "2026-12-03",
       "archived": false
@@ -922,7 +922,7 @@
       "what": "94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, plus an MCP route from blockout to engine export.",
       "verdict": "use",
       "verdict_note": "2026-11-17: shipped the 40 s tool-promo built from this repo - ALGORHYTHM youtube NuwRsp-nPRw, Instagram 18159702259524741. Facts re-verified on api.github.com (4,097 stars, MIT, 94 skills, last push 2026-11-06). Blender is not installed here, so the piece is a format-and-facts review, not a hands-on test.",
-      "stars": 5804,
+      "stars": 5812,
       "license": "MIT",
       "pushed": "2026-11-06",
       "tags": [
@@ -943,7 +943,7 @@
       "what": "Topic or keyword in, finished 9:16 video out: LLM script -> footage search keywords -> stock clips -> subtitles -> BGM -> render. WebUI plus HTTP API; provider-agnostic (many LLM keys, Pexels/Pixabay/Coverr or local material for footage).",
       "verdict": "consider",
       "verdict_note": "Checked 2026-11-18 by cloning it (341 MB, 359 py files, deps: moviepy 2.2.1, streamlit, faster-whisper, edge-tts, openai). Verified on api.github.com: 144,268 stars, MIT, created 2024-03-11, pushed 2026-11-18, not archived. NOT adopted as our engine, and the reason is measured, not aesthetic: it produces stock-footage explainers, and our channel's own retention data says the format that holds viewers is a made-up-looking claim proven by motion (35 s clip 53 % retention, 1038 views), not a stock-clip montage. Volume was never our bottleneck - topic consistency and retention were. It needs one free key we do not have (Pexels/Pixabay) OR video_source='local' with our own clips. Its 29 bundled mp3 beds under resource/songs are NOT usable: the repo is MIT for CODE, the audio provenance is unstated, so lifting them into monetised videos is a copyright risk. BEST POSITION: content. It is a strong dev-lane story (144k stars, one-keyword-to-video) and the cards for that short are built at team/formats/demo-moneyprinter/.",
-      "stars": 147395,
+      "stars": 147404,
       "license": "MIT",
       "pushed": "2026-12-03",
       "tags": [
@@ -955,7 +955,7 @@
       ],
       "status": "carded",
       "date": "2026-11-18",
-      "forks": 23796,
+      "forks": 23798,
       "archived": false
     },
     {
@@ -1017,7 +1017,7 @@
         "sound-design",
         "skills"
       ],
-      "stars": 273,
+      "stars": 275,
       "forks": 44,
       "license": "MIT",
       "pushed": "2026-10-25",
@@ -1037,7 +1037,7 @@
         "agents",
         "faceless"
       ],
-      "stars": 827,
+      "stars": 828,
       "forks": 124,
       "license": "MIT",
       "pushed": "2026-11-29",
@@ -1146,8 +1146,8 @@
         "quantization",
         "ternary"
       ],
-      "stars": 3279,
-      "forks": 355,
+      "stars": 3282,
+      "forks": 356,
       "license": "MIT",
       "pushed": "2026-12-02",
       "archived": false
@@ -1165,8 +1165,8 @@
         "motion",
         "html"
       ],
-      "stars": 95143,
-      "forks": 8968,
+      "stars": 95173,
+      "forks": 8972,
       "license": "Apache-2.0",
       "pushed": "2026-12-03",
       "archived": false
@@ -1184,8 +1184,8 @@
         "ffmpeg",
         "agent-tooling"
       ],
-      "stars": 13895,
-      "forks": 1091,
+      "stars": 13919,
+      "forks": 1092,
       "license": "MIT",
       "pushed": "2026-12-03",
       "archived": false
@@ -1202,7 +1202,7 @@
         "asr",
         "transcription"
       ],
-      "stars": 114081,
+      "stars": 114085,
       "forks": 13806,
       "license": "MIT",
       "pushed": "2026-08-31",
@@ -1220,8 +1220,8 @@
         "download",
         "media"
       ],
-      "stars": 212579,
-      "forks": 18858,
+      "stars": 212595,
+      "forks": 18861,
       "license": "Unlicense",
       "pushed": "2026-12-02",
       "archived": false
@@ -1258,8 +1258,8 @@
         "reels",
         "talking-head"
       ],
-      "stars": 1073,
-      "forks": 185,
+      "stars": 1077,
+      "forks": 186,
       "license": "MIT",
       "pushed": "2026-12-01",
       "archived": false
@@ -1277,7 +1277,7 @@
         "motion",
         "claim-check"
       ],
-      "stars": 2577,
+      "stars": 2582,
       "forks": 284,
       "license": "MIT",
       "pushed": "2026-11-18",
@@ -1314,8 +1314,8 @@
         "skills",
         "3d"
       ],
-      "stars": 4758,
-      "forks": 546,
+      "stars": 4763,
+      "forks": 547,
       "license": "MIT",
       "pushed": "2026-10-19",
       "archived": false
@@ -1333,7 +1333,7 @@
         "video",
         "motion-transfer"
       ],
-      "stars": 659,
+      "stars": 660,
       "forks": 62,
       "license": "none",
       "pushed": "2025-06-17",
@@ -1352,7 +1352,7 @@
         "editing",
         "agent"
       ],
-      "stars": 31889,
+      "stars": 31891,
       "forks": 3700,
       "license": "MIT",
       "pushed": "2026-10-08",
@@ -1371,7 +1371,7 @@
         "qa",
         "agent"
       ],
-      "stars": 171,
+      "stars": 172,
       "forks": 23,
       "license": "MIT",
       "pushed": "2026-10-16",
@@ -1390,7 +1390,7 @@
         "subtitles",
         "diarization"
       ],
-      "stars": 26450,
+      "stars": 26455,
       "forks": 2689,
       "license": "BSD-2-Clause",
       "pushed": "2026-11-21",
@@ -1446,7 +1446,7 @@
         "video",
         "scene-detection"
       ],
-      "stars": 5744,
+      "stars": 5745,
       "forks": 611,
       "license": "BSD-3-Clause",
       "pushed": "2026-12-02",
@@ -1501,7 +1501,7 @@
         "mcp",
         "editing"
       ],
-      "stars": 4569,
+      "stars": 4570,
       "forks": 518,
       "license": "MIT",
       "pushed": "2026-12-03",
@@ -1541,7 +1541,7 @@
       "stars": 83,
       "forks": 8,
       "license": "Apache-2.0",
-      "pushed": "2026-12-02",
+      "pushed": "2026-12-03",
       "archived": false
     },
     {
@@ -1557,7 +1557,7 @@
         "short-film",
         "generation"
       ],
-      "stars": 525,
+      "stars": 526,
       "forks": 67,
       "license": "MIT",
       "pushed": "2026-11-24",
@@ -1575,8 +1575,8 @@
         "video",
         "core"
       ],
-      "stars": 68791,
-      "forks": 14846,
+      "stars": 68797,
+      "forks": 14848,
       "license": "NOASSERTION",
       "pushed": "2026-12-03",
       "archived": false
@@ -1593,8 +1593,8 @@
         "video",
         "react"
       ],
-      "stars": 77404,
-      "forks": 6705,
+      "stars": 77416,
+      "forks": 6707,
       "license": "NOASSERTION",
       "pushed": "2026-12-03",
       "archived": false
@@ -1611,7 +1611,7 @@
         "skills",
         "remotion"
       ],
-      "stars": 8678,
+      "stars": 8683,
       "forks": 966,
       "license": "none",
       "pushed": "2026-12-02",
@@ -1630,7 +1630,7 @@
         "hyperframes",
         "shorts"
       ],
-      "stars": 3348,
+      "stars": 3350,
       "forks": 759,
       "license": "NOASSERTION",
       "pushed": "2026-10-14",
@@ -1649,8 +1649,8 @@
         "react",
         "ui"
       ],
-      "stars": 36044,
-      "forks": 1670,
+      "stars": 36048,
+      "forks": 1672,
       "license": "MIT",
       "pushed": "2026-12-03",
       "archived": false
@@ -1667,7 +1667,7 @@
         "animation",
         "lottie"
       ],
-      "stars": 32784,
+      "stars": 32785,
       "forks": 3009,
       "license": "MIT",
       "pushed": "2025-09-01",
@@ -1685,8 +1685,8 @@
         "animation",
         "js"
       ],
-      "stars": 31746,
-      "forks": 2522,
+      "stars": 31752,
+      "forks": 2524,
       "license": "none",
       "pushed": "2026-11-04",
       "archived": false
@@ -1704,7 +1704,7 @@
         "motion",
         "principles"
       ],
-      "stars": 4081,
+      "stars": 4082,
       "forks": 312,
       "license": "MIT",
       "pushed": "2026-11-23",
@@ -1722,8 +1722,8 @@
         "skills",
         "motion-graphics"
       ],
-      "stars": 1657,
-      "forks": 210,
+      "stars": 1660,
+      "forks": 211,
       "license": "NOASSERTION",
       "pushed": "2026-10-13",
       "archived": false
@@ -1781,7 +1781,7 @@
         "video",
         "paid"
       ],
-      "stars": 161,
+      "stars": 162,
       "forks": 24,
       "license": "GPL-3.0",
       "pushed": "2026-12-01",
@@ -1819,8 +1819,8 @@
         "agent-skill",
         "shorts"
       ],
-      "stars": 374,
-      "forks": 23,
+      "stars": 377,
+      "forks": 24,
       "license": "Apache-2.0",
       "pushed": "2026-11-30",
       "archived": false
@@ -1868,8 +1868,8 @@
         "modding",
         "pipeline"
       ],
-      "stars": 86,
-      "forks": 8,
+      "stars": 88,
+      "forks": 9,
       "license": "Apache-2.0",
       "pushed": "2026-11-24",
       "archived": false
@@ -2003,8 +2003,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 120158,
-      "forks": 37133,
+      "stars": 120166,
+      "forks": 37135,
       "license": "MIT",
       "pushed": "2026-12-03",
       "archived": false
@@ -2020,8 +2020,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 1912,
-      "forks": 147,
+      "stars": 1915,
+      "forks": 148,
       "license": "MIT",
       "pushed": "2026-10-12",
       "archived": false
@@ -2054,7 +2054,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 1103,
+      "stars": 1104,
       "forks": 142,
       "license": "MIT",
       "pushed": "2026-11-08",
@@ -2071,8 +2071,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 101669,
-      "forks": 7053,
+      "stars": 101676,
+      "forks": 7054,
       "license": "Apache-2.0",
       "pushed": "2026-12-03",
       "archived": false
@@ -2092,6 +2092,25 @@
       "forks": 126,
       "license": "MIT",
       "pushed": "2026-11-20",
+      "archived": false
+    },
+    {
+      "name": "IPv6 dokodemo-door panel tunnel",
+      "repo": "",
+      "what": "Technique forwarded by Ahmad (credit: Pouya): users hit the Iran box on :8000, 3x-ui dokodemo-door forwards raw TCP over IPv6 to the abroad node's vmess inbound on :8000, Marzban host points at the Iran IPv4 so the node IP never reaches users.",
+      "verdict": "consider",
+      "why": "Tested what is testable on our own fleet 2026-12-03: both VPS have native IPv6 with working egress (2a02:7b40:5eb0:edae::1 and 2a02:7b40:c287:5d83::1), ping6 DE1->DE2 3/3 packets 0% loss, and a raw TCP byte transfer over IPv6 on an arbitrary port (9999) arrived intact - so the dokodemo hop would carry it. Not tested: the Iran->abroad leg, which is the whole premise (needs an Iranian box with IPv6 and an ISP that routes v6 abroad). Three problems in the pasted version: (1) the hop is plain TCP, vmess AEAD inside only - no TLS/REALITY camouflage, so DPI sees bulk TCP to a foreign v6 address on 8000, and IPv6 is only less policed, not unfiltered; (2) dokodemo-door is an unauthenticated open relay - anyone finding Iran:8000 gets forwarded, so firewall 8000 to the node's v6 and monitor; (3) the JSON sets network=tcp but puts Host headers under wsSettings, where xray ignores them, and Marzban host ALPN/Request Host do nothing when security=none - so either terminate TLS at the node with a real cert, or drop those fields.",
+      "status": "checked",
+      "date": "2026-12-03",
+      "tags": [
+        "intake",
+        "network",
+        "vpn"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "license": "",
+      "pushed": "",
       "archived": false
     }
   ]
