@@ -106,3 +106,21 @@ Reel DgTtfWuB5-a (@patch_gg, "pixel effects are all code", 38.5 s, 10.5k likes) 
   (mean abs diff 0.000-0.001 on a 0-255 luma scale) while neighbours move 0.7-3.9. Hit times were taken from the
   effect metadata (windup offset + JSON `hits[].t`, cross-checked against a right-side brightness scan), and low
   thumps sit on each contact. Frame sheet: `pixelfx-acts-verify-2026-12-04.png`.
+
+## Ran and used today (2026-12-04, batch after the owner's standing order)
+
+Owner's rule restated: every forwarded repo gets used in real videos, continuously, mixed together — not left as a
+one-off test. This batch took the un-intaked forwards from the last few days (100x-engineer-skill, Mundo) and put
+five repos into one clip.
+
+- **100x-engineer-skill** — ran the suite: 1123 tests, 1075 pass, 45 skipped, 3 fail (all npm packaging), `validate ok`.
+  `consider`, not installed: needs a global CLI and its own skill loader.
+- **Mundo** — real renderer needs 8 GPUs; ran the geometry instead. `scripts/proxy_flythrough.py` rebuilt the example
+  room from its 48 depth frames into 11.96 M points and rendered a 60-frame flythrough (`output/proxy-flythrough.mp4`).
+  `watch`, with a working CPU path.
+- **Assembled video** — `/opt/data/workspace/repo-montage/five-repos-vertical.mp4`, 28.2 s, 1080x1920, 60 fps:
+  Mundo flythrough + ascii.rest capture + three pixelfx effects + a pixelfx acted move + counted 100x test results,
+  each behind a repo card. Copied to `docs/artifacts/repo-montage-2026-12-04.mp4`.
+- **Kit written down** — `skills/creative/pixel-fx/references/repo-to-video-kit.md`: which repos render here, the
+  commands, and the render pitfalls that each cost a rerun (--bg none, size-mismatched concat, overlay keeping the
+  long input, boxed footage, ':' in drawtext, aurora OOM on this 7 GB box).
