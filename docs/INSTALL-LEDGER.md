@@ -75,3 +75,16 @@ GitHub API the same day, full reading in `downloads/DgiCkN2A4un/NOTES.md`.
 - **LDtk / Goxel / Bfxr / Laigter** — `park`: game levels, voxels Blender already does, no binary and no
   licence (Bfxr), no Linux asset (Laigter).
 - Measured claim: "over 40,000 stars between them" → 42,794, so the one quantitative claim in the reel holds.
+
+## Ran and used today (2026-12-04, second item)
+
+Reel DgTtfWuB5-a (@patch_gg, "pixel effects are all code", 38.5 s, 10.5k likes) -> **pixelfx** (patch-gg/pixelfx).
+
+- Cloned to `/opt/data/workspace/pixelfx`; 244 effects / 21 categories, MIT, 11,175 stars.
+- Real outputs, all on this headless box with no GPU: `fire/campfire` rendered 90 frames in 0.85 s
+  (`contact.png`, `anim.gif`, `anim.mp4`), `check.mjs` clean, `--sheet` produced a 1280x1152 sprite sheet plus
+  Aseprite-style JSON, and a 12-effect 4x3 montage encoded to 1182x744 H.264 in 4.1 s.
+- Adopted: the repo's own Claude skill became `creative/pixel-fx` in the skill library (adapted frontmatter +
+  local-path block). Trigger for further work: the next pixel-diorama short needs particles, fire or a
+  sprite-sheet overlay — then it is a five-line call, not a new pipeline.
+- Verdict `use`. Notes: `downloads/DgTtfWuB5-a/NOTES.md`.
