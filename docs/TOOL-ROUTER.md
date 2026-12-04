@@ -37,6 +37,7 @@ Rules:
 | Local LLM for batch text | **llama.cpp** (2B at usable speed) | **colibri** / **Edge0** for big MoE, 6-11 tok/s | see entry `why` for measured tok/s |
 | PDF / DOCX deliverable | `pdf`, `docx`, `persian-rtl-documents` skills | `branded-pdf-presentation` | `img2pdf` for slide-per-page |
 | Code work by another agent | `claude-code` / `codex` / `opencode` skills | ECC `consider` — only the missing phase checklists | — |
+| Prove a gate can fail (mutation score on a small pure function) | **100x checker** `consider` — copy `skills/100x/assets/property-checker.mjs`, model the block, `100x verify mutate` | hand-typed failing run; nothing else measures this | clone `/opt/data/workspace/100x-skill`, example + numbers in `toolbox/docs/examples/100x-quota-gate/` (16 states exhaustive, 44/50 caught) |
 | Network / VPN (Iran) | **usque** (WARP/MASQUE) | rVPN `consider` (needs a VPS) | skill `censorship-circumvention` |
 | Remember / recall | `gabimaru-memory` SQLite+FTS5 | `toolbox` repo for tool verdicts | `workspace/gabimaru-memory/brief.py` |
 
