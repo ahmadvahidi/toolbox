@@ -152,5 +152,41 @@
    "info_json": "/opt/data/workspace/toolbox-repo/out/ytdlp-2026-12-04.info.json",
    "poster": "/opt/data/workspace/toolbox-repo/out/ytdlp-2026-12-04-poster.jpg"
   }
+ },
+ {
+  "date": "2026-12-04",
+  "tool": "ffmpeg-skill",
+  "what": "one Reels delivery from a real clip (540x960 -> 1080x1920, 15 s trim, -14 LUFS) plus the skill's own delivery check and a contact sheet",
+  "cmd": [
+   "/opt/data/skills/.venv/bin/python",
+   "/opt/data/workspace/toolbox-repo/tools/jobs/ffmpeg_skill.py",
+   "--out",
+   "/opt/data/workspace/toolbox-repo/out/reels-2026-12-04.mp4"
+  ],
+  "rc": 0,
+  "out": "/opt/data/workspace/toolbox-repo/out/reels-2026-12-04.mp4",
+  "evidence": {
+   "tool": "ffmpeg-skill",
+   "source": "/opt/data/workspace/toolbox-repo/out/surface-wrap-demo-2026-12-01.mp4",
+   "source_size": [
+    540,
+    960
+   ],
+   "out_size": [
+    1080,
+    1920
+   ],
+   "duration": 15.0,
+   "bytes": 9110610,
+   "fps": 30.0,
+   "loudness_lufs": "-15.2 LUFS",
+   "true_peak": "-1.3 dBTP",
+   "trim": "15.000 s, 540x960, 30.0 fps, picture and sound",
+   "export": "15.000 s, 1080x1920, 30.0 fps, picture and sound",
+   "check_status": "completed",
+   "check_fails": [],
+   "check_rows": 13,
+   "tiles": "/opt/data/workspace/toolbox-repo/out/reels-2026-12-04-tiles.png"
+  }
  }
 ]

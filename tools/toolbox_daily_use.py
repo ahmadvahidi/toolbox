@@ -88,6 +88,11 @@ JOBS = {
         "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "ffmpeg_skill.py"),
                 "--out", os.path.join(ROOT, "out", "reels-{date}.mp4")],
     },
+    "pixelfx": {
+        "what": "one code-drawn pixel effect (rotates by day) rendered to a dated mp4 — real footage for a short",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "pixelfx.py"),
+                "--out", os.path.join(ROOT, "out", "pixelfx-{date}.mp4")],
+    },
     "yt-dlp": {
         "what": "one licence-safe 12 s 720p section (CC-BY open movie) + metadata JSON + "
                 "poster frame — the source-intake step every reel/fact-check/B-roll depends on",
