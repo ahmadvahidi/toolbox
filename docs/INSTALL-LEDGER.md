@@ -98,3 +98,11 @@ Reel DgTtfWuB5-a (@patch_gg, "pixel effects are all code", 38.5 s, 10.5k likes) 
   Checked its screen numbers against the tree: 244 effects / 21 categories and 12 moves correct, "61 acted effects"
   is now 73, and the fireball-throw card's "freeze 130 ms" is actually 0.18 s (wind-up 0.42 s is right). Acted
   sheets rendered for the two moves to prove the JSON timing exists. Notes: `downloads/DfSZuNNoIpN/NOTES.md`.
+
+- **Second, harder self-test (acts)**: `docs/artifacts/pixelfx-acts-timing-2026-12-04.mp4` — 1080x1920, 60 fps, 13.5 s.
+  Four acted moves (`arrow-shot`, `sword-combo`, `holy-smite`, `fireball-throw`) rendered via `act.mjs --mp4` with the
+  stock character and a target, then cut so each hit lands on its own timing: the hit-stop is a real 0.18 s hold
+  inserted with `tpad=clone`, and it was measured, not assumed — frames 7-16 after the arrow hit are pixel-identical
+  (mean abs diff 0.000-0.001 on a 0-255 luma scale) while neighbours move 0.7-3.9. Hit times were taken from the
+  effect metadata (windup offset + JSON `hits[].t`, cross-checked against a right-side brightness scan), and low
+  thumps sit on each contact. Frame sheet: `pixelfx-acts-verify-2026-12-04.png`.
