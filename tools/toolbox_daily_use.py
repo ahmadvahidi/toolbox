@@ -88,6 +88,12 @@ JOBS = {
         "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "ffmpeg_skill.py"),
                 "--out", os.path.join(ROOT, "out", "reels-{date}.mp4")],
     },
+    "yt-dlp": {
+        "what": "one licence-safe 12 s 720p section (CC-BY open movie) + metadata JSON + "
+                "poster frame — the source-intake step every reel/fact-check/B-roll depends on",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "yt_dlp.py"),
+                "--out", os.path.join(ROOT, "out", "ytdlp-{date}.mp4"), "--date", "{date}"],
+    },
 }
 
 

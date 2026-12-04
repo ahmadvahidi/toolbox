@@ -118,5 +118,39 @@
    "check_rows": 13,
    "tiles": "/opt/data/workspace/toolbox-repo/out/reels-2026-12-03-tiles.png"
   }
+ },
+ {
+  "date": "2026-12-04",
+  "tool": "yt-dlp",
+  "what": "one licence-safe 12 s 720p section (CC-BY open movie) + metadata JSON + poster frame \u2014 the source-intake step every reel/fact-check/B-roll depends on",
+  "cmd": [
+   "/opt/data/skills/.venv/bin/python",
+   "/opt/data/workspace/toolbox-repo/tools/jobs/yt_dlp.py",
+   "--out",
+   "/opt/data/workspace/toolbox-repo/out/ytdlp-2026-12-04.mp4",
+   "--date",
+   "2026-12-04"
+  ],
+  "rc": 0,
+  "out": "/opt/data/workspace/toolbox-repo/out/ytdlp-2026-12-04.mp4",
+  "evidence": {
+   "tool": "yt-dlp",
+   "version": "2026.10.26",
+   "source_url": "https://www.youtube.com/watch?v=R6MlUcmOul8",
+   "source_title": "Tears of Steel - Blender VFX Open Movie",
+   "licence": "CC-BY 3.0",
+   "owner": "Blender",
+   "section": "120-132s",
+   "duration": 12.01,
+   "bytes": 890044,
+   "size": [
+    1280,
+    534
+   ],
+   "vcodec": "av1",
+   "acodec": "opus",
+   "info_json": "/opt/data/workspace/toolbox-repo/out/ytdlp-2026-12-04.info.json",
+   "poster": "/opt/data/workspace/toolbox-repo/out/ytdlp-2026-12-04-poster.jpg"
+  }
  }
 ]
