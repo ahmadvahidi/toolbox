@@ -88,3 +88,8 @@ Reel DgTtfWuB5-a (@patch_gg, "pixel effects are all code", 38.5 s, 10.5k likes) 
   local-path block). Trigger for further work: the next pixel-diorama short needs particles, fire or a
   sprite-sheet overlay — then it is a five-line call, not a new pipeline.
 - Verdict `use`. Notes: `downloads/DgTtfWuB5-a/NOTES.md`.
+
+- Own test built the same day from that library: `docs/artifacts/pixelfx-test-vertical.mp4` — 1080x1920, 15.2 s,
+  H.264, four scenes (campfire, magic-circle-cast, firework-burst, campfire recoloured to `PAL.ice`) plus an
+  end card, all rendered with `--bg none` and composited in ffmpeg. Palette swap proved numerically:
+  mean RGB of the lit pixels (86,68,57) red vs (48,66,85) blue. Frame check: `pixelfx-test-verify-2026-12-04.jpg`.
