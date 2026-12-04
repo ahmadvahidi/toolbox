@@ -93,3 +93,8 @@ Reel DgTtfWuB5-a (@patch_gg, "pixel effects are all code", 38.5 s, 10.5k likes) 
   H.264, four scenes (campfire, magic-circle-cast, firework-burst, campfire recoloured to `PAL.ice`) plus an
   end card, all rendered with `--bg none` and composited in ffmpeg. Palette swap proved numerically:
   mean RGB of the lit pixels (86,68,57) red vs (48,66,85) blue. Frame check: `pixelfx-test-verify-2026-12-04.jpg`.
+
+- **pixelfx, second reel** (DfSZuNNoIpN, @ekimakes, 52.7 s, 3,762 likes) — duplicate library, no re-install by design.
+  Checked its screen numbers against the tree: 244 effects / 21 categories and 12 moves correct, "61 acted effects"
+  is now 73, and the fireball-throw card's "freeze 130 ms" is actually 0.18 s (wind-up 0.42 s is right). Acted
+  sheets rendered for the two moves to prove the JSON timing exists. Notes: `downloads/DfSZuNNoIpN/NOTES.md`.
