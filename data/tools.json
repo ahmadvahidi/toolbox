@@ -211,7 +211,7 @@
         "mcp",
         "harness"
       ],
-      "stars": 316505,
+      "stars": 316506,
       "forks": 46359,
       "license": "MIT",
       "pushed": "2026-12-01",
@@ -330,7 +330,7 @@
       "tags": [
         "desktop"
       ],
-      "stars": 5595,
+      "stars": 5596,
       "forks": 465,
       "license": "GPL-3.0",
       "pushed": "2026-12-04",
@@ -481,7 +481,7 @@
         "audio",
         "gpu"
       ],
-      "stars": 122743,
+      "stars": 122745,
       "forks": 13731,
       "license": "AGPL-3.0",
       "pushed": "2026-12-04",
@@ -546,7 +546,7 @@
         "business"
       ],
       "stars": 41003,
-      "forks": 9996,
+      "forks": 9995,
       "license": "NOASSERTION",
       "pushed": "2026-12-04",
       "archived": false
@@ -2127,7 +2127,7 @@
         "video",
         "agents"
       ],
-      "stars": 188,
+      "stars": 189,
       "forks": 18,
       "license": "Apache-2.0",
       "pushed": "2026-11-24",
@@ -2330,7 +2330,7 @@
       "repo": "DeadInternetStudios/100x-engineer-skill",
       "what": "Agent skill + CLI (Node >=22) for Claude Code, Cursor, Codex and Pi: it writes the spec first, cuts the work into small pure blocks, model-checks each block exhaustively with a bundled dependency-free explicit-state checker, checks the seams, has a second model review the code and screens, and keeps a per-property ledger with a mutation score proving each check can fail",
       "verdict": "consider",
-      "why": "Ran it, not read it: 2026-12-04, node 26.12.1, shallow clone, 100x init, then a model of our own upload quota gate (one short per channel per day, one long per week, nothing without a review verdict of ok) - the bundled checker visited all 16 reachable states / 32 transitions exhaustively and passed guards, postconditions, pinned fields, purity, deadlock, coverage and liveness. Then 100x verify mutate planted 50 single-edit defects in the 13-line gate and caught 40 (80 pct); every survivor was readable, and 6 of them were a real gap in MY model (unknown channel/kind never tried) - after adding that refusal probe it caught 44 of 50 (88 pct). The 4 left are 2 error-message string edits (equivalent, nothing observable changes) and 2 cases where the checker counts any thrown error as a refusal, so deleting the 'unknown kind' guard still throws a TypeError and passes - that is the tool's honest limit: it ties the model to the real function, it does not assert which error. Artifacts: /opt/data/workspace/100x-run/quota-gate (verify/ledger.tsv, verify/mutation/quota.txt, verify/red/quota.txt), clone /opt/data/workspace/100x-skill. Provenance: MIT repo, 4234 stars / 413 forks, created 2026-11-23 (11 days old), pushed daily; it says openly in UPSTREAM.md + NOTICE.md that it was built from cursor/plugins pstack (MIT, Lauren Tan) and lists what was adapted, so 'by a former Cursor engineer' is the author's biography, not a from-scratch protocol. Cost is the catch the reel hides: the repo is free, the runs are not - the README itself says a normal run takes hours and uses a good part of a Claude Pro/Max or OpenAI plan, mockup mode ~15 min, and lite preset config for small plans; a second model doing the review needs a second model configured. 'Formally verified' means bounded model checking of small pure blocks with the parameter values you listed, and the README prints that distinction itself; it also links an external test that planted 92 defects and got 85, so nothing here proves a whole app. The author's '1000+ PRs a month, under 2 pct rolled back' is a self-report with no artifact behind it. Reel hygiene: 34 s, 720x1280, trending-opensource account, caption is a CTA to gittrend.io and 'comment ship' - the repo is public and needs no DM step; all six sampled frames are the same README page at a different scroll position with kinetic text over it, so the clip shows no running product, only the document. Our slot: not adopted as a dependency yet because our gates are Python and this is a JS/TS checker, and it needs a paid coding agent that we do not drive in this pipeline; the immediately usable part is the ledger + mutation score discipline, which is exactly what our review and motion gates lack (we assert passes, we never measure whether a check can fail). Promote to use when a JS/TS surface or a Python port exists and one of our gates ships with a mutation score.",
+      "why": "Ran it, not read it: 2026-12-04, node 26.12.1, shallow clone, 100x init, then a model of our own upload quota gate (one short per channel per day, one long per week, nothing without a review verdict of ok) - the bundled checker visited all 16 reachable states / 32 transitions exhaustively and passed guards, postconditions, pinned fields, purity, deadlock, coverage and liveness. Then 100x verify mutate planted 50 single-edit defects in the 13-line gate and caught 40 (80 pct); every survivor was readable, and 6 of them were a real gap in MY model (unknown channel/kind never tried) - after adding that refusal probe it caught 44 of 50 (88 pct). The 4 left are 2 error-message string edits (equivalent, nothing observable changes) and 2 cases where the checker counts any thrown error as a refusal, so deleting the 'unknown kind' guard still throws a TypeError and passes - that is the tool's honest limit: it ties the model to the real function, it does not assert which error. Artifacts: docs/examples/100x-quota-gate/ in this repo (quota.mjs, verify/check.mjs, ledger.tsv, history.tsv, mutation-quota.txt, red-quota.txt), working tree /opt/data/workspace/100x-run/quota-gate, clone /opt/data/workspace/100x-skill. Provenance: MIT repo, 4234 stars / 413 forks, created 2026-11-23 (11 days old), pushed daily; it says openly in UPSTREAM.md + NOTICE.md that it was built from cursor/plugins pstack (MIT, Lauren Tan) and lists what was adapted, so 'by a former Cursor engineer' is the author's biography, not a from-scratch protocol. Cost is the catch the reel hides: the repo is free, the runs are not - the README itself says a normal run takes hours and uses a good part of a Claude Pro/Max or OpenAI plan, mockup mode ~15 min, and lite preset config for small plans; a second model doing the review needs a second model configured. 'Formally verified' means bounded model checking of small pure blocks with the parameter values you listed, and the README prints that distinction itself; it also links an external test that planted 92 defects and got 85, so nothing here proves a whole app. The author's '1000+ PRs a month, under 2 pct rolled back' is a self-report with no artifact behind it. Reel hygiene: 34 s, 720x1280, trending-opensource account, caption is a CTA to gittrend.io and 'comment ship' - the repo is public and needs no DM step; all six sampled frames are the same README page at a different scroll position with kinetic text over it, so the clip shows no running product, only the document. Our slot: not adopted as a dependency yet because our gates are Python and this is a JS/TS checker, and it needs a paid coding agent that we do not drive in this pipeline; the immediately usable part is the ledger + mutation score discipline, which is exactly what our review and motion gates lack (we assert passes, we never measure whether a check can fail). Promote to use when a JS/TS surface or a Python port exists and one of our gates ships with a mutation score.",
       "status": "checked",
       "date": "2026-12-04",
       "tags": [

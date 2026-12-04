@@ -1,0 +1,38 @@
+# made by 100x verify mutate
+# command: node verify/check.mjs
+# defect: quota.mjs:3 word: 'dopeak' becomes 'algorhythm'
+# exit: 1
+# digest: 44b22e8f2b3df27f
+FAIL  quota. a planted defect made the check fail at quota.mjs:3: word: 'dopeak' becomes 'algorhythm' (exit 1)
+Model upload quota gate, two channels. 4 states, 4 transitions, deepest path 2.
+Exhaustive. Every reachable state was visited, so a pass is a proof for this model and these bounds.
+  assumes a day is one run of the model: the counters start at zero and nothing resets them
+  assumes the review verdict is one word: ok, missing or fail
+  assumes two channels and two kinds, one each per period
+  assumes every step that stays possible is eventually taken (strong fairness)
+pass  inv:quota-never-exceeded. 4 states checked, exhaustive
+pass  inv:counters-whole-and-non-negative. 4 states checked, exhaustive
+FAIL  guard:short-dopeak. the model allows short-dopeak("ok") but the implementation refused it: unknown channel (and 3 more). Steps: short-dopeak("ok").
+pass  post:short-dopeak. 0 transitions checked, exhaustive
+pass  pinned:short-dopeak. the step never ran, so no field was asked about
+pass  values:short-dopeak. tried ["ok","missing","fail"]. They are not all numbers, so zero, a negative and a fraction are not asked for
+pass  guard:short-algorhythm. 12 enabled and refused cases agree with the implementation, every refusal an error, exhaustive
+pass  post:short-algorhythm. 2 transitions checked, exhaustive
+pass  pinned:short-algorhythm. short pinned. Each was asked against up to 1 other values, a sample and not a proof
+pass  values:short-algorhythm. tried ["ok","missing","fail"]. They are not all numbers, so zero, a negative and a fraction are not asked for
+FAIL  guard:long-dopeak. the model allows long-dopeak("ok") but the implementation refused it: unknown channel (and 3 more). Steps: long-dopeak("ok").
+pass  post:long-dopeak. 0 transitions checked, exhaustive
+pass  pinned:long-dopeak. the step never ran, so no field was asked about
+pass  values:long-dopeak. tried ["ok","missing","fail"]. They are not all numbers, so zero, a negative and a fraction are not asked for
+pass  guard:long-algorhythm. 12 enabled and refused cases agree with the implementation, every refusal an error, exhaustive
+pass  post:long-algorhythm. 2 transitions checked, exhaustive
+pass  pinned:long-algorhythm. long pinned. Each was asked against up to 1 other values, a sample and not a proof
+pass  values:long-algorhythm. tried ["ok","missing","fail"]. They are not all numbers, so zero, a negative and a fraction are not asked for
+pass  guard:invalid-inputs. 16 enabled and refused cases agree with the implementation, every refusal an error, exhaustive
+pass  post:invalid-inputs. 0 transitions checked, exhaustive
+pass  pinned:invalid-inputs. the step never ran, so no field was asked about
+pass  values:invalid-inputs. tried ["nope:short","dopeak:reel","dopeak:",":short"], but in no state could the step run, so no guard was asked about any of it
+pass  pure. no apply changed its input
+pass  deadlock. every state has a step or is a stopping point, exhaustive
+FAIL  coverage. these steps were never possible in any reachable state: short-dopeak, long-dopeak. Check the model, or mark one optional.
+FAIL  live:every-kind-fills. from {"short":{"dopeak":0,"algorhythm":0},"long":{"dopeak":0,"algorhythm":0}} the run can stay away from to forever. It gets stuck at {"short":{"dopeak":0,"algorhythm":1},"long":{"dopeak":0,"algorhythm":1}}. Steps: short-algorhythm("ok"), long-algorhythm("ok").

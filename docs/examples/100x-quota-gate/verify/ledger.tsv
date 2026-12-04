@@ -1,0 +1,2 @@
+id	kind	property	covers	covers_hash	command	level	red	status	checked_at	commit	ran_hash
+quota	postcondition	After any accepted upload the counter of that kind and channel is exactly one, and no other counter moves; an upload without a review verdict of ok is refused	quota.mjs	19681b0c57ed3991	node verify/check.mjs	exhaustive	verify/red/quota.txt	holds	2026-12-04T20:06:16Z	no-commit	19681b0c57ed3991

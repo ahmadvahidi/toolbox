@@ -1,0 +1,8 @@
+ts	id	event	commit	hash	note	result
+2026-12-04T20:05:40Z	quota	add	no-commit	19681b0c57ed3991	After any accepted upload the counter of that kind and channel is exactly one, and no other counter moves; an upload without a review verdict of ok is refused	unchecked
+2026-12-04T20:05:42Z	quota	run	no-commit	19681b0c57ed3991	exit 0, 0 s	holds
+2026-12-04T20:05:55Z	quota	mutate	no-commit	19681b0c57ed3991	killed 40 (1 by a timeout), survived 10, invalid 0. 50 planted. Report in verify/mutation/quota.txt	killed 40 of 50
+2026-12-04T20:06:06Z	quota	run	no-commit	19681b0c57ed3991	exit 1, 0 s	broken
+2026-12-04T20:06:12Z	quota	run	no-commit	19681b0c57ed3991	exit 1, 0.1 s	broken
+2026-12-04T20:06:16Z	quota	run	no-commit	19681b0c57ed3991	exit 0, 0 s	holds
+2026-12-04T20:06:29Z	quota	mutate	no-commit	19681b0c57ed3991	killed 44 (1 by a timeout), survived 6, invalid 0. 50 planted. Report in verify/mutation/quota.txt	killed 44 of 50
