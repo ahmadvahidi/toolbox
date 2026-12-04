@@ -17,7 +17,7 @@
         "cuda",
         "windows"
       ],
-      "stars": 4645,
+      "stars": 4646,
       "forks": 622,
       "license": "NOASSERTION",
       "pushed": "2026-12-03",
@@ -211,7 +211,7 @@
         "mcp",
         "harness"
       ],
-      "stars": 316280,
+      "stars": 316281,
       "forks": 46325,
       "license": "MIT",
       "pushed": "2026-12-01",
@@ -464,7 +464,7 @@
       "tags": [
         "video"
       ],
-      "stars": 99855,
+      "stars": 99856,
       "forks": 10010,
       "license": "MIT",
       "pushed": "2026-09-24",
@@ -481,8 +481,8 @@
         "audio",
         "gpu"
       ],
-      "stars": 122541,
-      "forks": 13701,
+      "stars": 122542,
+      "forks": 13702,
       "license": "AGPL-3.0",
       "pushed": "2026-12-04",
       "archived": false
@@ -1146,7 +1146,7 @@
         "quantization",
         "ternary"
       ],
-      "stars": 3396,
+      "stars": 3397,
       "forks": 368,
       "license": "MIT",
       "pushed": "2026-12-04",
@@ -1165,7 +1165,7 @@
         "motion",
         "html"
       ],
-      "stars": 95681,
+      "stars": 95682,
       "forks": 9044,
       "license": "Apache-2.0",
       "pushed": "2026-12-04",
@@ -1213,7 +1213,7 @@
       "repo": "yt-dlp/yt-dlp",
       "what": "A feature-rich command-line audio/video downloader",
       "verdict": "use",
-      "why": "Already installed (/opt/data/home/.local/bin/yt-dlp) and used daily; today it fetched the forwarded Instagram reel DfNzF_VsBY9 (1.48 MB vp9+aac, 1080x1920) plus its metadata JSON (like_count 987, upload_date 2026-11-01) in one command. 211k stars, Unlicense, pushed 2026-11-24. No change needed; recorded so the ledger stops missing the tool everything else depends on.",
+      "why": "Already installed (/opt/data/home/.local/bin/yt-dlp) and used daily; today it fetched the forwarded Instagram reel DfNzF_VsBY9 (1.48 MB vp9+aac, 1080x1920) plus its metadata JSON (like_count 987, upload_date 2026-11-01) in one command. 211k stars, Unlicense, pushed 2026-11-24. No change needed; recorded so the ledger stops missing the tool everything else depends on. Daily-use slot 2026-12-04: wired as tools/jobs/yt_dlp.py and run for real — 12.01 s of Tears of Steel (Blender, CC-BY 3.0) at 1280x534, av1+opus, 890,044 B, section 120-132 s, plus .info.json and a poster frame in out/ytdlp-2026-12-04.*; yt-dlp 2026.10.26. The source cycle is limited to CC-BY/PD open movies + the forwarded clip so every daily artifact stays publishable.",
       "status": "used",
       "date": "2026-11-30",
       "tags": [
@@ -1649,7 +1649,7 @@
         "react",
         "ui"
       ],
-      "stars": 36072,
+      "stars": 36073,
       "forks": 1675,
       "license": "MIT",
       "pushed": "2026-12-04",
