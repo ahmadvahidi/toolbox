@@ -56,3 +56,22 @@ entry that is *not* installed with `[not installed]`; the verdict vocabulary is 
 - A tool is `use` only after it ran on real input here — a README is not a verdict.
 - Marking something `[not installed]` is not a downgrade: it is the difference between "we can" and "we do".
 - Every new reel/repo gets a line in `index.md` **and** a row here if it is not installed.
+
+## Ran and used today (2026-12-04)
+
+Reel DgiCkN2A4un (@thedudecommits, "10 free game-dev tools", 42.8 s) — ten repos checked against the
+GitHub API the same day, full reading in `downloads/DgiCkN2A4un/NOTES.md`.
+
+- **Blockbench 5.2.4** — ran the web build in headless Chromium, built a cube through the app's JS API and
+  exported it with the app's own OBJ codec: `downloads/DgiCkN2A4un/try/blockbench_cube.obj`, 690 B,
+  8 vertices, 6 quad faces. Verdict `use`, no install needed. First asset-generation tool we can drive
+  from the agent without a desktop.
+- **Furnace v0.6.8.3 (Linux x86_64)** — downloaded and extracted 37.6 MB, exec fails with
+  `libGL.so.1: cannot open shared object file`; no X server, no xvfb, GUI-only SDL app. Verdict `watch`.
+- **Pixelorama / Material Maker / Dust3D** — `consider`: Linux builds exist (32.4 / 98.9 / 36.7 MB), all
+  GUI-only, so none was run. Triggers recorded per entry in `index.md`.
+- **Rigby2D** — `watch`: 450 stars, seven weeks old, but ships an `Rigby2D-AI.mcpb` MCP bundle and
+  Godot/Pixi/Phaser/Unity/Defold/Ren'Py runtimes. Revisit when a 2D character short needs rigging.
+- **LDtk / Goxel / Bfxr / Laigter** — `park`: game levels, voxels Blender already does, no binary and no
+  licence (Bfxr), no Linux asset (Laigter).
+- Measured claim: "over 40,000 stars between them" → 42,794, so the one quantitative claim in the reel holds.
