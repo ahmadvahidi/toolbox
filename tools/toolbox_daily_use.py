@@ -152,11 +152,15 @@ def main():
         return 0
     cmd = job["cmd"]
     if cmd and job.get("scene_cycle"):
-        scene = scene_for(today)
-        if not scene:
-            sys.exit("codevember-kit has no material yet (run codevember_material.py sync)")
+        cyc = job["scene_cycle"]
+        if cyc is True:            # Codevember: scenes come from the kit's state.json
+            scene = scene_for(today)
+            if not scene:
+                sys.exit("codevember-kit has no material yet (run codevember_material.py sync)")
+        else:                      # a per-job list of scene ids (pixelart-gaussiansplat, ink-studio)
+            scene = cyc[today.toordinal() % len(cyc)]
         cmd = [c.replace("{scene}", scene).replace("{date}", today.isoformat()) for c in cmd]
-        os.makedirs(os.path.join(KIT, "out"), exist_ok=True)
+        os.makedirs(os.path.join(ROOT, "out"), exist_ok=True)
     if cmd and job.get("effect_cycle"):
         cyc = job["effect_cycle"]
         effect = cyc[today.toordinal() % len(cyc)]
