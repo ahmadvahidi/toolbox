@@ -82,6 +82,14 @@ JOBS = {
         # outside the MIT licence and must not end up in an published artifact.
         "scene_cycle": ["hello", "lighthouse"],
     },
+    "shapeshift-labs-ink-studio": {
+        "what": "one vertical pixel-art splat clip (CPU-rendered APNG -> mp4, no browser) from a "
+                "scene that rotates by day",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "ink_splat.py"),
+                "--scene", "{scene}", "--to", "4", "--fps", "12",
+                "--out", os.path.join(ROOT, "out", "inksplat-{date}.mp4")],
+        "scene_cycle": ["watcher", "idol", "bench", "cabinet"],
+    },
     "ffmpeg-skill": {
         "what": "one Reels delivery from a real clip (540x960 -> 1080x1920, 15 s trim, -14 LUFS) "
                 "plus the skill's own delivery check and a contact sheet",

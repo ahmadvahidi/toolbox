@@ -81,7 +81,7 @@
         "tiny11"
       ],
       "stars": 22815,
-      "forks": 1719,
+      "forks": 1718,
       "license": "none",
       "pushed": "2026-10-30",
       "archived": false
@@ -428,8 +428,8 @@
         "llm",
         "local"
       ],
-      "stars": 137545,
-      "forks": 26622,
+      "stars": 137547,
+      "forks": 26623,
       "license": "MIT",
       "pushed": "2026-12-05",
       "archived": false,
@@ -481,7 +481,7 @@
         "audio",
         "gpu"
       ],
-      "stars": 123429,
+      "stars": 123433,
       "forks": 13825,
       "license": "AGPL-3.0",
       "pushed": "2026-12-05",
@@ -922,7 +922,7 @@
       "what": "94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, plus an MCP route from blockout to engine export.",
       "verdict": "use",
       "verdict_note": "2026-11-17: shipped the 40 s tool-promo built from this repo - ALGORHYTHM youtube NuwRsp-nPRw, Instagram 18159702259524741. Facts re-verified on api.github.com (4,097 stars, MIT, 94 skills, last push 2026-11-06). Blender is not installed here, so the piece is a format-and-facts review, not a hands-on test.",
-      "stars": 6014,
+      "stars": 6015,
       "license": "MIT",
       "pushed": "2026-11-06",
       "tags": [
@@ -1165,8 +1165,8 @@
         "motion",
         "html"
       ],
-      "stars": 96170,
-      "forks": 9125,
+      "stars": 96172,
+      "forks": 9126,
       "license": "Apache-2.0",
       "pushed": "2026-12-05",
       "archived": false
@@ -2341,7 +2341,7 @@
         "codex",
         "devtools"
       ],
-      "stars": 4461,
+      "stars": 4463,
       "forks": 420,
       "license": "MIT",
       "pushed": "2026-12-05",
@@ -2517,7 +2517,7 @@
       "repo": "siliconjungle/shapeshift-labs-ink-studio",
       "what": "Pixel-art Gaussian splat toolkit that renders on the CPU from Node — no GPU, no browser. Cloned and run here 2026-12-05: `render watcher --t 2.6 --colored` -> 900x620 in 2.0 s, 112,465 splats, 14-colour palette, 225x155 art pixels at 4 screen px; `turn --n 8` -> 8-angle sheet 2400x840 in 3.4 s; `clip --from 0 --to 6 --fps 12` -> 72-frame animated PNG; `render examples/sculpt.js` (our own JS scene) 0.3 s. Zero runtime deps, MIT, 1,562 stars / 121 forks, created 2026-11-16. This is the motion path for the pixel-splat look on this box: the browser viewer of the sibling repo runs at 1 fps under software WebGL2.",
       "verdict": "use",
-      "why": "Pixel-art Gaussian splat toolkit that renders on the CPU from Node — no GPU, no browser. Cloned and run here 2026-12-05: `render watcher --t 2.6 --colored` -> 900x620 in 2.0 s, 112,465 splats, 14-colour palette, 225x155 art pixels at 4 screen px; `turn --n 8` -> 8-angle sheet 2400x840 in 3.4 s; `clip --from 0 --to 6 --fps 12` -> 72-frame animated PNG; `render examples/sculpt.js` (our own JS scene) 0.3 s. Zero runtime deps, MIT, 1,562 stars / 121 forks, created 2026-11-16. This is the motion path for the pixel-splat look on this box: the browser viewer of the sibling repo runs at 1 fps under software WebGL2.",
+      "why": "Pixel-art Gaussian splat toolkit that renders on the CPU from Node — no GPU, no browser. Cloned and run here 2026-12-05: `render watcher --t 2.6 --colored` -> 900x620 in 2.0 s, 112,465 splats, 14-colour palette, 225x155 art pixels at 4 screen px; `turn --n 8` -> 8-angle sheet 2400x840 in 3.4 s; `clip --from 0 --to 6 --fps 12` -> 72-frame animated PNG; `render examples/sculpt.js` (our own JS scene) 0.3 s. Zero runtime deps, MIT, 1,562 stars / 121 forks, created 2026-11-16. This is the motion path for the pixel-splat look on this box: the browser viewer of the sibling repo runs at 1 fps under software WebGL2. Scheduled: tools/jobs/ink_splat.py wired into toolbox_daily_use JOBS as 'shapeshift-labs-ink-studio' (scene rotates daily); first run wrote out/inksplat-2026-12-05.mp4, 1080x1920, 3 s, 36 frames.",
       "status": "used",
       "date": "2026-12-05",
       "tags": [
@@ -2527,7 +2527,8 @@
       "forks": 121,
       "license": "MIT",
       "pushed": "2026-11-26",
-      "archived": false
+      "archived": false,
+      "artifact": "out/inksplat-2026-12-05.mp4 (1080x1920, 3 s, 36 frames, H.264) + evidence in workspace/pixel-splat/evidence/"
     }
   ]
 }

@@ -16,8 +16,8 @@ Stars are a snapshot, not a quality score.
 |---|---|---|---:|---|---|
 | ✅ in use | **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** | A feature-rich command-line audio/video downloader | 213,124 | Unlicense | 2026-12-05 |
 | ✅ in use | **[prompts.chat](https://github.com/f/prompts.chat)** | Open prompt + agent-skill library (2,916 prompts incl. 650 image and 89 video, 177 multi-file agent skills) with a stateless MCP endpoint and a Claude Code plugin | 179,322 | NOASSERTION | 2026-12-05 |
-| ✅ in use | **[llama.cpp](https://github.com/ggml-org/llama.cpp)** | CPU/GPU inference for GGUF models | 137,545 | MIT | 2026-12-05 |
-| ✅ in use | **[hyperframes](https://github.com/heygen-com/hyperframes)** | Open-source AI video editor: edit your own footage, or create and remake any video with Claude | 96,170 | Apache-2.0 | 2026-12-05 |
+| ✅ in use | **[llama.cpp](https://github.com/ggml-org/llama.cpp)** | CPU/GPU inference for GGUF models | 137,547 | MIT | 2026-12-05 |
+| ✅ in use | **[hyperframes](https://github.com/heygen-com/hyperframes)** | Open-source AI video editor: edit your own footage, or create and remake any video with Claude | 96,172 | Apache-2.0 | 2026-12-05 |
 | ✅ in use | **[FFmpeg](https://github.com/FFmpeg/FFmpeg)** | Mirror of https://git.ffmpeg.org/ffmpeg.git | 68,945 | NOASSERTION | 2026-12-05 |
 | ✅ in use | **[colibri](https://github.com/JustVugg/colibri)** | C engine that streams MoE expert weights from NVMe, so 300B-1.5T models (GLM-5.2 744B, DeepSeek V4, Kimi K3) run on CPU-only machines; OpenAI/Anthropic API, dashboard, MCP server | 54,912 | Apache-2.0 | 2026-12-03 |
 | ✅ in use | **[GSAP](https://github.com/greensock/GSAP)** | GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScr | 31,858 | none | 2026-11-04 |
@@ -28,7 +28,7 @@ Stars are a snapshot, not a quality score.
 | ✅ in use | **[Edge0 (edge0-infer)](https://github.com/Edge0-AI/Edge0)** | Streaming MoE inference engine: 35B-A3B (Qwen3.6-35B-A3B, 4-bit) with expert weights on SSD, a trained prerouter and Recover-LoRA | 10,979 | Apache-2.0 | 2026-12-01 |
 | ✅ in use | **[Pocket TTS](https://github.com/kyutai-labs/pocket-tts)** | CPU-only text-to-speech with voice cloning: 100M model (1.9M for English), 7 languages (en/fr/de/pt/it/es/nl), streaming with ~200 ms first chunk, Python API + CLI, MIT | 10,507 | MIT | 2026-12-03 |
 | ✅ in use | **[auto-editor](https://github.com/WyattBlue/auto-editor)** | Effort free video editing! | 6,319 | Unlicense | 2026-12-05 |
-| ✅ in use | **[blender-skills](https://github.com/arjun988/blender-skills)** | 94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, plus an MCP route from blockout to engine export. | 6,014 | MIT | 2026-11-06 |
+| ✅ in use | **[blender-skills](https://github.com/arjun988/blender-skills)** | 94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, plus an MCP route from blockout to engine export. | 6,015 | MIT | 2026-11-06 |
 | ✅ in use | **[PySceneDetect](https://github.com/Breakthrough/PySceneDetect)** | :movie_camera: Python and OpenCV-based scene cut/transition detection program & library. | 5,763 | BSD-3-Clause | 2026-12-05 |
 | ✅ in use | **[ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase)** | Clawd character kit for p5.brush: 31 acted emotions, an 11s demo, ANIMATION_GUIDE | 3,481 | MIT | 2026-09-24 |
 | ✅ in use | **[code-animation-prompts](https://github.com/XiaoyeCodes/code-animation-prompts)** | 341 code-rendered animation styles with prompts | 1,766 | NOASSERTION | 2026-11-05 |
@@ -54,7 +54,7 @@ Stars are a snapshot, not a quality score.
 | 🟡 consider | **[huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion)** | Claude skill collection for hand-drawn and painterly motion | 8,293 | MIT | 2026-12-05 |
 | 🟡 consider | **[AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator)** | Long-form -> 9:16 shorts: faster-whisper transcription, LLM highlight ranking (OpenAI/Gemini), OpenCV face-tracking crop | 6,715 | MIT | 2026-11-30 |
 | 🟡 consider | **[threejs-skills](https://github.com/CloudAI-X/threejs-skills)** | None | 4,862 | MIT | 2026-10-19 |
-| 🟡 consider | **[100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** | Agent skill + CLI (Node >=22) for Claude Code, Cursor, Codex and Pi: it writes the spec first, cuts the work into small pure blocks, model-checks each block exhaustively with a bundled dependency-free explicit-state checker, checks the seams, has a second model review the code and screens, and keeps a per-property ledger with a mutation score proving each check can fail | 4,461 | MIT | 2026-12-05 |
+| 🟡 consider | **[100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** | Agent skill + CLI (Node >=22) for Claude Code, Cursor, Codex and Pi: it writes the spec first, cuts the work into small pure blocks, model-checks each block exhaustively with a bundled dependency-free explicit-state checker, checks the seams, has a second model review the code and screens, and keeps a per-property ledger with a mutation score proving each check can fail | 4,463 | MIT | 2026-12-05 |
 | 🟡 consider | **[motion-design-skill](https://github.com/LottieFiles/motion-design-skill)** | Universal motion design principles for AI agents — timing, easing, choreography, and Disney ani | 4,167 | MIT | 2026-11-23 |
 | 🟡 consider | **[herk-edit-kit](https://github.com/nateherkai/herk-edit-kit)** | Herk Edit Kit by Nate Herk: edit videos, reels, and YouTube Shorts with Codex or Claude Code. 1 | 3,395 | NOASSERTION | 2026-10-14 |
 | 🟡 consider | **[anidoodle](https://github.com/alexgreensh/anidoodle)** | Animated doodle/sketch skill for Claude | 2,750 | Apache-2.0 | 2026-11-05 |
@@ -78,7 +78,7 @@ Stars are a snapshot, not a quality score.
 | 🟡 consider | **[motion-graphics-skills](https://github.com/Mort1d/motion-graphics-skills)** | Showreel-grade motion graphics from code, with an original soundtrack for every video. An Agent | 87 | NOASSERTION | 2026-09-30 |
 | 🟡 consider | **[Masque Config Generator](https://github.com/DarknessShade/Masque-Generator)** | One-page generator for Xray WARP-over-MASQUE configs (P-256 keys) | 73 | MIT | 2026-12-02 |
 | 🟡 consider | **IPv6 dokodemo-door panel tunnel** | Technique forwarded by Ahmad (credit: Pouya): users hit the Iran box on :8000, 3x-ui dokodemo-door forwards raw TCP over IPv6 to the abroad node's vmess inbound on :8000, Marzban host points at the Iran IPv4 so the node IP never reaches users. | — |  |  |
-| 👀 watch | **[VoiceStudio](https://github.com/debpalash/VoiceStudio)** | Local voice cloning and dubbing (ElevenLabs alternative) | 123,429 | AGPL-3.0 | 2026-12-05 |
+| 👀 watch | **[VoiceStudio](https://github.com/debpalash/VoiceStudio)** | Local voice cloning and dubbing (ElevenLabs alternative) | 123,433 | AGPL-3.0 | 2026-12-05 |
 | 👀 watch | **[three.js](https://github.com/mrdoob/three.js)** | forwarded by Ahmad, captured from the download backlog; metadata only, not evaluated yet | 120,391 | MIT | 2026-12-05 |
 | 👀 watch | **[playwright](https://github.com/microsoft/playwright)** | forwarded by Ahmad, captured from the download backlog; metadata only, not evaluated yet | 101,875 | Apache-2.0 | 2026-12-05 |
 | 👀 watch | **[commander.js](https://github.com/tj/commander.js)** | forwarded by Ahmad, captured from the download backlog; metadata only, not evaluated yet | 28,469 | MIT | 2026-12-04 |
