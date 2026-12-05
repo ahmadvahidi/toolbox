@@ -124,3 +124,9 @@ five repos into one clip.
 - **Kit written down** — `skills/creative/pixel-fx/references/repo-to-video-kit.md`: which repos render here, the
   commands, and the render pitfalls that each cost a rerun (--bg none, size-mismatched concat, overlay keeping the
   long input, boxed footage, ':' in drawtext, aurora OOM on this 7 GB box).
+
+- **pixelfx, third reel** (DfPWqLBR03K, @sarim_dev1r, 24 s, 3,573 likes) — same library, one new claim: "character effects need
+  adapting to your own sprite". Verified and sharpened: passing a fully repainted actor object changes 0 of 24,144,480 rendered
+  bytes (`tools/actor_swap.mjs`), because `drawActor()` draws the built-in sprite table and only exposes `actor.pixels` to effects
+  that tint the body. A custom character therefore means editing the renderer, not passing an option.
+- **Artifact from it**: `docs/artifacts/actor-swap-vertical.mp4` — 11.6 s, 1080x1920, 60 fps split-screen proving the 0-byte diff.
