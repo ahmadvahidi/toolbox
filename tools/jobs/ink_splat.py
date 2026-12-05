@@ -10,7 +10,8 @@ to the screen.
         --scene watcher --out out/inksplat-2026-12-05.mp4
 
 Measured on this box (6 CPU, 7 GB, no GPU): 900x620 still = 2.0 s, 8-angle sheet = 3.4 s,
-1080x1920 portrait clip at 12 fps = ~2 s per frame, so 72 frames ≈ 2.5 min.
+1080x1920 portrait clip at 12 fps = 1.38 s per frame measured, so 72 frames ≈ 1.7 min
+(600x420 runs at 1.24 s/frame).
 
 Two things the first runs taught:
   * The CLI writes an APNG, not an mp4 — encode with ffmpeg and keep `flags=neighbor`, a

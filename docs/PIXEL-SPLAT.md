@@ -30,7 +30,8 @@ Measured 2026-12-05:
 | `render watcher --t 2.6 --colored` | 900x620 PNG, 112,465 splats, 14-colour palette, 225x155 art pixels at 4 screen px each | 2.0 s draw / 5.2 s total |
 | `render examples/sculpt.js --colored` | 900x620 PNG from our own JS scene | 0.3 s |
 | `turn watcher --n 8` | 2400x840 sheet, 8 consistent angles | 3.4 s |
-| `clip watcher --from 0 --to 6 --fps 12` | 72-frame animated PNG | ~2 s/frame |
+| `clip watcher --from 0 --to 6 --fps 12` | 72-frame animated PNG (600x420) | 1 m 29 s total = 1.24 s/frame |
+| `clip ... --w 1080 --h 1920` | 36-frame portrait APNG -> mp4 | 49.7 s total = 1.38 s/frame |
 | `stats watcher` | 112,465 splats, 1.7 ms/frame animation work, 1.1 MB/frame to the GPU | instant |
 
 Authoring is one JS module returning `{ id, name, seed, build(seed) }`; the API is

@@ -16,7 +16,7 @@ Stars are a snapshot, not a quality score.
 |---|---|---|---:|---|---|
 | ✅ in use | **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** | A feature-rich command-line audio/video downloader | 213,124 | Unlicense | 2026-12-05 |
 | ✅ in use | **[prompts.chat](https://github.com/f/prompts.chat)** | Open prompt + agent-skill library (2,916 prompts incl. 650 image and 89 video, 177 multi-file agent skills) with a stateless MCP endpoint and a Claude Code plugin | 179,322 | NOASSERTION | 2026-12-05 |
-| ✅ in use | **[llama.cpp](https://github.com/ggml-org/llama.cpp)** | CPU/GPU inference for GGUF models | 137,548 | MIT | 2026-12-05 |
+| ✅ in use | **[llama.cpp](https://github.com/ggml-org/llama.cpp)** | CPU/GPU inference for GGUF models | 137,549 | MIT | 2026-12-05 |
 | ✅ in use | **[hyperframes](https://github.com/heygen-com/hyperframes)** | Open-source AI video editor: edit your own footage, or create and remake any video with Claude | 96,172 | Apache-2.0 | 2026-12-05 |
 | ✅ in use | **[FFmpeg](https://github.com/FFmpeg/FFmpeg)** | Mirror of https://git.ffmpeg.org/ffmpeg.git | 68,945 | NOASSERTION | 2026-12-05 |
 | ✅ in use | **[colibri](https://github.com/JustVugg/colibri)** | C engine that streams MoE expert weights from NVMe, so 300B-1.5T models (GLM-5.2 744B, DeepSeek V4, Kimi K3) run on CPU-only machines; OpenAI/Anthropic API, dashboard, MCP server | 54,912 | Apache-2.0 | 2026-12-03 |
@@ -51,7 +51,7 @@ Stars are a snapshot, not a quality score.
 | 🟡 consider | **[video-use](https://github.com/browser-use/video-use)** | Edit videos with coding agents | 31,948 | MIT | 2026-10-08 |
 | 🟡 consider | **[silero-vad](https://github.com/snakers4/silero-vad)** | Silero VAD: pre-trained enterprise-grade Voice Activity Detector | 10,832 | MIT | 2026-11-26 |
 | 🟡 consider | **[skills](https://github.com/remotion-dev/skills)** | Agent Skills | 8,816 | none | 2026-12-02 |
-| 🟡 consider | **[huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion)** | Claude skill collection for hand-drawn and painterly motion | 8,293 | MIT | 2026-12-05 |
+| 🟡 consider | **[huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion)** | Claude skill collection for hand-drawn and painterly motion | 8,294 | MIT | 2026-12-05 |
 | 🟡 consider | **[AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator)** | Long-form -> 9:16 shorts: faster-whisper transcription, LLM highlight ranking (OpenAI/Gemini), OpenCV face-tracking crop | 6,715 | MIT | 2026-11-30 |
 | 🟡 consider | **[threejs-skills](https://github.com/CloudAI-X/threejs-skills)** | None | 4,862 | MIT | 2026-10-19 |
 | 🟡 consider | **[100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** | Agent skill + CLI (Node >=22) for Claude Code, Cursor, Codex and Pi: it writes the spec first, cuts the work into small pure blocks, model-checks each block exhaustively with a bundled dependency-free explicit-state checker, checks the seams, has a second model review the code and screens, and keeps a per-property ledger with a mutation score proving each check can fail | 4,464 | MIT | 2026-12-05 |
@@ -78,7 +78,7 @@ Stars are a snapshot, not a quality score.
 | 🟡 consider | **[motion-graphics-skills](https://github.com/Mort1d/motion-graphics-skills)** | Showreel-grade motion graphics from code, with an original soundtrack for every video. An Agent | 87 | NOASSERTION | 2026-09-30 |
 | 🟡 consider | **[Masque Config Generator](https://github.com/DarknessShade/Masque-Generator)** | One-page generator for Xray WARP-over-MASQUE configs (P-256 keys) | 73 | MIT | 2026-12-02 |
 | 🟡 consider | **IPv6 dokodemo-door panel tunnel** | Technique forwarded by Ahmad (credit: Pouya): users hit the Iran box on :8000, 3x-ui dokodemo-door forwards raw TCP over IPv6 to the abroad node's vmess inbound on :8000, Marzban host points at the Iran IPv4 so the node IP never reaches users. | — |  |  |
-| 👀 watch | **[VoiceStudio](https://github.com/debpalash/VoiceStudio)** | Local voice cloning and dubbing (ElevenLabs alternative) | 123,433 | AGPL-3.0 | 2026-12-05 |
+| 👀 watch | **[VoiceStudio](https://github.com/debpalash/VoiceStudio)** | Local voice cloning and dubbing (ElevenLabs alternative) | 123,434 | AGPL-3.0 | 2026-12-05 |
 | 👀 watch | **[three.js](https://github.com/mrdoob/three.js)** | forwarded by Ahmad, captured from the download backlog; metadata only, not evaluated yet | 120,391 | MIT | 2026-12-05 |
 | 👀 watch | **[playwright](https://github.com/microsoft/playwright)** | forwarded by Ahmad, captured from the download backlog; metadata only, not evaluated yet | 101,875 | Apache-2.0 | 2026-12-05 |
 | 👀 watch | **[commander.js](https://github.com/tj/commander.js)** | forwarded by Ahmad, captured from the download backlog; metadata only, not evaluated yet | 28,469 | MIT | 2026-12-04 |
