@@ -222,5 +222,27 @@
    "info_json": "/opt/data/workspace/toolbox-repo/out/ytdlp-2026-12-05.info.json",
    "poster": "/opt/data/workspace/toolbox-repo/out/ytdlp-2026-12-05-poster.jpg"
   }
+ },
+ {
+  "date": "2026-12-06",
+  "tool": "Pocket TTS",
+  "what": "one German narration line spoken by the local 100M CPU model (mp3 + measured duration/RTF)",
+  "cmd": [
+   "/opt/data/skills/.venv/bin/python",
+   "/opt/data/workspace/toolbox-repo/tools/jobs/pocket_tts.py",
+   "--out-dir",
+   "/opt/data/workspace/toolbox-repo/out"
+  ],
+  "rc": 0,
+  "out": "/opt/data/workspace/toolbox-repo/out/pockettts-2026-12-06.mp3",
+  "evidence": {
+   "tool": "Pocket TTS",
+   "text": "Der Aufbau ist einfach: erst die eine Szene, dann die Bewegung, am Ende der Ton.",
+   "audio_s": 5.12,
+   "wall_s": 14.79,
+   "rtf": 0.35,
+   "bytes": 83372,
+   "cmd": "pocket-tts/wrapper german alba"
+  }
  }
 ]
