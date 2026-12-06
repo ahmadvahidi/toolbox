@@ -130,3 +130,18 @@ five repos into one clip.
   bytes (`tools/actor_swap.mjs`), because `drawActor()` draws the built-in sprite table and only exposes `actor.pixels` to effects
   that tint the body. A custom character therefore means editing the renderer, not passing an option.
 - **Artifact from it**: `docs/artifacts/actor-swap-vertical.mp4` — 11.6 s, 1080x1920, 60 fps split-screen proving the 0-byte diff.
+
+## Ran and used today (2026-12-06)
+
+- **Leira PixelFX 1.7.31** (Leira-Studio/leira-pixelfx, reel DgkhYKSBHCm) — `use` for the export path,
+  `watch` for the desktop build. AppImage 118,648,808 B, sha256 matches the project page; its Electron
+  binary stops at `libgtk-3.so.0: cannot open shared object file` (no GTK on this host, not a broken build).
+  The release's `leira-web-1.7.31.html` (4.62 MB) is the entire app, so it was driven in this box's Chromium:
+  exported `campfire` → 91 PNGs (90 frames) + Aseprite-style JSON + `PixelFXImporter.cs`.
+  Catalogue counted from the release's own `effects.json`: **552 effects = 244 MIT + 218 © Leira + 90 CC0**.
+  The 244 MIT ones are the library we already run: frame-identical to our local pixelfx render on all 90 frames
+  after un-premultiplying (max channel diff 1). Artifact `docs/artifacts/leira-pixelfx-plate-2026-12-06.mp4`
+  (1080x1920, 6.0 s) via `tools/jobs/leira_pixelfx.py`, wired into `JOBS["leira-pixelfx"]`.
+  **Trigger to revisit the desktop build:** a host with GTK3 (a desktop VM or Ahmad's Windows box) — there the
+  scene editor and the 218 Leira effects are usable interactively; here only the web build is.
+  **Do not publish the © Leira effects.** Only MIT/CC0 are granted, and the job script enforces that from `effects.json`.

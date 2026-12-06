@@ -101,6 +101,11 @@ JOBS = {
         "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "pixelfx.py"),
                 "--out", os.path.join(ROOT, "out", "pixelfx-{date}.mp4")],
     },
+    "leira-pixelfx": {
+        "what": "one 1080x1920 plate from an MIT/CC0 Leira PixelFX sprite export (rotates over exports/)",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "leira_pixelfx.py"),
+                "--out", os.path.join(ROOT, "out", "leira-plate-{date}.mp4")],
+    },
     "yt-dlp": {
         "what": "one licence-safe 12 s 720p section (CC-BY open movie) + metadata JSON + "
                 "poster frame — the source-intake step every reel/fact-check/B-roll depends on",
