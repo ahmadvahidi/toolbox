@@ -101,6 +101,11 @@ JOBS = {
         "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "pixelfx.py"),
                 "--out", os.path.join(ROOT, "out", "pixelfx-{date}.mp4")],
     },
+    "SCRAPSODY": {
+        "what": "one 1080x1920 plate from the rebuilt fire-spread sim (spread, embers, collapse, smoke, water)",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "fire_spread.py"),
+                "--out", os.path.join(ROOT, "out", "fire-spread-{date}.mp4"), "--frames", "660"],
+    },
     "leira-pixelfx": {
         "what": "one 1080x1920 plate from an MIT/CC0 Leira PixelFX sprite export (rotates over exports/)",
         "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "leira_pixelfx.py"),

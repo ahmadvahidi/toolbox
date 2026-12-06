@@ -145,3 +145,14 @@ five repos into one clip.
   **Trigger to revisit the desktop build:** a host with GTK3 (a desktop VM or Ahmad's Windows box) — there the
   scene editor and the 218 Leira effects are usable interactively; here only the web build is.
   **Do not publish the © Leira effects.** Only MIT/CC0 are granted, and the job script enforces that from `effects.json`.
+
+## Ran and used today (2026-12-06) — SCRAPSODY
+
+- **SCRAPSODY** (reel DgbikL6J3sN, @mindstream.games) — `watch`. Steam app 5562400, release
+  2027-01-29, €9.99, no demo, Windows/macOS: nothing could be installed or played, and nothing here
+  claims a play session. The reel's five claims were rebuilt instead in `tools/jobs/fire_spread.py`
+  (135×240 cells): front **3.1 cells/s**, **596/1036** flammable cells burned, **393** ember-sparked
+  ignitions with the furthest ember **70 cells** ahead, house **517 → 77** wood cells, **collapse 16.7 s**,
+  **air zero 10.4 s**, **water extinguish 16.67 s**. Artifact
+  `docs/artifacts/scrapsody-fire-sim-2026-12-06.mp4` (1080×1920, 22.0 s), wired as `JOBS["SCRAPSODY"]`.
+  **Trigger to revisit the game:** 2027-01-29, on the Windows box.
