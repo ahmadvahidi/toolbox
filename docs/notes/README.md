@@ -1,0 +1,19 @@
+# Notes
+
+Deep-dive notes that are too long for an index line. One file per subject, dated at the top, with the
+sources that were live when it was written. If a note and a source disagree later, re-check the source.
+
+| note | filed | one line |
+|---|---|---|
+| [rsa-factoring-state-2026.md](rsa-factoring-state-2026.md) | 2026-12-06 | What the RSA-260 record means, and the arithmetic that puts RSA-2048 ~10^7 years out of reach |
+| [xui-client-removal.md](xui-client-removal.md) | 2026-12-06 | Deleting one 3x-ui client for real: DB tables, config regen, shared-secret rotation, handshake proof |
+| [daily-automation-map.md](daily-automation-map.md) | 2026-12-06 | The 58-job cron fleet by hour, and the four rules it converged on |
+| [anymachine.md](anymachine.md) | 2026-11-21 | `apekshik/anymachine`: reference images → one Python script → Blender geometry, verified by running it |
+| [inferssd.md](inferssd.md) | — | SSD-resident inference notes |
+
+Rules for a note here:
+
+- Numbers come with the date they were true and a link. No "roughly" without a source.
+- If it is a procedure, it ends with the command that *proves* it worked, not with "restart the service".
+- Nothing secret: no keys, tokens, UUIDs, passwords or full addresses of private hosts. A note that needs
+  a credential says where it lives on the machine instead.
