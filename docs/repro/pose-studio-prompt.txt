@@ -1,0 +1,5 @@
+Combine the 3 provided reference images into one complete image of a character:
+• [Image 1 (portrait reference)]: keep the face shape, features and temperament of the person in image 1; hairstyle: "Short · Standard".
+• [Image 2 (costume reference)]: dress the character in the complete outfit from image 2 ("Ivory frill knit denim mini skirt coat socks white sneakers"; ivory frill knit denim mini skirt coat socks white sneakers), reproducing the fabric and cut.
+• [Image 3 (pose reference)]: follow the body posture and camera perspective of image 3 ("Leaning-Back Sit · One Knee Up", Front); use the skeleton/pose only and ignore the mannequin material.
+• [Style]: Realistic commercial-photography quality, 85mm portrait lens, soft natural lighting, true skin texture and fabric detail, 8k resolution. Balanced proportions, natural hands and facial features, consistent lighting.
