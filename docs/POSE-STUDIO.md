@@ -66,3 +66,17 @@ cd /opt/data/workspace/pose-studio && pnpm install --frozen-lockfile && pnpm bui
 
 Artifacts: `docs/artifacts/pose-studio-overlay-2026-12-07.png`,
 `docs/artifacts/pose-studio-bundle-2026-12-07.jpg`.
+
+## What was built with it (2026-12-07)
+
+`docs/artifacts/pose-studio-plate-2026-12-07.jpg` (1200x1500) — a lookbook plate from the exact
+three references the extension picked, not a model output: the portrait graded and cropped as the
+hero, the costume and the mannequin pose as the reference strip, the generated prompt transcribed
+in the copy. Deterministic PIL build, `docs/repro/pose-studio-plate.py`, ~0.5 s.
+
+Why it is not a generated image: every image lane reachable from this box refused today —
+`GOOGLE_API_KEY` → 429 `free_tier_requests limit: 0` on both `gemini-3-pro-image-preview` and
+`gemini-2.5-flash-image`; OpenRouter → **402** "requires at least $1.00 in balance" for image
+output (credits: 0); keyless pollinations exposes one text2img model (`sana`) with no reference
+input, and two attempts scored 4/10 with the art-director check (wrong garment, feet cropped,
+pollinations watermark). The recipe itself is ready: three refs + prompt, one send away.
