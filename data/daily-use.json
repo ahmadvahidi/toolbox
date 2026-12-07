@@ -65,21 +65,6 @@
    "--out",
    "/opt/data/workspace/toolbox-repo/out/handbook-2026-12-01-topographic-lines.png"
   ],
-  "rc": 1,
-  "out": "/opt/data/workspace/toolbox-repo/out/handbook-2026-12-01-topographic-lines.png"
- },
- {
-  "date": "2026-12-01",
-  "tool": "Animation Handbook",
-  "what": "one clean 1080x1920 plate from one zero-dependency handbook effect (real browser render)",
-  "cmd": [
-   "/opt/data/skills/.venv/bin/python",
-   "/opt/data/workspace/animation-handbook-kit/effect_plate.py",
-   "topographic-lines",
-   "--still",
-   "--out",
-   "/opt/data/workspace/toolbox-repo/out/handbook-2026-12-01-topographic-lines.png"
-  ],
   "rc": 0,
   "out": "/opt/data/workspace/toolbox-repo/out/handbook-2026-12-01-topographic-lines.png"
  },
@@ -117,40 +102,6 @@
    "check_fails": [],
    "check_rows": 13,
    "tiles": "/opt/data/workspace/toolbox-repo/out/reels-2026-12-03-tiles.png"
-  }
- },
- {
-  "date": "2026-12-04",
-  "tool": "yt-dlp",
-  "what": "one licence-safe 12 s 720p section (CC-BY open movie) + metadata JSON + poster frame \u2014 the source-intake step every reel/fact-check/B-roll depends on",
-  "cmd": [
-   "/opt/data/skills/.venv/bin/python",
-   "/opt/data/workspace/toolbox-repo/tools/jobs/yt_dlp.py",
-   "--out",
-   "/opt/data/workspace/toolbox-repo/out/ytdlp-2026-12-04.mp4",
-   "--date",
-   "2026-12-04"
-  ],
-  "rc": 0,
-  "out": "/opt/data/workspace/toolbox-repo/out/ytdlp-2026-12-04.mp4",
-  "evidence": {
-   "tool": "yt-dlp",
-   "version": "2026.10.26",
-   "source_url": "https://www.youtube.com/watch?v=R6MlUcmOul8",
-   "source_title": "Tears of Steel - Blender VFX Open Movie",
-   "licence": "CC-BY 3.0",
-   "owner": "Blender",
-   "section": "120-132s",
-   "duration": 12.01,
-   "bytes": 890044,
-   "size": [
-    1280,
-    534
-   ],
-   "vcodec": "av1",
-   "acodec": "opus",
-   "info_json": "/opt/data/workspace/toolbox-repo/out/ytdlp-2026-12-04.info.json",
-   "poster": "/opt/data/workspace/toolbox-repo/out/ytdlp-2026-12-04-poster.jpg"
   }
  },
  {
@@ -243,6 +194,101 @@
    "rtf": 0.35,
    "bytes": 83372,
    "cmd": "pocket-tts/wrapper german alba"
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "tool": "PySceneDetect",
+  "what": "cut map of the newest real clips in out/ (scene starts, shot lengths) + contact sheet of every shot start \u2014 the input for yt-edit / yt-shorts",
+  "cmd": [
+   "/opt/data/skills/.venv/bin/python",
+   "/opt/data/workspace/toolbox-repo/tools/jobs/pyscenedetect_cuts.py",
+   "--clip",
+   "auto",
+   "--out",
+   "/opt/data/workspace/toolbox-repo/out/cuts-2026-12-07.jpg"
+  ],
+  "rc": 0,
+  "out": "/opt/data/workspace/toolbox-repo/out/cuts-2026-12-07.jpg",
+  "evidence": {
+   "clips": [
+    {
+     "clip": "/opt/data/workspace/toolbox-repo/out/fire-spread-2026-12-06.mp4",
+     "codec": "h264",
+     "duration_s": 22.0,
+     "size": [
+      1080,
+      1920
+     ],
+     "cuts": 0,
+     "proxy": null,
+     "shot_starts_s": [
+      0.0
+     ],
+     "shot_lens_s": [
+      22.0
+     ]
+    },
+    {
+     "clip": "/opt/data/workspace/toolbox-repo/out/leira-plate-2026-12-06.mp4",
+     "codec": "h264",
+     "duration_s": 6.0,
+     "size": [
+      1080,
+      1920
+     ],
+     "cuts": 0,
+     "proxy": null,
+     "shot_starts_s": [
+      0.0
+     ],
+     "shot_lens_s": [
+      6.0
+     ]
+    },
+    {
+     "clip": "/opt/data/workspace/toolbox-repo/out/inksplat-2026-12-05.mp4",
+     "codec": "h264",
+     "duration_s": 3.0,
+     "size": [
+      1080,
+      1920
+     ],
+     "cuts": 0,
+     "proxy": null,
+     "shot_starts_s": [
+      0.0
+     ],
+     "shot_lens_s": [
+      3.0
+     ]
+    },
+    {
+     "clip": "/opt/data/workspace/toolbox-repo/out/ytdlp-2026-12-05.mp4",
+     "codec": "av1",
+     "duration_s": 12.014,
+     "size": [
+      1280,
+      536
+     ],
+     "cuts": 0,
+     "proxy": "/opt/data/cache/scratch/pysd-ytdlp-2026-12-05.mp4",
+     "shot_starts_s": [
+      0.0
+     ],
+     "shot_lens_s": [
+      12.01
+     ]
+    }
+   ],
+   "n_clips": 4,
+   "n_shots": 4,
+   "cuts": 0,
+   "mean_shot_s": 10.75,
+   "threshold": 27.0,
+   "sheet_frames": 4,
+   "cut_map": "/opt/data/workspace/toolbox-repo/out/cuts-2026-12-07.json",
+   "cmd": "scenedetect ContentDetector + cv2 contact sheet"
   }
  }
 ]

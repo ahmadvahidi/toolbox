@@ -117,6 +117,12 @@ JOBS = {
         "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "yt_dlp.py"),
                 "--out", os.path.join(ROOT, "out", "ytdlp-{date}.mp4"), "--date", "{date}"],
     },
+    "PySceneDetect": {
+        "what": "cut map of the newest real clips in out/ (scene starts, shot lengths) + "
+                "contact sheet of every shot start — the input for yt-edit / yt-shorts",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "pyscenedetect_cuts.py"),
+                "--clip", "auto", "--out", os.path.join(ROOT, "out", "cuts-{date}.jpg")],
+    },
 }
 
 
