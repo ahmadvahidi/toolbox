@@ -96,6 +96,12 @@ JOBS = {
         "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "ffmpeg_skill.py"),
                 "--out", os.path.join(ROOT, "out", "reels-{date}.mp4")],
     },
+    "FFmpeg": {
+        "what": "one 1080x1920 H.264 delivery encoded directly with the ffmpeg binary, plus the "
+                "measured veryfast-vs-medium cost (encode fps, size, VMAF) and a poster frame",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "ffmpeg_encode.py"),
+                "--out", os.path.join(ROOT, "out", "ffmpeg-encode-{date}.mp4")],
+    },
     "pixelfx": {
         "what": "one code-drawn pixel effect (rotates by day) rendered to a dated mp4 — real footage for a short",
         "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "pixelfx.py"),

@@ -290,5 +290,57 @@
    "cut_map": "/opt/data/workspace/toolbox-repo/out/cuts-2026-12-07.json",
    "cmd": "scenedetect ContentDetector + cv2 contact sheet"
   }
+ },
+ {
+  "date": "2026-12-08",
+  "tool": "FFmpeg",
+  "what": "one 1080x1920 H.264 delivery encoded directly with the ffmpeg binary, plus the measured veryfast-vs-medium cost (encode fps, size, VMAF) and a poster frame",
+  "cmd": [
+   "/opt/data/skills/.venv/bin/python",
+   "/opt/data/workspace/toolbox-repo/tools/jobs/ffmpeg_encode.py",
+   "--out",
+   "/opt/data/workspace/toolbox-repo/out/ffmpeg-encode-2026-12-08.mp4"
+  ],
+  "rc": 0,
+  "out": "/opt/data/workspace/toolbox-repo/out/ffmpeg-encode-2026-12-08.mp4",
+  "evidence": {
+   "tool": "FFmpeg",
+   "ffmpeg": "ffmpeg version n9.0.1-11-ge47273f4d9-20260831",
+   "source": "/opt/data/workspace/toolbox-repo/out/fire-spread-2026-12-06.mp4",
+   "source_size": [
+    1080,
+    1920
+   ],
+   "seconds": 15.0,
+   "crf": 20,
+   "veryfast": {
+    "preset": "veryfast",
+    "crf": 20,
+    "path": "/opt/data/workspace/toolbox-repo/out/ffmpeg-encode-2026-12-08-veryfast.mp4",
+    "wall_s": 1.69,
+    "frames": 450,
+    "encode_fps": 266.6,
+    "seconds": 15.0,
+    "bytes": 945971,
+    "video_kbps": 504.5,
+    "x_realtime": 8.89
+   },
+   "medium": {
+    "preset": "medium",
+    "crf": 20,
+    "path": "/opt/data/workspace/toolbox-repo/out/ffmpeg-encode-2026-12-08.mp4",
+    "wall_s": 2.76,
+    "frames": 450,
+    "encode_fps": 162.9,
+    "seconds": 15.0,
+    "bytes": 936148,
+    "video_kbps": 499.3,
+    "x_realtime": 5.43
+   },
+   "speed_ratio_medium_vs_veryfast": 1.63,
+   "size_saving_medium_pct": 1.0,
+   "vmaf_veryfast_vs_medium": 97.09,
+   "poster": "/opt/data/workspace/toolbox-repo/out/ffmpeg-encode-2026-12-08-poster.jpg"
+  }
  }
 ]
