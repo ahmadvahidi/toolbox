@@ -211,7 +211,7 @@
         "mcp",
         "harness"
       ],
-      "stars": 319386,
+      "stars": 319389,
       "forks": 46776,
       "license": "MIT",
       "pushed": "2026-12-07",
@@ -281,7 +281,7 @@
       "tags": [
         "animation"
       ],
-      "stars": 8456,
+      "stars": 8457,
       "forks": 825,
       "license": "MIT",
       "pushed": "2026-12-08",
@@ -482,7 +482,7 @@
         "gpu"
       ],
       "stars": 124607,
-      "forks": 13996,
+      "forks": 13997,
       "license": "AGPL-3.0",
       "pushed": "2026-12-08",
       "archived": false,
@@ -530,7 +530,7 @@
       "tags": [
         "productivity"
       ],
-      "stars": 63949,
+      "stars": 63950,
       "forks": 6658,
       "license": "AGPL-3.0",
       "pushed": "2026-12-08",
@@ -750,7 +750,7 @@
         "templates",
         "content"
       ],
-      "stars": 147242,
+      "stars": 147243,
       "forks": 21751,
       "license": "Apache-2.0",
       "pushed": "2026-12-08",
@@ -910,7 +910,7 @@
         "cpu",
         "no-gpu"
       ],
-      "stars": 55426,
+      "stars": 55427,
       "forks": 6672,
       "license": "Apache-2.0",
       "pushed": "2026-12-08",
@@ -1203,7 +1203,7 @@
         "asr",
         "transcription"
       ],
-      "stars": 114438,
+      "stars": 114439,
       "forks": 13858,
       "license": "MIT",
       "pushed": "2026-08-31",
@@ -1221,7 +1221,7 @@
         "download",
         "media"
       ],
-      "stars": 213942,
+      "stars": 213943,
       "forks": 19031,
       "license": "Unlicense",
       "pushed": "2026-12-08",
@@ -1240,7 +1240,7 @@
         "shorts",
         "skill"
       ],
-      "stars": 752,
+      "stars": 753,
       "forks": 143,
       "license": "MIT",
       "pushed": "2026-07-11",
@@ -1373,7 +1373,7 @@
         "agent"
       ],
       "stars": 190,
-      "forks": 31,
+      "forks": 32,
       "license": "MIT",
       "pushed": "2026-10-16",
       "archived": false
@@ -2607,7 +2607,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 6718,
+      "stars": 6719,
       "forks": 988,
       "license": "MIT",
       "pushed": "2026-12-08",
@@ -2782,6 +2782,22 @@
       "license": "MIT",
       "pushed": "2024-12-17",
       "archived": false
+    },
+    {
+      "name": "PoseMy.Art",
+      "url": "https://posemy.art/app",
+      "what": "Browser 3D poser for drawing reference: free tier exports Image, Depth, Canny, Normal and OpenPose maps at 1024 with no account",
+      "verdict": "consider",
+      "why": "Run 2026-12-08 from reel DgFoBZ1oDq0 (@sketchingdrop, 12.2 s 720x1280, 5,082 likes, 103 comments). The app renders on this box's software WebGL: 103 model tiles of which 49 are labelled \"Premium locked\" (54 free), pose library 32 pages but the free header is \"N/5 uses per session\", animation counter reads 1-5 of 2,446 (so the reel's \"2400+ mocap\" is exact), and all five export buttons wrote real 1024x1024 RGBA PNGs of a seated figure on a lounge chair - artefact out/pose-seated-chair-2026-12-08/ (5 maps + labelled sheet + json, assembled by tools/pose_pack.py). What failed: every library pose answers \"Couldn't Load Pose!\" while still spending the counter (4 attempts, 4/5 used, 0 applied) even though the pose file itself returns HTTP 200 (extracted_poses/5153_0.pose.pma), so the parse/apply leg is broken in this environment and the posing workflow is unverified. The reel's \"it's FREE, huge library, animals, unlimited options\" is the $15/mo Pro tier; free is basic models plus a 5-pose sampler. Details: docs/POSE-MY-ART.md. Trigger: first character reference that needs a pose we cannot source, driven once on a real GPU browser before it joins the chain.",
+      "date": "2026-12-08",
+      "tags": [
+        "art",
+        "reference",
+        "controlnet",
+        "3d",
+        "browser",
+        "no-account"
+      ]
     }
   ]
 }
