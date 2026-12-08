@@ -156,3 +156,16 @@ five repos into one clip.
   **air zero 10.4 s**, **water extinguish 16.67 s**. Artifact
   `docs/artifacts/scrapsody-fire-sim-2026-12-06.mp4` (1080×1920, 22.0 s), wired as `JOBS["SCRAPSODY"]`.
   **Trigger to revisit the game:** 2027-01-29, on the Windows box.
+
+## Checked (2026-12-08) — PoseMy.Art
+
+- **PoseMy.Art** (`posemy.art/app`) — browser 3D poser for drawing reference, verdict **consider**.
+  Ran it in this box's Chromium on software WebGL: the app renders, and the **free** export panel wrote
+  Image + Depth + Canny + Normal + OpenPose at **1024x1024** with no account — those five maps are the
+  artifact (`docs/artifacts/pose-my-art-2026-12-08/`) and the reason the entry exists. The posing
+  workflow itself did not verify: every library pose answered `Couldn't Load Pose!` while still spending
+  the `5 per session` counter, although the pose file returned HTTP 200. Premade Scenes did load posed
+  figures and props. Skill `creative/pose-reference-maps`; format
+  `workspace/team/formats/this-to-this-tool-demo-12s.md`.
+  **Trigger to revisit:** first character reference that needs a pose we cannot source — run it once on
+  a GPU browser, then either promote to `use` or drop the posing half and keep the export path.

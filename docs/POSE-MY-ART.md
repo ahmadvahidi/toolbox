@@ -41,10 +41,19 @@ not a lie in the strict sense — the app is free, the library it advertises is 
 
 ## Artefact
 
-`out/pose-seated-chair-2026-12-08/` — `seated-chair-{image,openpose,depth,canny,normal}.png`
-(1024x1024 each), `seated-chair-sheet.png` (5 labelled panels), `seated-chair.json` (sizes + bytes).
-Built from the browser downloads by `tools/pose_pack.py <export_dir> <out_dir> --slug <slug>`, so the
-rename + manifest + contact sheet step is repeatable.
+`docs/artifacts/pose-my-art-2026-12-08/` (committed, so it survives):
+
+- `seated-chair-{image,openpose,depth,canny,normal}.png` — 1024x1024 each
+- `seated-chair-sheet.png` — 5 labelled panels, `seated-chair.json` — sizes + bytes
+- `posemy-12s.mp4` — 1080x1920 / 30 fps / 11.45 s demo in the reel's own shape (hook -> four maps ->
+  proof line), edge-tts en-US-AndrewNeural VO, built by
+  `/opt/data/workspace/team/formats/demo-posemy/build.sh`; check sheet `check.jpg`
+- `app-view.png` — the app on this box's software WebGL
+- `reel-contact-sheet.jpg` — the 12 frames the reel was read from
+
+A working copy of the pack is also at `out/pose-seated-chair-2026-12-08/` (gitignored by design) and
+was built by `tools/pose_pack.py <export_dir> <out_dir> --slug <slug>`, so the rename + manifest +
+contact-sheet step is repeatable. Skill: `creative/pose-reference-maps`.
 
 Raw session files: `/opt/data/workspace/downloads/DgFoBZ1oDq0/` (reel mp4, contact sheet,
 `posemy_test/` 512 px export, `posemy_1024/` the pack source).

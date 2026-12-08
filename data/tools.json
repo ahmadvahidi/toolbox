@@ -281,7 +281,7 @@
       "tags": [
         "animation"
       ],
-      "stars": 8457,
+      "stars": 8458,
       "forks": 825,
       "license": "MIT",
       "pushed": "2026-12-08",
@@ -428,7 +428,7 @@
         "llm",
         "local"
       ],
-      "stars": 138246,
+      "stars": 138247,
       "forks": 26841,
       "license": "MIT",
       "pushed": "2026-12-08",
@@ -464,7 +464,7 @@
       "tags": [
         "video"
       ],
-      "stars": 100108,
+      "stars": 100110,
       "forks": 10053,
       "license": "MIT",
       "pushed": "2026-09-24",
@@ -923,7 +923,7 @@
       "what": "94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, plus an MCP route from blockout to engine export.",
       "verdict": "use",
       "verdict_note": "2026-11-17: shipped the 40 s tool-promo built from this repo - ALGORHYTHM youtube NuwRsp-nPRw, Instagram 18159702259524741. Facts re-verified on api.github.com (4,097 stars, MIT, 94 skills, last push 2026-11-06). Blender is not installed here, so the piece is a format-and-facts review, not a hands-on test.",
-      "stars": 6390,
+      "stars": 6391,
       "license": "MIT",
       "pushed": "2026-11-06",
       "tags": [
@@ -944,7 +944,7 @@
       "what": "Topic or keyword in, finished 9:16 video out: LLM script -> footage search keywords -> stock clips -> subtitles -> BGM -> render. WebUI plus HTTP API; provider-agnostic (many LLM keys, Pexels/Pixabay/Coverr or local material for footage).",
       "verdict": "consider",
       "verdict_note": "Checked 2026-11-18 by cloning it (341 MB, 359 py files, deps: moviepy 2.2.1, streamlit, faster-whisper, edge-tts, openai). Verified on api.github.com: 144,268 stars, MIT, created 2024-03-11, pushed 2026-11-18, not archived. NOT adopted as our engine, and the reason is measured, not aesthetic: it produces stock-footage explainers, and our channel's own retention data says the format that holds viewers is a made-up-looking claim proven by motion (35 s clip 53 % retention, 1038 views), not a stock-clip montage. Volume was never our bottleneck - topic consistency and retention were. It needs one free key we do not have (Pexels/Pixabay) OR video_source='local' with our own clips. Its 29 bundled mp3 beds under resource/songs are NOT usable: the repo is MIT for CODE, the audio provenance is unstated, so lifting them into monetised videos is a copyright risk. BEST POSITION: content. It is a strong dev-lane story (144k stars, one-keyword-to-video) and the cards for that short are built at team/formats/demo-moneyprinter/.",
-      "stars": 148390,
+      "stars": 148391,
       "license": "MIT",
       "pushed": "2026-12-08",
       "tags": [
@@ -1221,7 +1221,7 @@
         "download",
         "media"
       ],
-      "stars": 213943,
+      "stars": 213945,
       "forks": 19031,
       "license": "Unlicense",
       "pushed": "2026-12-08",
@@ -1259,7 +1259,7 @@
         "reels",
         "talking-head"
       ],
-      "stars": 1211,
+      "stars": 1212,
       "forks": 210,
       "license": "MIT",
       "pushed": "2026-12-01",
@@ -1278,7 +1278,7 @@
         "motion",
         "claim-check"
       ],
-      "stars": 2795,
+      "stars": 2796,
       "forks": 318,
       "license": "MIT",
       "pushed": "2026-12-08",
@@ -1296,7 +1296,7 @@
         "list",
         "awesome"
       ],
-      "stars": 3585,
+      "stars": 3586,
       "forks": 346,
       "license": "NOASSERTION",
       "pushed": "2026-12-07",
@@ -1315,7 +1315,7 @@
         "skills",
         "3d"
       ],
-      "stars": 5002,
+      "stars": 5003,
       "forks": 582,
       "license": "MIT",
       "pushed": "2026-10-19",
@@ -1576,7 +1576,7 @@
         "video",
         "core"
       ],
-      "stars": 69143,
+      "stars": 69144,
       "forks": 14917,
       "license": "NOASSERTION",
       "pushed": "2026-12-08",
@@ -1594,8 +1594,8 @@
         "video",
         "react"
       ],
-      "stars": 78441,
-      "forks": 6827,
+      "stars": 78442,
+      "forks": 6828,
       "license": "NOASSERTION",
       "pushed": "2026-12-08",
       "archived": false
@@ -2072,7 +2072,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 102105,
+      "stars": 102106,
       "forks": 7128,
       "license": "Apache-2.0",
       "pushed": "2026-12-08",
@@ -2354,7 +2354,7 @@
       "what": "244 pixel-art effects, each one a small piece of code; palette/mirror/reseed options and an act system for character moves",
       "verdict": "use",
       "why": "Ran on this CPU box 2026-12-04: campfire 90 frames in 0.85 s, check.mjs clean, --sheet gave a 1280x1152 Aseprite sheet, montage 12 effects to 1182x744 H.264 in 4.1 s; MIT, no install step, Node only. Reels DgTtfWuB5-a and DfSZuNNoIpN.",
-      "stars": 11906,
+      "stars": 11907,
       "forks": 1482,
       "license": "MIT",
       "pushed": "2026-11-13",
@@ -2761,7 +2761,7 @@
         "intake"
       ],
       "stars": 20581,
-      "forks": 1427,
+      "forks": 1416,
       "license": "BSD-2-Clause",
       "pushed": "2026-11-09",
       "archived": false
@@ -2788,7 +2788,7 @@
       "url": "https://posemy.art/app",
       "what": "Browser 3D poser for drawing reference: free tier exports Image, Depth, Canny, Normal and OpenPose maps at 1024 with no account",
       "verdict": "consider",
-      "why": "Run 2026-12-08 from reel DgFoBZ1oDq0 (@sketchingdrop, 12.2 s 720x1280, 5,082 likes, 103 comments). The app renders on this box's software WebGL: 103 model tiles of which 49 are labelled \"Premium locked\" (54 free), pose library 32 pages but the free header is \"N/5 uses per session\", animation counter reads 1-5 of 2,446 (so the reel's \"2400+ mocap\" is exact), and all five export buttons wrote real 1024x1024 RGBA PNGs of a seated figure on a lounge chair - artefact out/pose-seated-chair-2026-12-08/ (5 maps + labelled sheet + json, assembled by tools/pose_pack.py). What failed: every library pose answers \"Couldn't Load Pose!\" while still spending the counter (4 attempts, 4/5 used, 0 applied) even though the pose file itself returns HTTP 200 (extracted_poses/5153_0.pose.pma), so the parse/apply leg is broken in this environment and the posing workflow is unverified. The reel's \"it's FREE, huge library, animals, unlimited options\" is the $15/mo Pro tier; free is basic models plus a 5-pose sampler. Details: docs/POSE-MY-ART.md. Trigger: first character reference that needs a pose we cannot source, driven once on a real GPU browser before it joins the chain.",
+      "why": "Run 2026-12-08 from reel DgFoBZ1oDq0 (@sketchingdrop, 12.2 s 720x1280, 5,082 likes, 103 comments). The app renders on this box's software WebGL: 103 model tiles of which 49 are labelled \"Premium locked\" (54 free), pose library 32 pages but the free header is \"N/5 uses per session\", animation counter reads 1-5 of 2,446 (so the reel's \"2400+ mocap\" is exact), and all five export buttons wrote real 1024x1024 RGBA PNGs of a seated figure on a lounge chair - artefact docs/artifacts/pose-my-art-2026-12-08/ (5 maps + labelled sheet + json + an 11.45 s 1080x1920 demo clip in the reel format, assembled by tools/pose_pack.py; pack copies live in out/, which is gitignored). What failed: every library pose answers \"Couldn't Load Pose!\" while still spending the counter (4 attempts, 4/5 used, 0 applied) even though the pose file itself returns HTTP 200 (extracted_poses/5153_0.pose.pma), so the parse/apply leg is broken in this environment and the posing workflow is unverified. The reel's \"it's FREE, huge library, animals, unlimited options\" is the $15/mo Pro tier; free is basic models plus a 5-pose sampler. Details: docs/POSE-MY-ART.md. Trigger: first character reference that needs a pose we cannot source, driven once on a real GPU browser before it joins the chain. Skill: creative/pose-reference-maps; format: workspace/team/formats/this-to-this-tool-demo-12s.md.",
       "date": "2026-12-08",
       "tags": [
         "art",

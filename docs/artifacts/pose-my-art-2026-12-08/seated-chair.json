@@ -1,0 +1,52 @@
+{
+  "slug": "seated-chair",
+  "source": "PoseMy.Art (posemy.art/app)",
+  "maps": {
+    "image": {
+      "file": "seated-chair-image.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "bytes": 96550
+    },
+    "openpose": {
+      "file": "seated-chair-openpose.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "bytes": 35658
+    },
+    "depth": {
+      "file": "seated-chair-depth.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "bytes": 52184
+    },
+    "canny": {
+      "file": "seated-chair-canny.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "bytes": 38349
+    },
+    "normal": {
+      "file": "seated-chair-normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "bytes": 152228
+    }
+  },
+  "sheet": "seated-chair-sheet.png"
+}
