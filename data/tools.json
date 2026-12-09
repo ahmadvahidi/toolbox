@@ -481,7 +481,7 @@
         "audio",
         "gpu"
       ],
-      "stars": 125166,
+      "stars": 125167,
       "forks": 14061,
       "license": "AGPL-3.0",
       "pushed": "2026-12-09",
@@ -1576,7 +1576,7 @@
         "video",
         "core"
       ],
-      "stars": 69143,
+      "stars": 69144,
       "forks": 14924,
       "license": "NOASSERTION",
       "pushed": "2026-12-09",
@@ -2342,7 +2342,7 @@
         "codex",
         "devtools"
       ],
-      "stars": 5864,
+      "stars": 5865,
       "forks": 483,
       "license": "MIT",
       "pushed": "2026-12-09",
