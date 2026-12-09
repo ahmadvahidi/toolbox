@@ -28,25 +28,36 @@ SKIP = {"features", "topics", "about", "pricing", "login", "join", "sponsors",
 
 def candidates() -> list[str]:
     seen, out = set(), []
+    # only the metadata a downloader writes next to the media. Globbing every file pulled
+    # jshttp/etag, escape-html and seven other npm DEPENDENCIES out of node_modules/ and
+    # captured HTML - that is how nine junk `watch` entries got in on 2026-12-09.
+    META = {"notes.md", "notes.txt", "url", "url.txt", "caption.json", "info.json"}
     for d in sorted(DOWN.iterdir()):
         if not d.is_dir():
             continue
         for f in d.rglob("*"):
-            if f.is_file() and f.stat().st_size < 800_000 and f.suffix.lower() in {
-                    ".md", ".txt", ".json", ".html", ".srt"}:
-                try:
-                    txt = f.read_text(errors="ignore")
-                except OSError:
+            if not f.is_file() or f.stat().st_size >= 800_000:
+                continue
+            if f.suffix.lower() not in {".md", ".txt", ".json"}:
+                continue
+            parts = set(p.lower() for p in f.parts)
+            if "node_modules" in parts or ".git" in parts:
+                continue
+            if f.name.lower() not in META and not f.name.lower().endswith(".info.json"):
+                continue
+            try:
+                txt = f.read_text(errors="ignore")
+            except OSError:
+                continue
+            for m in REPO_RE.finditer(txt):
+                owner, name = m.group(1).lower(), m.group(2).lower().rstrip(".")
+                if owner in SKIP or len(name) < 2:
                     continue
-                for m in REPO_RE.finditer(txt):
-                    owner, name = m.group(1).lower(), m.group(2).lower().rstrip(".")
-                    if owner in SKIP or len(name) < 2:
-                        continue
-                    slug = f"{owner}/{name}".replace(".git", "")
-                    if slug in seen:
-                        continue
-                    seen.add(slug)
-                    out.append(slug)
+                slug = f"{owner}/{name}".replace(".git", "")
+                if slug in seen:
+                    continue
+                seen.add(slug)
+                out.append(slug)
     return out
 
 

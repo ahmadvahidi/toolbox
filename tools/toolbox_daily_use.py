@@ -38,6 +38,13 @@ JOBS = {
                 "--out", os.path.join(ROOT, "out", "blender-{date}.png")],
         "topic_cycle": ["hero-prop"],
     },
+    "MifBlender": {
+        "what": "one vertical 1080x1920 Cycles plate built ONLY through the MCP bridge (typed, "
+                "validated tool calls; scene rotates by day), 15/15 calls read back",
+        "cmd": ["/opt/data/workspace/mifblender-venv/bin/python",
+                os.path.join(ROOT, "tools", "jobs", "mifblender_plate.py"),
+                "--out", os.path.join(ROOT, "out", "mifblender-{date}.png")],
+    },
     "Codevember 2026": {
         "what": "one clean 1080x1920 plate from today's scene",
         "cmd": [PY_SKILLS, f"{KIT}/codevember_capture.py", "{scene}", "--still", "--t0", "12",
