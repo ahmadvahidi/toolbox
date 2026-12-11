@@ -17,7 +17,7 @@
         "cuda",
         "windows"
       ],
-      "stars": 5116,
+      "stars": 5117,
       "forks": 688,
       "license": "NOASSERTION",
       "pushed": "2026-12-10",
@@ -211,7 +211,7 @@
         "mcp",
         "harness"
       ],
-      "stars": 321053,
+      "stars": 321054,
       "forks": 47023,
       "license": "MIT",
       "pushed": "2026-12-10",
@@ -281,7 +281,7 @@
       "tags": [
         "animation"
       ],
-      "stars": 8570,
+      "stars": 8569,
       "forks": 831,
       "license": "MIT",
       "pushed": "2026-12-11",
@@ -297,7 +297,7 @@
       "tags": [
         "animation"
       ],
-      "stars": 3044,
+      "stars": 3045,
       "forks": 272,
       "license": "Apache-2.0",
       "pushed": "2026-12-07",
@@ -330,7 +330,7 @@
       "tags": [
         "desktop"
       ],
-      "stars": 6217,
+      "stars": 6218,
       "forks": 532,
       "license": "GPL-3.0",
       "pushed": "2026-12-08",
@@ -428,7 +428,7 @@
         "llm",
         "local"
       ],
-      "stars": 138726,
+      "stars": 138730,
       "forks": 26998,
       "license": "MIT",
       "pushed": "2026-12-11",
@@ -464,8 +464,8 @@
       "tags": [
         "video"
       ],
-      "stars": 100278,
-      "forks": 10067,
+      "stars": 100279,
+      "forks": 10068,
       "license": "MIT",
       "pushed": "2026-09-24",
       "archived": false
@@ -481,7 +481,7 @@
         "audio",
         "gpu"
       ],
-      "stars": 125842,
+      "stars": 125844,
       "forks": 14158,
       "license": "AGPL-3.0",
       "pushed": "2026-12-11",
@@ -688,7 +688,7 @@
         "agents",
         "research"
       ],
-      "stars": 8158,
+      "stars": 8159,
       "forks": 953,
       "license": "MIT",
       "pushed": "2026-11-12",
@@ -708,7 +708,7 @@
         "webgl",
         "lip-sync"
       ],
-      "stars": 1727,
+      "stars": 1728,
       "forks": 177,
       "license": "Apache-2.0",
       "pushed": "2026-12-11",
@@ -824,8 +824,8 @@
         "product",
         "video-format"
       ],
-      "stars": 11999,
-      "forks": 2194,
+      "stars": 12001,
+      "forks": 2195,
       "license": "MIT",
       "pushed": "2026-10-03",
       "archived": false
@@ -868,7 +868,7 @@
         "quantization",
         "video-subject"
       ],
-      "stars": 11923,
+      "stars": 11924,
       "forks": 1872,
       "license": "Apache-2.0",
       "pushed": "2026-12-01",
@@ -910,10 +910,10 @@
         "cpu",
         "no-gpu"
       ],
-      "stars": 55829,
+      "stars": 55830,
       "forks": 6732,
       "license": "Apache-2.0",
-      "pushed": "2026-12-09",
+      "pushed": "2026-12-11",
       "archived": false
     },
     {
@@ -1148,7 +1148,7 @@
         "ternary"
       ],
       "stars": 3666,
-      "forks": 423,
+      "forks": 424,
       "license": "MIT",
       "pushed": "2026-12-09",
       "archived": false
@@ -1166,8 +1166,8 @@
         "motion",
         "html"
       ],
-      "stars": 98521,
-      "forks": 9440,
+      "stars": 98524,
+      "forks": 9441,
       "license": "Apache-2.0",
       "pushed": "2026-12-11",
       "archived": false
@@ -1185,7 +1185,7 @@
         "ffmpeg",
         "agent-tooling"
       ],
-      "stars": 15859,
+      "stars": 15861,
       "forks": 1208,
       "license": "MIT",
       "pushed": "2026-12-10",
@@ -1204,7 +1204,7 @@
         "transcription"
       ],
       "stars": 114517,
-      "forks": 13869,
+      "forks": 13868,
       "license": "MIT",
       "pushed": "2026-08-31",
       "archived": false
@@ -1259,7 +1259,7 @@
         "reels",
         "talking-head"
       ],
-      "stars": 1276,
+      "stars": 1277,
       "forks": 226,
       "license": "MIT",
       "pushed": "2026-12-01",
@@ -1353,7 +1353,7 @@
         "editing",
         "agent"
       ],
-      "stars": 32213,
+      "stars": 32214,
       "forks": 3755,
       "license": "MIT",
       "pushed": "2026-10-08",
@@ -1391,7 +1391,7 @@
         "subtitles",
         "diarization"
       ],
-      "stars": 26664,
+      "stars": 26666,
       "forks": 2736,
       "license": "BSD-2-Clause",
       "pushed": "2026-11-21",
@@ -1503,7 +1503,7 @@
         "editing"
       ],
       "stars": 4710,
-      "forks": 542,
+      "forks": 543,
       "license": "MIT",
       "pushed": "2026-12-11",
       "archived": false
@@ -1650,7 +1650,7 @@
         "react",
         "ui"
       ],
-      "stars": 36273,
+      "stars": 36274,
       "forks": 1694,
       "license": "MIT",
       "pushed": "2026-12-11",
@@ -2072,7 +2072,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 102312,
+      "stars": 102313,
       "forks": 7143,
       "license": "Apache-2.0",
       "pushed": "2026-12-11",
@@ -2150,7 +2150,7 @@
         "broll",
         "renderer"
       ],
-      "stars": 688,
+      "stars": 693,
       "forks": 78,
       "license": "Apache-2.0",
       "pushed": "2026-12-10",
@@ -2354,7 +2354,7 @@
       "what": "244 pixel-art effects, each one a small piece of code; palette/mirror/reseed options and an act system for character moves",
       "verdict": "use",
       "why": "Ran on this CPU box 2026-12-04: campfire 90 frames in 0.85 s, check.mjs clean, --sheet gave a 1280x1152 Aseprite sheet, montage 12 effects to 1182x744 H.264 in 4.1 s; MIT, no install step, Node only. Reels DgTtfWuB5-a and DfSZuNNoIpN.",
-      "stars": 12246,
+      "stars": 12250,
       "forks": 1522,
       "license": "MIT",
       "pushed": "2026-11-13",
@@ -2862,7 +2862,7 @@
         "intake"
       ],
       "stars": 257,
-      "forks": 37,
+      "forks": 38,
       "license": "MIT",
       "pushed": "2026-11-08",
       "archived": false
@@ -2912,7 +2912,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 27974,
+      "stars": 27977,
       "forks": 2793,
       "license": "Apache-2.0",
       "pushed": "2026-11-02",
@@ -2929,7 +2929,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 31815,
+      "stars": 31817,
       "forks": 4550,
       "license": "Apache-2.0",
       "pushed": "2026-12-11",
@@ -2940,7 +2940,7 @@
       "repo": "Nyxera0x/cutaway",
       "what": "Claude skill that rebuilds a robotic object or machine from one reference photo in pure three.js, grades the build against the picture on a 10-12 line checklist, and films it taking itself apart (per-part camera, 60 fps, procedural score). RAN IT on ki (2026-12-11): node sims/build.mjs piranha-film -> 896 KB self-contained HTML in 0.11 s with no network refs (only a jcgt.org citation and the SVG namespace), so the offline-HTML claim holds. Capture works through Chromium SwiftShader but costs ~13 s per frame at 540x960 (30 frames = 382 s), i.e. ~80x slower than realtime; a 21 s film is about an hour of CPU at 540p and worse at 1080p, because this box has no GPU (/dev/dri absent). Verdict consider, not use-as-is: take the method (still-first gate, numbered checklist, measured dark-mechanism ratio) and the exploded-view look into scene_forge, and only use its own capture path for a special film, not for daily shorts. MIT code, but the three bundled character models and their GIFs are the author's; build our own object from our own reference.",
       "verdict": "consider",
-      "why": "Claude skill that rebuilds a robotic object or machine from one reference photo in pure three.js, grades the build against the picture on a 10-12 line checklist, and films it taking itself apart (per-part camera, 60 fps, procedural score). RAN IT on ki (2026-12-11): node sims/build.mjs piranha-film -> 896 KB self-contained HTML in 0.11 s with no network refs (only a jcgt.org citation and the SVG namespace), so the offline-HTML claim holds. Capture works through Chromium SwiftShader but costs ~13 s per frame at 540x960 (30 frames = 382 s), i.e. ~80x slower than realtime; a 21 s film is about an hour of CPU at 540p and worse at 1080p, because this box has no GPU (/dev/dri absent). Verdict consider, not use-as-is: take the method (still-first gate, numbered checklist, measured dark-mechanism ratio) and the exploded-view look into scene_forge, and only use its own capture path for a special film, not for daily shorts. MIT code, but the three bundled character models and their GIFs are the author's; build our own object from our own reference.",
+      "why": "Claude skill that rebuilds a robotic object or machine from one reference photo in pure three.js, grades the build against the picture on a 10-12 line checklist, and films it taking itself apart (per-part camera, 60 fps, procedural score). RAN IT on ki (2026-12-11): node sims/build.mjs piranha-film -> 896 KB self-contained HTML in 0.11 s with no network refs (only a jcgt.org citation and the SVG namespace), so the offline-HTML claim holds. Capture works through Chromium SwiftShader but costs ~13 s per frame at 540x960 (30 frames = 382 s), i.e. ~80x slower than realtime; a 21 s film is about an hour of CPU at 540p and worse at 1080p, because this box has no GPU (/dev/dri absent). At 1080x1350 (the 4:5 film shape) it is ~21 s/frame and Playwright's 30 s screenshot timeout aborts the run: 25 frames (2.08 s) rendered in about 9 minutes before the abort, kept as out/piranha_excerpt.mp4. Pass --size at the film's own 4:5 aspect: a 9:16 request scales the page to 960x1707 and libx264 refuses an odd height. Verdict consider, not use-as-is: take the method (still-first gate, numbered checklist, measured dark-mechanism ratio) and the exploded-view look into scene_forge, and only use its own capture path for a special film, not for daily shorts. MIT code, but the three bundled character models and their GIFs are the author's; build our own object from our own reference.",
       "status": "checked",
       "date": "2026-12-11",
       "tags": [
