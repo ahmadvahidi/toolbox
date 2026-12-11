@@ -191,6 +191,15 @@ npm install-scripts approve sqlite3 && npm rebuild sqlite3     # per-project, np
 node -e "require('sqlite3'); console.log('ok')"
 ```
 
+Measured on a minimal install (sqlite3@6.0.1, npm 12.2.2, Node 26.12.1):
+
+```
+npm install sqlite3                  → require('sqlite3') → "Could not locate the bindings file"
+npm install-scripts approve sqlite3  → "Approved sqlite3"
+npm rebuild sqlite3                  → "rebuilt dependencies successfully"
+                                     → require('sqlite3') → OK
+```
+
 Or skip npm entirely — Docker is the supported path and avoids the native-module lottery:
 
 ```bash
