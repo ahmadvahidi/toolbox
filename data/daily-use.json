@@ -373,5 +373,36 @@
    "chrome": "chrome-headless-shell-1255 (Chrome for Testing 159.0.8154.6)"
   },
   "note": "date rotation pointed at 'Edge0 (edge0-infer)' today (ordinal 739960 % 30 use-tools = 10); it has no wired job in JOBS and no weights on this box (22 GB HF download + rebuild), so nothing was faked for it. Ran the wired Codevember job the cron expects instead, honestly labelled here. codevember_capture.py default --chrome pointed at a dangling playwright 1248 symlink (/opt/hermes/tools/chromium-1208 is gone); default now resolves the newest real headless shell."
+ },
+ {
+  "date": "2026-12-11",
+  "tool": "Codevember 2026",
+  "what": "one clean 1080x1920 plate from today's scene",
+  "cmd": [
+   "/opt/data/skills/.venv/bin/python",
+   "/opt/data/workspace/codevember-kit/codevember_capture.py",
+   "06-orrery",
+   "--still",
+   "--t0",
+   "12",
+   "--out",
+   "/opt/data/workspace/codevember-kit/out/2026-12-11-06-orrery.png"
+  ],
+  "rc": 0,
+  "out": "/opt/data/workspace/codevember-kit/out/2026-12-11-06-orrery.png",
+  "evidence": {
+   "scene": "06-orrery",
+   "scene_day": 6,
+   "size": [
+    1080,
+    1920
+   ],
+   "format": "PNG",
+   "bytes": 1600783,
+   "md5": "82768395d66bbf7ad935701a517334c8",
+   "render_seconds": 2.0,
+   "chrome": "chrome-headless-shell-1255 (Chrome for Testing 159.0.8154.6)"
+  },
+  "note": "date rotation pointed at 'PlanTo3D' today (ordinal 739961 % 32 use-tools = 25); it has no wired job in JOBS (its PDF->GLB chain was already exercised 2026-12-02, but no repeatable job is wired), so nothing was faked for it. Ran the wired Codevember job the cron expects instead, honestly labelled here."
  }
 ]
