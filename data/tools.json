@@ -17,7 +17,7 @@
         "cuda",
         "windows"
       ],
-      "stars": 5117,
+      "stars": 5118,
       "forks": 688,
       "license": "NOASSERTION",
       "pushed": "2026-12-10",
@@ -80,7 +80,7 @@
         "vm",
         "tiny11"
       ],
-      "stars": 22934,
+      "stars": 22935,
       "forks": 1729,
       "license": "none",
       "pushed": "2026-10-30",
@@ -123,8 +123,8 @@
         "cloudflare",
         "product-idea"
       ],
-      "stars": 2639,
-      "forks": 576,
+      "stars": 2641,
+      "forks": 577,
       "license": "MIT",
       "pushed": "2026-12-03",
       "archived": false
@@ -211,8 +211,8 @@
         "mcp",
         "harness"
       ],
-      "stars": 321054,
-      "forks": 47023,
+      "stars": 321076,
+      "forks": 47026,
       "license": "MIT",
       "pushed": "2026-12-10",
       "archived": false
@@ -229,8 +229,8 @@
         "design",
         "video"
       ],
-      "stars": 1360,
-      "forks": 81,
+      "stars": 1362,
+      "forks": 82,
       "license": "MIT",
       "pushed": "2026-12-04",
       "archived": false
@@ -281,8 +281,8 @@
       "tags": [
         "animation"
       ],
-      "stars": 8569,
-      "forks": 831,
+      "stars": 8574,
+      "forks": 832,
       "license": "MIT",
       "pushed": "2026-12-11",
       "archived": false
@@ -297,8 +297,8 @@
       "tags": [
         "animation"
       ],
-      "stars": 3045,
-      "forks": 272,
+      "stars": 3047,
+      "forks": 273,
       "license": "Apache-2.0",
       "pushed": "2026-12-07",
       "archived": false
@@ -314,8 +314,8 @@
         "animation",
         "design"
       ],
-      "stars": 2004,
-      "forks": 371,
+      "stars": 2006,
+      "forks": 372,
       "license": "NOASSERTION",
       "pushed": "2026-11-05",
       "archived": false
@@ -330,8 +330,8 @@
       "tags": [
         "desktop"
       ],
-      "stars": 6218,
-      "forks": 532,
+      "stars": 6221,
+      "forks": 533,
       "license": "GPL-3.0",
       "pushed": "2026-12-08",
       "archived": false
@@ -428,8 +428,8 @@
         "llm",
         "local"
       ],
-      "stars": 138730,
-      "forks": 26998,
+      "stars": 138738,
+      "forks": 27003,
       "license": "MIT",
       "pushed": "2026-12-11",
       "archived": false,
@@ -464,7 +464,7 @@
       "tags": [
         "video"
       ],
-      "stars": 100279,
+      "stars": 100282,
       "forks": 10068,
       "license": "MIT",
       "pushed": "2026-09-24",
@@ -481,8 +481,8 @@
         "audio",
         "gpu"
       ],
-      "stars": 125844,
-      "forks": 14158,
+      "stars": 125864,
+      "forks": 14160,
       "license": "AGPL-3.0",
       "pushed": "2026-12-11",
       "archived": false,
@@ -498,8 +498,8 @@
       "tags": [
         "business"
       ],
-      "stars": 50746,
-      "forks": 15879,
+      "stars": 50745,
+      "forks": 15878,
       "license": "MIT",
       "pushed": "2026-11-13",
       "archived": false
@@ -514,7 +514,7 @@
       "tags": [
         "productivity"
       ],
-      "stars": 80256,
+      "stars": 80257,
       "forks": 6461,
       "license": "AGPL-3.0",
       "pushed": "2026-12-11",
@@ -530,8 +530,8 @@
       "tags": [
         "productivity"
       ],
-      "stars": 64111,
-      "forks": 6702,
+      "stars": 64115,
+      "forks": 6704,
       "license": "AGPL-3.0",
       "pushed": "2026-12-11",
       "archived": false
@@ -546,8 +546,8 @@
       "tags": [
         "business"
       ],
-      "stars": 41275,
-      "forks": 10082,
+      "stars": 41279,
+      "forks": 10083,
       "license": "NOASSERTION",
       "pushed": "2026-12-11",
       "archived": false
@@ -562,7 +562,7 @@
       "tags": [
         "video"
       ],
-      "stars": 26215,
+      "stars": 26218,
       "forks": 2530,
       "license": "NOASSERTION",
       "pushed": "2026-12-11",
@@ -578,7 +578,7 @@
       "tags": [
         "dev"
       ],
-      "stars": 22576,
+      "stars": 22577,
       "forks": 2874,
       "license": "NOASSERTION",
       "pushed": "2026-12-10",
@@ -708,7 +708,7 @@
         "webgl",
         "lip-sync"
       ],
-      "stars": 1728,
+      "stars": 1733,
       "forks": 177,
       "license": "Apache-2.0",
       "pushed": "2026-12-11",
@@ -729,7 +729,7 @@
         "urdf",
         "animation"
       ],
-      "stars": 18911,
+      "stars": 18913,
       "forks": 2286,
       "license": "Apache-2.0",
       "pushed": "2026-12-11",
@@ -750,7 +750,7 @@
         "templates",
         "content"
       ],
-      "stars": 147606,
+      "stars": 147610,
       "forks": 21803,
       "license": "Apache-2.0",
       "pushed": "2026-12-08",
@@ -795,7 +795,7 @@
         "video",
         "crop"
       ],
-      "stars": 6777,
+      "stars": 6778,
       "forks": 1256,
       "license": "MIT",
       "pushed": "2026-12-08",
@@ -824,8 +824,8 @@
         "product",
         "video-format"
       ],
-      "stars": 12001,
-      "forks": 2195,
+      "stars": 12002,
+      "forks": 2196,
       "license": "MIT",
       "pushed": "2026-10-03",
       "archived": false
@@ -890,7 +890,7 @@
         "mcp",
         "writing"
       ],
-      "stars": 179826,
+      "stars": 179829,
       "forks": 22843,
       "license": "NOASSERTION",
       "pushed": "2026-12-11",
@@ -910,8 +910,8 @@
         "cpu",
         "no-gpu"
       ],
-      "stars": 55830,
-      "forks": 6732,
+      "stars": 55834,
+      "forks": 6733,
       "license": "Apache-2.0",
       "pushed": "2026-12-11",
       "archived": false
@@ -923,7 +923,7 @@
       "what": "94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, plus an MCP route from blockout to engine export.",
       "verdict": "use",
       "verdict_note": "2026-11-17: shipped the 40 s tool-promo built from this repo - ALGORHYTHM youtube NuwRsp-nPRw, Instagram 18159702259524741. Facts re-verified on api.github.com (4,097 stars, MIT, 94 skills, last push 2026-11-06). Blender is not installed here, so the piece is a format-and-facts review, not a hands-on test.",
-      "stars": 6754,
+      "stars": 6764,
       "license": "MIT",
       "pushed": "2026-12-10",
       "tags": [
@@ -934,7 +934,7 @@
       ],
       "status": "shipped",
       "date": "2026-11-17",
-      "forks": 610,
+      "forks": 611,
       "archived": false
     },
     {
@@ -944,9 +944,9 @@
       "what": "Topic or keyword in, finished 9:16 video out: LLM script -> footage search keywords -> stock clips -> subtitles -> BGM -> render. WebUI plus HTTP API; provider-agnostic (many LLM keys, Pexels/Pixabay/Coverr or local material for footage).",
       "verdict": "consider",
       "verdict_note": "Checked 2026-11-18 by cloning it (341 MB, 359 py files, deps: moviepy 2.2.1, streamlit, faster-whisper, edge-tts, openai). Verified on api.github.com: 144,268 stars, MIT, created 2024-03-11, pushed 2026-11-18, not archived. NOT adopted as our engine, and the reason is measured, not aesthetic: it produces stock-footage explainers, and our channel's own retention data says the format that holds viewers is a made-up-looking claim proven by motion (35 s clip 53 % retention, 1038 views), not a stock-clip montage. Volume was never our bottleneck - topic consistency and retention were. It needs one free key we do not have (Pexels/Pixabay) OR video_source='local' with our own clips. Its 29 bundled mp3 beds under resource/songs are NOT usable: the repo is MIT for CODE, the audio provenance is unstated, so lifting them into monetised videos is a copyright risk. BEST POSITION: content. It is a strong dev-lane story (144k stars, one-keyword-to-video) and the cards for that short are built at team/formats/demo-moneyprinter/.",
-      "stars": 148770,
+      "stars": 148771,
       "license": "MIT",
-      "pushed": "2026-12-09",
+      "pushed": "2026-12-11",
       "tags": [
         "video",
         "automation",
@@ -956,7 +956,7 @@
       ],
       "status": "carded",
       "date": "2026-11-18",
-      "forks": 24057,
+      "forks": 24059,
       "archived": false
     },
     {
@@ -1080,7 +1080,7 @@
         "motion-design",
         "intake"
       ],
-      "stars": 224,
+      "stars": 225,
       "forks": 24,
       "license": "Apache-2.0",
       "pushed": "2026-08-18",
@@ -1147,8 +1147,8 @@
         "quantization",
         "ternary"
       ],
-      "stars": 3666,
-      "forks": 424,
+      "stars": 3667,
+      "forks": 425,
       "license": "MIT",
       "pushed": "2026-12-09",
       "archived": false
@@ -1166,8 +1166,8 @@
         "motion",
         "html"
       ],
-      "stars": 98524,
-      "forks": 9441,
+      "stars": 98545,
+      "forks": 9442,
       "license": "Apache-2.0",
       "pushed": "2026-12-11",
       "archived": false
@@ -1185,8 +1185,8 @@
         "ffmpeg",
         "agent-tooling"
       ],
-      "stars": 15861,
-      "forks": 1208,
+      "stars": 15871,
+      "forks": 1212,
       "license": "MIT",
       "pushed": "2026-12-10",
       "archived": false
@@ -1203,8 +1203,8 @@
         "asr",
         "transcription"
       ],
-      "stars": 114517,
-      "forks": 13868,
+      "stars": 114519,
+      "forks": 13869,
       "license": "MIT",
       "pushed": "2026-08-31",
       "archived": false
@@ -1221,7 +1221,7 @@
         "download",
         "media"
       ],
-      "stars": 214591,
+      "stars": 214602,
       "forks": 19104,
       "license": "Unlicense",
       "pushed": "2026-12-10",
@@ -1240,8 +1240,8 @@
         "shorts",
         "skill"
       ],
-      "stars": 793,
-      "forks": 154,
+      "stars": 794,
+      "forks": 155,
       "license": "MIT",
       "pushed": "2026-07-11",
       "archived": false
@@ -1259,8 +1259,8 @@
         "reels",
         "talking-head"
       ],
-      "stars": 1277,
-      "forks": 226,
+      "stars": 1280,
+      "forks": 227,
       "license": "MIT",
       "pushed": "2026-12-01",
       "archived": false
@@ -1278,8 +1278,8 @@
         "motion",
         "claim-check"
       ],
-      "stars": 2926,
-      "forks": 340,
+      "stars": 2927,
+      "forks": 341,
       "license": "MIT",
       "pushed": "2026-12-09",
       "archived": false
@@ -1296,8 +1296,8 @@
         "list",
         "awesome"
       ],
-      "stars": 3717,
-      "forks": 363,
+      "stars": 3721,
+      "forks": 364,
       "license": "NOASSERTION",
       "pushed": "2026-12-11",
       "archived": false
@@ -1315,8 +1315,8 @@
         "skills",
         "3d"
       ],
-      "stars": 5124,
-      "forks": 603,
+      "stars": 5125,
+      "forks": 604,
       "license": "MIT",
       "pushed": "2026-10-19",
       "archived": false
@@ -1353,7 +1353,7 @@
         "editing",
         "agent"
       ],
-      "stars": 32214,
+      "stars": 32218,
       "forks": 3755,
       "license": "MIT",
       "pushed": "2026-10-08",
@@ -1391,7 +1391,7 @@
         "subtitles",
         "diarization"
       ],
-      "stars": 26666,
+      "stars": 26670,
       "forks": 2736,
       "license": "BSD-2-Clause",
       "pushed": "2026-11-21",
@@ -1447,7 +1447,7 @@
         "video",
         "scene-detection"
       ],
-      "stars": 5806,
+      "stars": 5808,
       "forks": 621,
       "license": "BSD-3-Clause",
       "pushed": "2026-12-05",
@@ -1576,7 +1576,7 @@
         "video",
         "core"
       ],
-      "stars": 69211,
+      "stars": 69213,
       "forks": 14939,
       "license": "NOASSERTION",
       "pushed": "2026-12-11",
@@ -1594,10 +1594,10 @@
         "video",
         "react"
       ],
-      "stars": 78918,
-      "forks": 6883,
+      "stars": 78927,
+      "forks": 6884,
       "license": "NOASSERTION",
-      "pushed": "2026-12-10",
+      "pushed": "2026-12-11",
       "archived": false
     },
     {
@@ -1612,8 +1612,8 @@
         "skills",
         "remotion"
       ],
-      "stars": 9140,
-      "forks": 1040,
+      "stars": 9144,
+      "forks": 1042,
       "license": "none",
       "pushed": "2026-12-07",
       "archived": false
@@ -1631,7 +1631,7 @@
         "hyperframes",
         "shorts"
       ],
-      "stars": 3519,
+      "stars": 3520,
       "forks": 784,
       "license": "NOASSERTION",
       "pushed": "2026-10-14",
@@ -1650,8 +1650,8 @@
         "react",
         "ui"
       ],
-      "stars": 36274,
-      "forks": 1694,
+      "stars": 36276,
+      "forks": 1695,
       "license": "MIT",
       "pushed": "2026-12-11",
       "archived": false
@@ -1669,7 +1669,7 @@
         "lottie"
       ],
       "stars": 32868,
-      "forks": 3017,
+      "forks": 3018,
       "license": "MIT",
       "pushed": "2025-09-01",
       "archived": false
@@ -1742,7 +1742,7 @@
         "motion",
         "html"
       ],
-      "stars": 946,
+      "stars": 947,
       "forks": 124,
       "license": "MIT",
       "pushed": "2026-10-04",
@@ -1869,8 +1869,8 @@
         "modding",
         "pipeline"
       ],
-      "stars": 187,
-      "forks": 15,
+      "stars": 188,
+      "forks": 16,
       "license": "Apache-2.0",
       "pushed": "2026-12-06",
       "archived": false
@@ -2004,8 +2004,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 120866,
-      "forks": 37224,
+      "stars": 120870,
+      "forks": 37226,
       "license": "MIT",
       "pushed": "2026-12-10",
       "archived": false
@@ -2055,7 +2055,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 1139,
+      "stars": 1140,
       "forks": 148,
       "license": "MIT",
       "pushed": "2026-11-08",
@@ -2072,8 +2072,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 102313,
-      "forks": 7143,
+      "stars": 102318,
+      "forks": 7145,
       "license": "Apache-2.0",
       "pushed": "2026-12-11",
       "archived": false
@@ -2150,8 +2150,8 @@
         "broll",
         "renderer"
       ],
-      "stars": 693,
-      "forks": 78,
+      "stars": 706,
+      "forks": 79,
       "license": "Apache-2.0",
       "pushed": "2026-12-10",
       "archived": false
@@ -2342,7 +2342,7 @@
         "codex",
         "devtools"
       ],
-      "stars": 6104,
+      "stars": 6115,
       "forks": 490,
       "license": "MIT",
       "pushed": "2026-12-10",
@@ -2354,7 +2354,7 @@
       "what": "244 pixel-art effects, each one a small piece of code; palette/mirror/reseed options and an act system for character moves",
       "verdict": "use",
       "why": "Ran on this CPU box 2026-12-04: campfire 90 frames in 0.85 s, check.mjs clean, --sheet gave a 1280x1152 Aseprite sheet, montage 12 effects to 1182x744 H.264 in 4.1 s; MIT, no install step, Node only. Reels DgTtfWuB5-a and DfSZuNNoIpN.",
-      "stars": 12250,
+      "stars": 12255,
       "forks": 1522,
       "license": "MIT",
       "pushed": "2026-11-13",
@@ -2524,7 +2524,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 1664,
+      "stars": 1666,
       "forks": 125,
       "license": "MIT",
       "pushed": "2026-12-11",
@@ -2607,7 +2607,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 7025,
+      "stars": 7026,
       "forks": 1035,
       "license": "MIT",
       "pushed": "2026-12-10",
@@ -2810,7 +2810,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 322,
+      "stars": 324,
       "forks": 32,
       "license": "NOASSERTION",
       "pushed": "2026-12-09",
@@ -2827,8 +2827,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 2390,
-      "forks": 377,
+      "stars": 2392,
+      "forks": 378,
       "license": "Apache-2.0",
       "pushed": "2026-12-11",
       "archived": false
@@ -2844,7 +2844,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 2571,
+      "stars": 2576,
       "forks": 221,
       "license": "NOASSERTION",
       "pushed": "2026-12-10",
@@ -2912,7 +2912,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 27977,
+      "stars": 27985,
       "forks": 2793,
       "license": "Apache-2.0",
       "pushed": "2026-11-02",
@@ -2929,8 +2929,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 31817,
-      "forks": 4550,
+      "stars": 31825,
+      "forks": 4553,
       "license": "Apache-2.0",
       "pushed": "2026-12-11",
       "archived": false
@@ -2950,6 +2950,91 @@
       "forks": 96,
       "license": "MIT",
       "pushed": "2026-11-06",
+      "archived": false
+    },
+    {
+      "name": "ponytail",
+      "repo": "DietrichGebert/ponytail",
+      "what": "The laziness ladder as two skills: minimal code, stdlib/native first, no unrequested abstraction. Installed here as software-development/ponytail + ponytail-review (skills only from the MIT port neptun-zuti/ponytail-hermes; no always-on pre_llm_call injection). MEASURED on our own code: tools/design_md.py 129 -> 119 lines (-7.8%) after its review cuts and both brands regenerate byte-identical HTML (sha256 f836bde7 Linear, 7c8cde4f Superhuman). Independent 480-build benchmark: ~44% less code, still works, but it strips guards on hidden edge cases (Ultra worst) - so greenfield helpers and delete-only refactors, never parsing/money/auth. Reel claim 335->10 lines (97%) is one hand-picked example, the measured average is 44-53%.",
+      "verdict": "use",
+      "why": "The laziness ladder as two skills: minimal code, stdlib/native first, no unrequested abstraction. Installed here as software-development/ponytail + ponytail-review (skills only from the MIT port neptun-zuti/ponytail-hermes; no always-on pre_llm_call injection). MEASURED on our own code: tools/design_md.py 129 -> 119 lines (-7.8%) after its review cuts and both brands regenerate byte-identical HTML (sha256 f836bde7 Linear, 7c8cde4f Superhuman). Independent 480-build benchmark: ~44% less code, still works, but it strips guards on hidden edge cases (Ultra worst) - so greenfield helpers and delete-only refactors, never parsing/money/auth. Reel claim 335->10 lines (97%) is one hand-picked example, the measured average is 44-53%.",
+      "status": "used",
+      "date": "2026-12-11",
+      "tags": [
+        "intake"
+      ],
+      "stars": 208778,
+      "forks": 12132,
+      "license": "MIT",
+      "pushed": "2026-12-11",
+      "archived": false
+    },
+    {
+      "name": "awesome-design-md",
+      "repo": "VoltAgent/awesome-design-md",
+      "what": "134 DESIGN.md token files (colors/typography/rounded/spacing/components as YAML) for real brands, drop one into a project and the agent builds to that system. Reel says 84 sites - the tree says 134 at read time, recount don't inherit the number. WIRED: tools/design_md.py turns a DESIGN.md into CSS custom properties plus a demo page, and tools/jobs/design_md_page.py rotates brands daily (job awesome-design-md in toolbox_daily_use.py). Artifacts: out/designmd-linear-2026-12-11.png (1200x1500 render of Linear's #010102/#5e6ad2 system, 23 colours 13 type steps), out/designmd-2026-12-11.html (anthropic, 15 colours 19 type steps from a 667-line file, 9,314 B).",
+      "verdict": "use",
+      "why": "134 DESIGN.md token files (colors/typography/rounded/spacing/components as YAML) for real brands, drop one into a project and the agent builds to that system. Reel says 84 sites - the tree says 134 at read time, recount don't inherit the number. WIRED: tools/design_md.py turns a DESIGN.md into CSS custom properties plus a demo page, and tools/jobs/design_md_page.py rotates brands daily (job awesome-design-md in toolbox_daily_use.py). Artifacts: out/designmd-linear-2026-12-11.png (1200x1500 render of Linear's #010102/#5e6ad2 system, 23 colours 13 type steps), out/designmd-2026-12-11.html (anthropic, 15 colours 19 type steps from a 667-line file, 9,314 B).",
+      "status": "used",
+      "date": "2026-12-11",
+      "tags": [
+        "intake"
+      ],
+      "stars": 138942,
+      "forks": 15137,
+      "license": "MIT",
+      "pushed": "2026-12-11",
+      "archived": false
+    },
+    {
+      "name": "founder-skill",
+      "repo": "Jakeschincariol/founder-skill",
+      "what": "11 stdlib-only skills that test a business before it is built: a board of three lenses (our-words summaries of Hormozi $100M Offers, Thiel Zero to One, Jobs), CFO unit economics, Van Westendorp pricing, competitors, consumer panel, offer, launch, ops, brand, plan. RAN it: pytest 29/29 green on the clone, and founder-cfo/unit_economics.py on a real case (PowerShell course EUR39, 5% fee + EUR1.50 support, EUR65/month fixed, ramp 1-12 sales/day) gave contribution EUR35.55/91%, break-even 1 sale/day, year-1 operating profit EUR82,407 on EUR91,260 with EUR0 startup. Same author as replica-skill which we already run. Consider, not use: the arithmetic is right, the lenses are opinion and nothing is wired in yet.",
+      "verdict": "consider",
+      "why": "11 stdlib-only skills that test a business before it is built: a board of three lenses (our-words summaries of Hormozi $100M Offers, Thiel Zero to One, Jobs), CFO unit economics, Van Westendorp pricing, competitors, consumer panel, offer, launch, ops, brand, plan. RAN it: pytest 29/29 green on the clone, and founder-cfo/unit_economics.py on a real case (PowerShell course EUR39, 5% fee + EUR1.50 support, EUR65/month fixed, ramp 1-12 sales/day) gave contribution EUR35.55/91%, break-even 1 sale/day, year-1 operating profit EUR82,407 on EUR91,260 with EUR0 startup. Same author as replica-skill which we already run. Consider, not use: the arithmetic is right, the lenses are opinion and nothing is wired in yet.",
+      "status": "checked",
+      "date": "2026-12-11",
+      "tags": [
+        "intake"
+      ],
+      "stars": 6418,
+      "forks": 831,
+      "license": "MIT",
+      "pushed": "2026-10-07",
+      "archived": false
+    },
+    {
+      "name": "claude-mem",
+      "repo": "thedotmack/claude-mem",
+      "what": "Persistent context across sessions for agents (hooks capture what the agent did, inject it later). Real and huge (122k stars, Apache-2.0) but we already run hindsight MCP plus persistent memory and skills; a third context layer is a conflict, not a gain. Revisit only if work moves into Claude Code itself.",
+      "verdict": "park",
+      "why": "Persistent context across sessions for agents (hooks capture what the agent did, inject it later). Real and huge (122k stars, Apache-2.0) but we already run hindsight MCP plus persistent memory and skills; a third context layer is a conflict, not a gain. Revisit only if work moves into Claude Code itself.",
+      "status": "checked",
+      "date": "2026-12-11",
+      "tags": [
+        "intake"
+      ],
+      "stars": 122551,
+      "forks": 10713,
+      "license": "Apache-2.0",
+      "pushed": "2026-12-11",
+      "archived": false
+    },
+    {
+      "name": "napkin",
+      "repo": "blader/napkin",
+      "what": "Per-repo mistake ledger: .claude/napkin.md read at session start, appended continuously, so by session 3-5 the agent stops repeating corrected mistakes. The idea is good, the install is redundant here - skill_manage and the memory tool are that ledger already, and a second file would be an unsynced copy. Read from the reel of mgh.mobin (2026-11-24) on five Claude skills.",
+      "verdict": "skip",
+      "why": "Per-repo mistake ledger: .claude/napkin.md read at session start, appended continuously, so by session 3-5 the agent stops repeating corrected mistakes. The idea is good, the install is redundant here - skill_manage and the memory tool are that ledger already, and a second file would be an unsynced copy. Read from the reel of mgh.mobin (2026-11-24) on five Claude skills.",
+      "status": "checked",
+      "date": "2026-12-11",
+      "tags": [
+        "intake"
+      ],
+      "stars": 826,
+      "forks": 67,
+      "license": "MIT",
+      "pushed": "2026-02-21",
       "archived": false
     }
   ]

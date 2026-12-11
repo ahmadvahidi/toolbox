@@ -45,6 +45,12 @@ JOBS = {
                 os.path.join(ROOT, "tools", "jobs", "mifblender_plate.py"),
                 "--out", os.path.join(ROOT, "out", "mifblender-{date}.png")],
     },
+    "awesome-design-md": {
+        "what": "one DESIGN.md token file from VoltAgent/awesome-design-md (134 brands) rendered "
+                "into a real page by tools/design_md.py; brand rotates by day",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "design_md_page.py"),
+                "--out", os.path.join(ROOT, "out", "designmd-{date}.html")],
+    },
     "Codevember 2026": {
         "what": "one clean 1080x1920 plate from today's scene",
         "cmd": [PY_SKILLS, f"{KIT}/codevember_capture.py", "{scene}", "--still", "--t0", "12",
