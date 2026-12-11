@@ -103,6 +103,14 @@ JOBS = {
                 "--out", os.path.join(ROOT, "out", "inksplat-{date}.mp4")],
         "scene_cycle": ["watcher", "idol", "bench", "cabinet"],
     },
+    "n8n-workflows": {
+        "what": "pull Zie619/n8n-workflows, rebuild the local index, export one connection-valid "
+                "workflow for the day's topic (2,061 workflows, only 34% importable as-is)",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "n8nflow_refresh.py"),
+                "--topic", "{topic}", "--out",
+                os.path.join(ROOT, "out", "n8n-refresh-{date}.txt")],
+        "topic_cycle": ["telegram", "youtube", "instagram", "rss", "googlesheets", "openai"],
+    },
     "ffmpeg-skill": {
         "what": "one Reels delivery from a real clip (540x960 -> 1080x1920, 15 s trim, -14 LUFS) "
                 "plus the skill's own delivery check and a contact sheet",
