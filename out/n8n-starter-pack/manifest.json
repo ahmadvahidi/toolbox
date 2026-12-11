@@ -1,0 +1,81 @@
+{
+  "source": "Zie619/n8n-workflows",
+  "picked": "2026-12-11",
+  "workflows": [
+    {
+      "source_file": "0944_Telegram_Rssfeedread_Automation_Scheduled.json",
+      "name": "rss-telegram",
+      "nodes": 19,
+      "trigger": "triggered",
+      "credentials": [
+        "telegramApi"
+      ],
+      "category": "Telegram"
+    },
+    {
+      "source_file": "0188_Rssfeedread_Telegram_Create_Scheduled.json",
+      "name": "Rssfeedread Workflow",
+      "nodes": 12,
+      "trigger": "manual",
+      "credentials": [
+        "telegramApi"
+      ],
+      "category": "Rssfeedread"
+    },
+    {
+      "source_file": "0482_Code_Respondtowebhook_Automation_Webhook.json",
+      "name": "[n8n] YouTube Channel Advanced RSS Feeds Generator",
+      "nodes": 21,
+      "trigger": "triggered",
+      "credentials": [],
+      "category": "Code"
+    },
+    {
+      "source_file": "0773_Code_Manual_Update_Triggered.json",
+      "name": "Automatically Update YouTube Video Descriptions with Inserted Text",
+      "nodes": 10,
+      "trigger": "triggered",
+      "credentials": [],
+      "category": "Code"
+    },
+    {
+      "source_file": "1140_Functionitem_Raindrop_Automation_Scheduled.json",
+      "name": "YouTube to Raindrop",
+      "nodes": 7,
+      "trigger": "triggered",
+      "credentials": [
+        "raindropOAuth2Api",
+        "youTubeOAuth2Api"
+      ],
+      "category": "Functionitem"
+    },
+    {
+      "source_file": "1180_Rssfeedread_Htmlextract_Create_Scheduled.json",
+      "name": "Get only new RSS with Photo",
+      "nodes": 6,
+      "trigger": "manual",
+      "credentials": [],
+      "category": "Rssfeedread"
+    },
+    {
+      "source_file": "0705_Telegram_Automate_Triggered.json",
+      "name": "Telegramtrigger Workflow",
+      "nodes": 5,
+      "trigger": "triggered",
+      "credentials": [
+        "telegramApi"
+      ],
+      "category": "Telegram"
+    },
+    {
+      "source_file": "0222_GoogleSheets_Readbinaryfile_Automate.json",
+      "name": "Googlesheets Workflow",
+      "nodes": 5,
+      "trigger": "triggered",
+      "credentials": [
+        "googleSheetsOAuth2Api"
+      ],
+      "category": "Googlesheets"
+    }
+  ]
+}
