@@ -74,7 +74,10 @@ blockout → look rounds → record is a 90-minute round trip per the skill's ow
 the first short that wants a pixel-art plate.
 
 **What recording actually cost and produced.** 2 s at 480×270 internal, ×4 nearest to 1920×1080 h264:
-**152.5 s** wall clock (≈2.5 s/frame on SwiftShader). The clip's 60 frames gave **5 distinct hashes** — the
+**152.5 s** wall clock (≈2.5 s/frame on SwiftShader). The planned 8 s / 60 fps loop did not fit a budget:
+`record.mjs` reported **3068 ms/frame** ("at least 737 s for 240 frames, later frames 1.5–2.5× slower") and the
+600 s timeout killed it — so a full loop is a batched overnight job on this box, not an interactive one.
+The 2 s clip's 60 frames gave **5 distinct hashes** — the
 engine's light breath, no gear turn: turn rows added to `plan.json` (`op: turn` on the two gear masses) did
 not move them, because making a mover move is part of the round loop, not a plan edit. `round.mjs` then
 printed the blockout's numbers: flat **84 %**, motion cover **13 %** (target 45 %+), motion by area **3.04 %**,
