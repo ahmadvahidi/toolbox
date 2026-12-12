@@ -51,6 +51,12 @@ JOBS = {
         "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "design_md_page.py"),
                 "--out", os.path.join(ROOT, "out", "designmd-{date}.html")],
     },
+    "cpp-3d-styles": {
+        "what": "one 2.5 s clip from petergpt/cpp-3d-styles (630 dependency-free C++ film styles, "
+                "software rasteriser); style rotates by date over the library's own index.sqlite",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "cpp_3d_style.py"),
+                "--out", os.path.join(ROOT, "out", "cpp3d-{date}.mp4")],
+    },
     "ClaudeAnimationBase": {
         "what": "one full-res 1920x1080 still from the p5.brush Clawd kit (headless Chrome on "
                 "SwiftShader, acted moment rotates by day) — the painting/thumbnail lane, "
