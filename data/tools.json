@@ -211,7 +211,7 @@
         "mcp",
         "harness"
       ],
-      "stars": 321672,
+      "stars": 321675,
       "forks": 47074,
       "license": "MIT",
       "pushed": "2026-12-10",
@@ -429,7 +429,7 @@
         "local"
       ],
       "stars": 138944,
-      "forks": 27073,
+      "forks": 27074,
       "license": "MIT",
       "pushed": "2026-12-12",
       "archived": false,
@@ -481,8 +481,8 @@
         "audio",
         "gpu"
       ],
-      "stars": 126358,
-      "forks": 14210,
+      "stars": 126363,
+      "forks": 14211,
       "license": "AGPL-3.0",
       "pushed": "2026-12-12",
       "archived": false,
@@ -546,7 +546,7 @@
       "tags": [
         "business"
       ],
-      "stars": 41349,
+      "stars": 41350,
       "forks": 10097,
       "license": "NOASSERTION",
       "pushed": "2026-12-12",
@@ -923,7 +923,7 @@
       "what": "94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, plus an MCP route from blockout to engine export.",
       "verdict": "use",
       "verdict_note": "2026-11-17: shipped the 40 s tool-promo built from this repo - ALGORHYTHM youtube NuwRsp-nPRw, Instagram 18159702259524741. Facts re-verified on api.github.com (4,097 stars, MIT, 94 skills, last push 2026-11-06). Blender is not installed here, so the piece is a format-and-facts review, not a hands-on test.",
-      "stars": 7067,
+      "stars": 7070,
       "license": "MIT",
       "pushed": "2026-12-10",
       "tags": [
@@ -934,7 +934,7 @@
       ],
       "status": "shipped",
       "date": "2026-11-17",
-      "forks": 624,
+      "forks": 625,
       "archived": false
     },
     {
@@ -944,7 +944,7 @@
       "what": "Topic or keyword in, finished 9:16 video out: LLM script -> footage search keywords -> stock clips -> subtitles -> BGM -> render. WebUI plus HTTP API; provider-agnostic (many LLM keys, Pexels/Pixabay/Coverr or local material for footage).",
       "verdict": "consider",
       "verdict_note": "Checked 2026-11-18 by cloning it (341 MB, 359 py files, deps: moviepy 2.2.1, streamlit, faster-whisper, edge-tts, openai). Verified on api.github.com: 144,268 stars, MIT, created 2024-03-11, pushed 2026-11-18, not archived. NOT adopted as our engine, and the reason is measured, not aesthetic: it produces stock-footage explainers, and our channel's own retention data says the format that holds viewers is a made-up-looking claim proven by motion (35 s clip 53 % retention, 1038 views), not a stock-clip montage. Volume was never our bottleneck - topic consistency and retention were. It needs one free key we do not have (Pexels/Pixabay) OR video_source='local' with our own clips. Its 29 bundled mp3 beds under resource/songs are NOT usable: the repo is MIT for CODE, the audio provenance is unstated, so lifting them into monetised videos is a copyright risk. BEST POSITION: content. It is a strong dev-lane story (144k stars, one-keyword-to-video) and the cards for that short are built at team/formats/demo-moneyprinter/.",
-      "stars": 148918,
+      "stars": 148919,
       "license": "MIT",
       "pushed": "2026-12-12",
       "tags": [
@@ -1166,7 +1166,7 @@
         "motion",
         "html"
       ],
-      "stars": 99002,
+      "stars": 99003,
       "forks": 9499,
       "license": "Apache-2.0",
       "pushed": "2026-12-12",
@@ -1185,7 +1185,7 @@
         "ffmpeg",
         "agent-tooling"
       ],
-      "stars": 16158,
+      "stars": 16160,
       "forks": 1235,
       "license": "MIT",
       "pushed": "2026-12-12",
@@ -1221,7 +1221,7 @@
         "download",
         "media"
       ],
-      "stars": 214916,
+      "stars": 214918,
       "forks": 19114,
       "license": "Unlicense",
       "pushed": "2026-12-12",
@@ -1279,7 +1279,7 @@
         "claim-check"
       ],
       "stars": 2979,
-      "forks": 346,
+      "forks": 347,
       "license": "MIT",
       "pushed": "2026-12-09",
       "archived": false
@@ -1594,7 +1594,7 @@
         "video",
         "react"
       ],
-      "stars": 79115,
+      "stars": 79117,
       "forks": 6921,
       "license": "NOASSERTION",
       "pushed": "2026-12-12",
@@ -1613,7 +1613,7 @@
         "remotion"
       ],
       "stars": 9194,
-      "forks": 1056,
+      "forks": 1057,
       "license": "none",
       "pushed": "2026-12-07",
       "archived": false
@@ -2184,7 +2184,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 13902,
+      "stars": 13903,
       "forks": 2507,
       "license": "NOASSERTION",
       "pushed": "2026-12-08",
@@ -2342,7 +2342,7 @@
         "codex",
         "devtools"
       ],
-      "stars": 6387,
+      "stars": 6389,
       "forks": 501,
       "license": "MIT",
       "pushed": "2026-12-12",
@@ -2354,7 +2354,7 @@
       "what": "244 pixel-art effects, each one a small piece of code; palette/mirror/reseed options and an act system for character moves",
       "verdict": "use",
       "why": "Ran on this CPU box 2026-12-04: campfire 90 frames in 0.85 s, check.mjs clean, --sheet gave a 1280x1152 Aseprite sheet, montage 12 effects to 1182x744 H.264 in 4.1 s; MIT, no install step, Node only. Reels DgTtfWuB5-a and DfSZuNNoIpN.",
-      "stars": 12397,
+      "stars": 12398,
       "forks": 1539,
       "license": "MIT",
       "pushed": "2026-11-13",
@@ -2930,7 +2930,7 @@
         "intake"
       ],
       "stars": 32051,
-      "forks": 4600,
+      "forks": 4601,
       "license": "Apache-2.0",
       "pushed": "2026-12-12",
       "archived": false
@@ -2946,7 +2946,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 631,
+      "stars": 632,
       "forks": 98,
       "license": "MIT",
       "pushed": "2026-11-06",
@@ -2963,8 +2963,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 210218,
-      "forks": 12374,
+      "stars": 210223,
+      "forks": 12375,
       "license": "MIT",
       "pushed": "2026-12-12",
       "archived": false
@@ -2980,8 +2980,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 139523,
-      "forks": 15176,
+      "stars": 139524,
+      "forks": 15177,
       "license": "MIT",
       "pushed": "2026-12-11",
       "archived": false
@@ -3014,8 +3014,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 122681,
-      "forks": 10730,
+      "stars": 122682,
+      "forks": 10731,
       "license": "Apache-2.0",
       "pushed": "2026-12-12",
       "archived": false
@@ -3071,8 +3071,8 @@
         "mcp",
         "video"
       ],
-      "stars": 19035,
-      "forks": 1502,
+      "stars": 19040,
+      "forks": 1503,
       "license": "GPL-3.0",
       "pushed": "2026-12-12",
       "archived": false
@@ -3082,7 +3082,7 @@
       "repo": "xikhar/pixelcore",
       "what": "An agent skill plus a zero-dependency WebGL2 engine for lit, layered pixel art: planes/shape/form/material primitives, a deferred 2D light pass, motion operators, Node scripts for plan-from-image, blockout, look rounds and MP4/GIF recording",
       "verdict": "consider",
-      "why": "Verified on this box, with one caveat that decides the verdict. scripts/selftest.mjs passed 14/14 checks on software WebGL2 (ANGLE/SwiftShader: 'correct but slow'), including a 320x180 page-contract capture, reproducible time(t) bytes and no page errors — but the harness only adds --no-sandbox when it runs as root, so as the hermes user Chrome died with SIGABRT until a wrapper script added --no-sandbox --disable-dev-shm-usage. End to end: refkit.mjs plan on a single ISO frame of our own sculta render produced a 480x270 plan with 18 shapes, 3 ramps, 20 colours and a key light at 94 deg/15 deg elevation (feeding it the 2x2 quad render instead produced an architecture scene with sky and boards — it reads ONE view, not a contact sheet). The page rendered the blockout at 960x540 with 0 console errors in 6-7 s, and the blockout reads as a two-gear assembly on a plate. The honest limit: the engine is machinery, the art is the agent's 90-minute round loop — plan -> blockout -> look rounds -> record. It is not a one-command sketch-to-animation, which is what the reel implies. Not wired yet: the trigger is a short that needs a pixel-art plate, then one finished loop through round.mjs. MIT.",
+      "why": "Verified on this box, with one caveat that decides the verdict. scripts/selftest.mjs passed 14/14 checks on software WebGL2 (ANGLE/SwiftShader: 'correct but slow'), including a 320x180 page-contract capture, reproducible time(t) bytes and no page errors — but the harness only adds --no-sandbox when it runs as root, so as the hermes user Chrome died with SIGABRT until a wrapper script added --no-sandbox --disable-dev-shm-usage. End to end: refkit.mjs plan on a single ISO frame of our own sculta render produced a 480x270 plan with 18 shapes, 3 ramps, 20 colours and a key light at 94 deg/15 deg elevation (feeding it the 2x2 quad render instead produced an architecture scene with sky and boards — it reads ONE view, not a contact sheet). The page rendered the blockout at 960x540 with 0 console errors in 6-7 s, and the blockout reads as a two-gear assembly on a plate. Recording measured: 2 s at 480x270 internal (x4 nearest -> 1920x1080, h264) took 152.5 s of wall clock on SwiftShader — about 2.5 s per frame — and the clip's 60 frames produced only 5 distinct hashes, i.e. the engine's light breath and no gear turn: the turn rows I added to plan.json did not move the shapes, because making a mover actually turn is part of the round loop, not a plan edit. round.mjs then printed the blockout's real numbers: flat 84 % (target under 2.5 % per region), motion cover 13 % (target 45 %+), motion by area 3.04 %, light 0.86 stops with 55 % ambient share, 6 of 8 named regions off. The honest limit: the engine is machinery, the art is the agent's 90-minute round loop — plan -> blockout -> look rounds -> record. It is not a one-command sketch-to-animation, which is what the reel implies. Not wired yet: the trigger is a short that needs a pixel-art plate, then one finished loop through round.mjs. MIT.",
       "status": "checked",
       "date": "2026-12-12",
       "tags": [

@@ -73,6 +73,14 @@ The reel's "your agent turns a sketch into lit, animated pixel art" is a method,
 blockout → look rounds → record is a 90-minute round trip per the skill's own budget. `consider`, trigger =
 the first short that wants a pixel-art plate.
 
+**What recording actually cost and produced.** 2 s at 480×270 internal, ×4 nearest to 1920×1080 h264:
+**152.5 s** wall clock (≈2.5 s/frame on SwiftShader). The clip's 60 frames gave **5 distinct hashes** — the
+engine's light breath, no gear turn: turn rows added to `plan.json` (`op: turn` on the two gear masses) did
+not move them, because making a mover move is part of the round loop, not a plan edit. `round.mjs` then
+printed the blockout's numbers: flat **84 %**, motion cover **13 %** (target 45 %+), motion by area **3.04 %**,
+light **0.86 stops** with **55 %** ambient share, **6 of 8** named regions off, 49 of 256 palette colours used.
+Artifacts `docs/artifacts/pixelcore-2026-12-12/` (`blockout-480x270.png`, `gear_2s.mp4` + sheet).
+
 ## zword — 24 ms on our own binary
 
 Prebuilt `zword-v0.2.1-x86_64-unknown-linux-gnu.tar.gz` (32.18 MB, 527 downloads on that asset). Imported
