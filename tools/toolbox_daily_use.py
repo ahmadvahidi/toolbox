@@ -51,6 +51,13 @@ JOBS = {
         "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "design_md_page.py"),
                 "--out", os.path.join(ROOT, "out", "designmd-{date}.html")],
     },
+    "ClaudeAnimationBase": {
+        "what": "one full-res 1920x1080 still from the p5.brush Clawd kit (headless Chrome on "
+                "SwiftShader, acted moment rotates by day) — the painting/thumbnail lane, "
+                "not the 19 s-per-frame video path",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "claude_anim.py"),
+                "--out", os.path.join(ROOT, "out", "claude-anim-{date}.png")],
+    },
     "Codevember 2026": {
         "what": "one clean 1080x1920 plate from today's scene",
         "cmd": [PY_SKILLS, f"{KIT}/codevember_capture.py", "{scene}", "--still", "--t0", "12",
