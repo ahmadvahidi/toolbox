@@ -75,6 +75,13 @@ JOBS = {
                          "volumetric-smoke", "liquid-glass", "gpgpu-particle-system",
                          "webgl-shader-animation"],
     },
+    "sculta": {
+        "what": "one watertight mechanism plate (GLB + STL + studio quad PNG) from the 3.2 MB "
+                "pure-Rust headless modeller; hex flange / bracket / gear drive rotate by day",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "sculta_plate.py"),
+                "--out", os.path.join(ROOT, "out", "sculta-{date}.png")],
+        "scene_cycle": ["bracket", "flange", "gear"],
+    },
     "Pocket TTS": {
         "what": "one German narration line spoken by the local 100M CPU model (mp3 + measured duration/RTF)",
         "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "pocket_tts.py"),

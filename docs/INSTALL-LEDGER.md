@@ -169,3 +169,26 @@ five repos into one clip.
   `workspace/team/formats/this-to-this-tool-demo-12s.md`.
   **Trigger to revisit:** first character reference that needs a pose we cannot source — run it once on
   a GPU browser, then either promote to `use` or drop the posing half and keep the export path.
+
+## Ran and used (2026-12-12) — the six-repo reel DgtISlVhkMX
+
+- **sculta** (wrong-nebula/sculta) — **installed and used**, verdict `use`. Binary at
+  `/opt/data/workspace/sculta/forma` (1.50 MB release, 3,162,984 B unpacked; `forma 0.4.6`). Three scenes
+  built and exported: gear drive 12.1 ms / 2,464 tris, flange 5.2 ms / 920 tris, bracket 3.8 ms / 324 tris,
+  every part watertight with 0 non-manifold edges. `lint --critique` found the gear/baseplate
+  interpenetration. Wired as `JOBS["sculta"]` → `tools/jobs/sculta_plate.py`, one plate per day.
+  Artifacts `docs/artifacts/sculta-2026-12-12/`.
+- **pixelcore** (xikhar/pixelcore) — **cloned and driven**, verdict `consider`. `selftest.mjs` 14/14 pass on
+  software WebGL2; `refkit.mjs plan` on one ISO frame → 18 shapes / 20 colours; blockout render 6–7 s.
+  Checkout `/opt/data/workspace/pixelcore`, local Chrome wrapper `/opt/data/workspace/pixelcore/chrome.sh`
+  (the harness only adds `--no-sandbox` when it runs as root — as `hermes` Chrome SIGABRTs without it).
+  **Trigger:** first short that wants a pixel-art plate — then one finished loop through `round.mjs` and
+  promote to `use`.
+- **zword** (sai2fast/zword) — **installed and run on our own binary**, verdict `consider`. Prebuilt
+  linux-x86_64 v0.2.1 at `/opt/data/workspace/zword/`; decompiled the 3.16 MB stripped Sculta ELF entry in
+  **24 ms** (137 instructions, 46 blocks, 94 lines, status `partial`). **Trigger:** next binary-analysis job
+  — wire `zword-mcp` as the MCP server instead of hand-running objdump.
+- **Lyra**, **vibeOS**, **keystone** — `[not installed]`, verdict `park`:
+  - Lyra needs one RTX 3060 Ti-class GPU (8 GB); this host has no GPU (`nvidia-smi` absent, 7 GB RAM).
+  - vibeOS needs an aarch64 VM; no `/dev/kvm` here, so a boot would be emulation-only.
+  - keystone needs a UniFi Protect console plus cameras; neither exists here.
