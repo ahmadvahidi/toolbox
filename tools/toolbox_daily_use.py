@@ -75,6 +75,12 @@ JOBS = {
                          "volumetric-smoke", "liquid-glass", "gpgpu-particle-system",
                          "webgl-shader-animation"],
     },
+    "PixiJS": {
+        "what": "one still from the layered cross-section explainer (PixiJS scene rendered by headless Chrome "
+                "at a pure-function moment); the engine phase rotates by day",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "pixi_cross_section.py"),
+                "--out", os.path.join(ROOT, "out", "xsection-{date}.png")],
+    },
     "sculta": {
         "what": "one watertight mechanism plate (GLB + STL + studio quad PNG) from the 3.2 MB "
                 "pure-Rust headless modeller; hex flange / bracket / gear drive rotate by day",
