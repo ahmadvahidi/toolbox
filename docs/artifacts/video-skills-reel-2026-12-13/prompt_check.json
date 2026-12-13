@@ -1,0 +1,23 @@
+{
+  "duration_seconds": 15,
+  "segments": [
+    [
+      "0",
+      "5"
+    ],
+    [
+      "5",
+      "10"
+    ],
+    [
+      "10",
+      "15"
+    ]
+  ],
+  "has_camera": true,
+  "has_audio": true,
+  "has_style": true,
+  "has_no_real_face_constraint": true,
+  "vertical_720p": true,
+  "ok": true
+}

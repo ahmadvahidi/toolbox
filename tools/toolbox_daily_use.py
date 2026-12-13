@@ -176,6 +176,46 @@ JOBS = {
         "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "pyscenedetect_cuts.py"),
                 "--clip", "auto", "--out", os.path.join(ROOT, "out", "cuts-{date}.jpg")],
     },
+    "hyperframes": {
+        "what": "one checked 5 s portrait HTML/GSAP composition, topic and palette rotate by date",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "hyperframes_daily.py"),
+                "--out", os.path.join(ROOT, "out", "hyperframes-{date}.mp4"), "--date", "{date}"],
+    },
+    "OpenMontage": {
+        "what": "one zero-key OpenMontage demo rendered through its own Remotion pipeline",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "openmontage_demo.py"),
+                "--out", os.path.join(ROOT, "out", "openmontage-{date}.mp4")],
+    },
+    "video-shotcraft": {
+        "what": "a rotating 3 s window from the real Ink Press 1080p template",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "video_shotcraft.py"),
+                "--out", os.path.join(ROOT, "out", "shotcraft-{date}.mp4")],
+    },
+    "remotion-skills": {
+        "what": "one 3 s composition rendered with the installed official Remotion agent skills",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "remotion_skills.py"),
+                "--out", os.path.join(ROOT, "out", "remotion-skills-{date}.mp4")],
+    },
+    "stickman-video-director": {
+        "what": "one complete code-engine stickman clip, alternating two bundled examples",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "stickman_director.py"),
+                "--out", os.path.join(ROOT, "out", "stickman-{date}.mp4"), "--date", "{date}"],
+    },
+    "claude-animated-shorts": {
+        "what": "alternate a synthesized 67.5 s score and frame-by-frame QA of the newest real clip",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "cartoon_shorts.py"),
+                "--out", os.path.join(ROOT, "out", "cartoon-shorts-{date}"), "--date", "{date}"],
+    },
+    "seedance2-skill": {
+        "what": "one constraint-checked 15 s Seedance prompt; topic rotates by date",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "seedance_prompt.py"),
+                "--out", os.path.join(ROOT, "out", "seedance-prompt-{date}.txt")],
+    },
+    "LivLiv Player": {
+        "what": "one 3 s talking-avatar clip with the owner's own PNGTuber, mouth driven by the real audio envelope",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "livliv_avatar.py"),
+                "--out", os.path.join(ROOT, "out", "livliv-{date}.mp4")],
+    },
 }
 
 

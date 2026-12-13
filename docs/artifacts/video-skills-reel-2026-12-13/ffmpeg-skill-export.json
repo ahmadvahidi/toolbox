@@ -1,0 +1,270 @@
+{
+  "status": "completed",
+  "wrote": "13.419 s, 1080x1920, 30.0 fps, picture and sound",
+  "output": "/opt/data/workspace/downloads/DguV01GhUj-/artifacts/ffmpeg-skill/reel_export.mp4",
+  "dry_run": false,
+  "commands": [
+    "/usr/local/bin/ffmpeg -hide_banner -loglevel error -nostdin -y -protocol_whitelist file -i '/opt/data/workspace/downloads/DguV01GhUj-/Julian Goldie_DguV01GhUj-.mp4' -map 0:V:0 -map 0:a:0 -vf 'colorspace=ispace=bt470bg:iprimaries=bt709:itrc=bt709:space=bt709:primaries=bt709:trc=bt709,scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:color=black,setsar=1,fps=30' -c:v libx264 -preset medium -crf 20 -profile:v high -pix_fmt yuv420p -r 30 -x264-params colorprim=bt709:transfer=bt709:colormatrix=bt709 -movflags +faststart -c:a aac -b:a 128k -ar 48000 /opt/data/workspace/downloads/DguV01GhUj-/artifacts/ffmpeg-skill/reel_export.mp4",
+    "/usr/local/bin/ffmpeg -hide_banner -nostdin -protocol_whitelist file -i /opt/data/workspace/downloads/DguV01GhUj-/artifacts/ffmpeg-skill/reel_export.mp4 -map 0:a:0 -vn -af loudnorm=I=-14:TP=-1:LRA=11:print_format=json -f null -",
+    "/usr/local/bin/ffmpeg -hide_banner -nostdin -protocol_whitelist file -i /opt/data/workspace/downloads/DguV01GhUj-/artifacts/ffmpeg-skill/reel_export.mp4 -map 0:a:0 -vn -af aresample=192000:async=1:min_hard_comp=0.01:filter_size=128:cutoff=0.995,loudnorm=I=-14.0:TP=-1.0:LRA=11.0:print_format=json -f null -",
+    "/usr/local/bin/ffmpeg -hide_banner -loglevel error -nostdin -y -protocol_whitelist file -i /opt/data/workspace/downloads/DguV01GhUj-/artifacts/ffmpeg-skill/reel_export.mp4 -af aresample=192000:async=1:min_hard_comp=0.01:filter_size=128:cutoff=0.995,loudnorm=I=-14.0:TP=-1.0:LRA=11.0:measured_I=-14.00:measured_TP=-0.72:measured_LRA=3.80:measured_thresh=-25.24:offset=-0.11:linear=true:print_format=summary,asetpts=N/SR/TB+STARTPTS,atrim=duration=13.418667,aresample=48000:filter_size=128:cutoff=0.995 -ar 48000 -map 0:V:0 -map 0:a:0 -c:v copy -c:a aac -b:a 192k -movflags +faststart -map '0:s?' -c:s copy -map '0:d?' -c:d copy /opt/data/workspace/downloads/DguV01GhUj-/artifacts/ffmpeg-skill/.reel_export.normalize-181663.mp4",
+    "/usr/local/bin/ffmpeg -hide_banner -nostdin -protocol_whitelist file -i /opt/data/workspace/downloads/DguV01GhUj-/artifacts/ffmpeg-skill/.reel_export.normalize-181663.mp4 -map 0:a:0 -vn -af aresample=192000:async=1:min_hard_comp=0.01:filter_size=128:cutoff=0.995,loudnorm=I=-14.0:TP=-1.0:LRA=11.0:print_format=json -f null -",
+    "/usr/local/bin/ffmpeg -hide_banner -loglevel error -nostdin -y -protocol_whitelist file -i /opt/data/workspace/downloads/DguV01GhUj-/artifacts/ffmpeg-skill/reel_export.mp4 -af aresample=192000:async=1:min_hard_comp=0.01:filter_size=128:cutoff=0.995,loudnorm=I=-14.0:TP=-1.0:LRA=11.0:measured_I=-14.00:measured_TP=-0.72:measured_LRA=3.80:measured_thresh=-25.24:offset=-0.11:linear=true:print_format=summary,asetpts=N/SR/TB+STARTPTS,atrim=duration=13.418667,aresample=48000:filter_size=128:cutoff=0.995 -ar 48000 -map 0:V:0 -map 0:a:0 -c:v copy -c:a aac -b:a 256k -movflags +faststart -map '0:s?' -c:s copy -map '0:d?' -c:d copy /opt/data/workspace/downloads/DguV01GhUj-/artifacts/ffmpeg-skill/.reel_export.normalize-181663.mp4",
+    "/usr/local/bin/ffmpeg -hide_banner -nostdin -protocol_whitelist file -i /opt/data/workspace/downloads/DguV01GhUj-/artifacts/ffmpeg-skill/.reel_export.normalize-181663.mp4 -map 0:a:0 -vn -af aresample=192000:async=1:min_hard_comp=0.01:filter_size=128:cutoff=0.995,loudnorm=I=-14.0:TP=-1.0:LRA=11.0:print_format=json -f null -",
+    "/usr/local/bin/ffmpeg -hide_banner -nostdin -protocol_whitelist file -i /opt/data/workspace/downloads/DguV01GhUj-/artifacts/ffmpeg-skill/reel_export.mp4 -map 0:a:0 -vn -af loudnorm=I=-14:TP=-1:LRA=11:print_format=json -f null -"
+  ],
+  "probe": {
+    "file": "/opt/data/workspace/downloads/DguV01GhUj-/artifacts/ffmpeg-skill/reel_export.mp4",
+    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": 13.418667,
+    "start_time": 0.0,
+    "size_bytes": 5843142,
+    "bitrate": 3483590,
+    "video": {
+      "codec": "h264",
+      "profile": "High",
+      "width": 1080,
+      "height": 1920,
+      "display_aspect": "9:16",
+      "sample_aspect_ratio": "1:1",
+      "fps": 30.0,
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "variable_frame_rate_suspected": false,
+      "pix_fmt": "yuv420p",
+      "bit_depth": 8,
+      "hdr": false,
+      "hdr_signal": false,
+      "bt2020_or_hdr": false,
+      "hdr_format": null,
+      "dolby_vision": null,
+      "hdr10_static": null,
+      "color_space": "bt709",
+      "color_primaries": "bt709",
+      "color_transfer": "bt709",
+      "color_range": "tv",
+      "rotation": 0,
+      "nb_frames": 402,
+      "duration": 13.4,
+      "tagged_duration": null,
+      "start_time": 0.0,
+      "bitrate": 3229164
+    },
+    "audio": {
+      "codec": "aac",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "sample_rate": 48000,
+      "bitrate": 248850,
+      "duration": 13.418667,
+      "start_time": 0.0,
+      "tagged_duration": null
+    },
+    "subtitle_streams": 0,
+    "data_streams": 0,
+    "stream_counts": {
+      "video": 1,
+      "audio": 1
+    },
+    "chapters": [],
+    "tags": {},
+    "timecode": {
+      "value": null,
+      "drop_frame": null,
+      "source": null
+    },
+    "subtitle_stream_details": [],
+    "audio_streams": [
+      {
+        "index": 0,
+        "codec": "aac",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "sample_rate": 48000,
+        "language": "und",
+        "title": null
+      }
+    ]
+  },
+  "output_identity": {
+    "size": 5843142,
+    "mtime_ns": 1797121473155996158
+  },
+  "verified": true,
+  "lossless": false,
+  "verification": [
+    {
+      "step": "probe",
+      "ok": true
+    },
+    {
+      "step": "loudness",
+      "ok": true,
+      "platform": "reels",
+      "property": "loudness",
+      "expected": {
+        "lufs": -14,
+        "tp_max": -1.0
+      },
+      "measured": {
+        "lufs": -13.77,
+        "tp": -0.99
+      },
+      "delta": {
+        "lufs": 0.23,
+        "tp": 0.01
+      },
+      "tolerance": {
+        "lufs": 2.0,
+        "tp": 0.1
+      },
+      "provenance": "specification"
+    },
+    {
+      "step": "duration",
+      "property": "duration",
+      "ok": true,
+      "expected": {
+        "max": 90.0
+      },
+      "measured": 13.419,
+      "delta": -76.581,
+      "tolerance": 0.0,
+      "provenance": "specification"
+    },
+    {
+      "step": "codec",
+      "property": "video_codec",
+      "ok": true,
+      "expected": "h264",
+      "measured": "h264",
+      "provenance": "specification"
+    },
+    {
+      "step": "frame_size",
+      "property": "frame_size",
+      "ok": true,
+      "expected": [
+        1080,
+        1920
+      ],
+      "measured": [
+        1080,
+        1920
+      ],
+      "provenance": "specification"
+    },
+    {
+      "step": "frame_rate",
+      "property": "fps",
+      "ok": true,
+      "expected": 30.0,
+      "measured": 30.0,
+      "tolerance": 0.005,
+      "provenance": "specification"
+    },
+    {
+      "step": "streams",
+      "property": "stream_inventory",
+      "expected": {
+        "video": true,
+        "audio": true
+      },
+      "measured": {
+        "video": true,
+        "audio": true
+      },
+      "expected_count": {
+        "video": 1,
+        "audio": 1
+      },
+      "measured_count": {
+        "video": 1,
+        "audio": 1
+      },
+      "provenance": "input_premeasurement",
+      "ok": true
+    },
+    {
+      "step": "stream_lengths",
+      "property": "stream_end",
+      "measured": {
+        "video": 13.4,
+        "audio": 13.418667
+      },
+      "tolerance": 0.25,
+      "provenance": "input_premeasurement",
+      "ends": {
+        "video": 13.4,
+        "audio": 13.419
+      },
+      "shortfall": {
+        "video": 0.019,
+        "audio": 0.0
+      },
+      "input_shortfall": {
+        "video": 0.019,
+        "audio": 0.0
+      },
+      "ok": true
+    },
+    {
+      "step": "decode",
+      "property": "decodable",
+      "frames": {
+        "video": {
+          "head": 30,
+          "tail": 30
+        },
+        "audio": {
+          "head": 47,
+          "tail": 47
+        }
+      },
+      "window": 1.0,
+      "ok": true
+    }
+  ],
+  "unverified": [
+    "picture_content",
+    "subject_framing"
+  ],
+  "encoder": "libx264",
+  "encode": {
+    "codec": "h264",
+    "crf": 20,
+    "preset": "medium",
+    "hw": false,
+    "policy": null
+  },
+  "loudness": {
+    "lufs": -13.77,
+    "tp": -0.99,
+    "target_lufs": -14,
+    "target_tp": -1.0,
+    "ok": true,
+    "normalized": true
+  },
+  "non_av_streams": {
+    "kept": [],
+    "dropped": []
+  },
+  "dropped_non_av_streams": false,
+  "picture": {
+    "measured": true,
+    "x": 0,
+    "y": 0,
+    "width": 1080,
+    "height": 1920,
+    "frame_width": 1080,
+    "frame_height": 1920,
+    "frame_share": 1.0,
+    "scale": 1.0,
+    "cropped": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    }
+  }
+}

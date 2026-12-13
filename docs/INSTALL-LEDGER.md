@@ -192,3 +192,35 @@ five repos into one clip.
   - Lyra needs one RTX 3060 Ti-class GPU (8 GB); this host has no GPU (`nvidia-smi` absent, 7 GB RAM).
   - vibeOS needs an aarch64 VM; no `/dev/kvm` here, so a boot would be emulation-only.
   - keystone needs a UniFi Protect console plus cameras; neither exists here.
+
+## Ran and used today (2026-12-13)
+
+Reel `DguV01GhUj-` (Julian Goldie, "Top 10 Claude skills for making videos", 13.419 s) — all ten
+repositories identified through the GitHub API and exercised, not just written down. Full reading:
+`downloads/DguV01GhUj-/NOTES.md`; visual QA: `docs/artifacts/video-skills-reel-2026-12-13/contact_sheet.jpg`.
+
+- **HyperFrames 0.10.40** — `use`, already installed; new checked 5 s 1080x1920 render and a daily
+  topic/palette job (`hyperframes_daily.py`).
+- **OpenMontage** — `use`, wrapper skill installed; two zero-key 1080p demos rendered, including a
+  23.061 s 690-frame MP4. Daily rotation over five demos (`openmontage_demo.py`).
+- **video-use** — `consider`, skill installed; 26 tests pass, real two-range 6.421 s EDL edit plus a
+  1920x540 timeline composite. Full Scribe path is gated by a missing ElevenLabs key.
+- **video-shotcraft** — `use`, corrected to the real upstream; full 1085-frame 36.224 s 1080p template
+  rendered. Daily rotating 3 s window (`video_shotcraft.py`).
+- **ffmpeg-skill** — `use`, installed; real 13.419 s export verified at 1080x1920, -13.77 LUFS,
+  -0.99 dBTP. Existing daily delivery job retained.
+- **Stickman Video Director** — `use`, both bundled Code Engine examples rendered (10.0 s and
+  11.367 s, 1080p); daily job alternates them. Silent stage demos, not a tested voice pipeline.
+- **Remotion Skills** — `use`, all 14 official skill folders installed; real 90-frame render after
+  fixing a Composition-context bug. Daily topic/accent render (`remotion_skills.py`).
+- **Claude Animated Shorts** — `use`, original 67.5 s stereo score synthesized in 17.88 s plus a
+  385-frame QA report. Daily job alternates score and QA. Full bridge visual template not claimed.
+- **Seedance2 Skill** — `use` for prompt authoring only, installed; daily constraint-checked 15 s
+  prompts. No paid generation call was made.
+- **Anything2Explainer** — `park`, installed for reference; 11 tests and a real 90-frame preview pass,
+  but PolyForm Noncommercial gates our monetized production workflow. Trigger: written commercial
+  authorization.
+
+Also closed the rotation hole this intake exposed: today's pick was **LivLiv Player**, which had a
+`use` verdict but no job. Added `livliv_avatar.py`, producing a 3.0 s 720x1280 H.264/AAC clip with
+the owner's own PNGTuber, mouth driven by the real narration envelope (53.3% open frames).

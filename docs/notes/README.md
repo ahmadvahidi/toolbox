@@ -5,6 +5,7 @@ sources that were live when it was written. If a note and a source disagree late
 
 | note | filed | one line |
 |---|---|---|
+| [video-skills-reel-2026-12-13.md](video-skills-reel-2026-12-13.md) | 2026-12-13 | Ten video skills from one reel: all identified, run and installed; seven daily jobs, plus the LivLiv rotation hole closed |
 | [cross-section-explainer.md](cross-section-explainer.md) | 2026-12-12 | The anatomy-channel method rebuilt in PixiJS: 16 s layered explainer, 72 ms/frame capture, four faults that each cost a re-render |
 | [six-repos-dec1-7-2026.md](six-repos-dec1-7-2026.md) | 2026-12-12 | Six repos from one 46 s reel: sculta run and wired (12.1 ms watertight gear drive), pixelcore selftest 14/14, zword 24 ms on our own binary, three parked with their hardware gate |
 | [rsa-factoring-state-2026.md](rsa-factoring-state-2026.md) | 2026-12-06 | What the RSA-260 record means, and the arithmetic that puts RSA-2048 ~10^7 years out of reach |
