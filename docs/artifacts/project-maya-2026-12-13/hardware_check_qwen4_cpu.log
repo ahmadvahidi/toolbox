@@ -1,0 +1,10 @@
+Project Maya v1.2.16 - Qwen4-35B-A3B, GLM-5.3-Flash, DeepSeek-V4.1-Flash-1017, MiniMax-M3.1-Flash, Hy4-Flash, Inkling 2 or Ling-3.2-air on your own GPU(s).
+
+=== Step 1: checking this PC ===
+  [!]  Qwen4-35B-A3B computes on this PC's CPU, slower: no NVIDIA GPU was found (nvidia-smi did not answer), and no AMD or Intel GPU the engine runs on
+  [!]  FITQ-4.0bpw: this PC's VRAM and RAM do not hold it (it would read from the drive) - not recommended here
+  [ok] Qwen4-35B-A3B: suggested Qwen4-35B-A3B · UD-IQ1_S (21 GB) - its main file 9.8 GB; drive, slower: 23.58 GiB are read from the drive as they are used (the experts the memory cannot hold)
+  [!]  FITQ-4.0bpw (asked for): its main file 19.6 GB; drive, slower: 31.48 GiB are read from the drive as they are used (the experts the memory cannot hold) at 128K
+  [!]  maya-qwen4moe will compute on the CPU here: this PC has no GPU the engine computes on
+
+This PC can run Qwen4-35B-A3B. Run ./maya.sh --model qwen4-fitq-4.0bpw to set it up.

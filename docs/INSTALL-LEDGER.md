@@ -224,3 +224,10 @@ repositories identified through the GitHub API and exercised, not just written d
 Also closed the rotation hole this intake exposed: today's pick was **LivLiv Player**, which had a
 `use` verdict but no job. Added `livliv_avatar.py`, producing a 3.0 s 720x1280 H.264/AAC clip with
 the owner's own PNGTuber, mouth driven by the real narration envelope (53.3% open frames).
+
+- **Project Maya** (mw00/project-maya) — **installed and run**, verdict `consider`. Qwen4 CPU engine
+  compiled in 20 s; 10 C++ tests and 269 executed Python tests pass. Installed the 23.3 GB
+  Qwen4-35B-A3B UD-IQ1_S + engram + MTP files and got the correct answer `391` from the local API.
+  The deciding number is 0.1 tokens/s (268 s for 12 completion tokens), so no daily job and no agent
+  traffic. **Trigger:** a supported GPU with enough memory; then rerun the same prompt and wire the
+  OpenAI-compatible endpoint. Local skill `project-maya-local` records the paths and limits.
