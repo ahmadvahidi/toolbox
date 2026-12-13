@@ -454,5 +454,31 @@
    "frames": 90,
    "own_avatar": true
   }
+ },
+ {
+  "date": "2026-12-13",
+  "tool": "LivLiv Player",
+  "what": "one 3 s talking-avatar clip with the owner's own PNGTuber, mouth driven by the real audio envelope",
+  "cmd": [
+   "/opt/data/skills/.venv/bin/python",
+   "/opt/data/workspace/toolbox-repo/tools/jobs/livliv_avatar.py",
+   "--out",
+   "/opt/data/workspace/toolbox-repo/out/livliv-2026-12-13.mp4"
+  ],
+  "rc": 0,
+  "out": "/opt/data/workspace/toolbox-repo/out/livliv-2026-12-13.mp4",
+  "evidence": {
+   "tool": "LivLiv Player",
+   "start_seconds": 4,
+   "duration": 3.0,
+   "size_bytes": 155279,
+   "width": 720,
+   "height": 1280,
+   "video_codec": "h264",
+   "audio_codec": "aac",
+   "mouth_open_ratio": 0.533,
+   "frames": 90,
+   "own_avatar": true
+  }
  }
 ]
