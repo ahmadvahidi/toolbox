@@ -1,0 +1,2 @@
+[Groq]
+A free API tier is a limited, no‑cost usage level that lets developers access an API’s basic features or a capped number of requests without paying.

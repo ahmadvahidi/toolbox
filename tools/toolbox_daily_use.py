@@ -216,6 +216,16 @@ JOBS = {
         "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "livliv_avatar.py"),
                 "--out", os.path.join(ROOT, "out", "livliv-{date}.mp4")],
     },
+    "awesome-free-ai-apis": {
+        "what": "live directory check + one keyless Kilo generation for a German mechanism draft",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "free_ai_api_directory.py"),
+                "--out", os.path.join(ROOT, "out", "free-ai-api-{date}.json"), "--date", "{date}"],
+    },
+    "auto-editor": {
+        "what": "one silence-cut proof on real footage: 2 s padding at each end, measured removal",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "auto_editor_silence.py"),
+                "--out", os.path.join(ROOT, "out", "auto-editor-{date}.mp4"), "--date", "{date}"],
+    },
 }
 
 

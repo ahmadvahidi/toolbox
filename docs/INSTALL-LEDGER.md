@@ -231,3 +231,15 @@ the owner's own PNGTuber, mouth driven by the real narration envelope (53.3% ope
   The deciding number is 0.1 tokens/s (268 s for 12 completion tokens), so no daily job and no agent
   traffic. **Trigger:** a supported GPU with enough memory; then rerun the same prompt and wire the
   OpenAI-compatible endpoint. Local skill `project-maya-local` records the paths and limits.
+
+- **awesome-free-ai-apis** (RitOnchain/awesome-free-ai-apis) — **used and wired**, verdict `use`.
+  Repo checks pass (89 providers, 504 model rows, 116 generated files current). Live calls are the real
+  evidence: Kilo answered with no key in 1.03 s / 1.27 s at cost 0, Groq had 6/6 listed models live, and
+  OpenRouter had only 7/14 listed models live. The 89 split into 32 permanent, 29 renewable-credit and
+  28 one-time-trial providers, so this is a directory to re-check at use time, not 89 permanent free APIs.
+  `tools/jobs/free_ai_api_directory.py` now generates one generic German mechanism draft per day from a
+  live Kilo model, with provenance and no private prompts.
+- **auto-editor** — the same intake re-shuffled today's rotation onto a `use` entry with no job.
+  Reinstalled 31.11.0 and added `tools/jobs/auto_editor_silence.py`: a real 49.62 s clip padded to
+  53.62 s became 41.10 s in 38.565 s, 12.52 s removed (4 s injected plus 8.52 s of actual pauses).
+  `toolbox_daily_use.py run` completed with `out/auto-editor-2026-12-15.mp4`.

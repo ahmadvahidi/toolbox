@@ -480,5 +480,33 @@
    "frames": 90,
    "own_avatar": true
   }
+ },
+ {
+  "date": "2026-12-15",
+  "tool": "auto-editor",
+  "what": "one silence-cut proof on real footage: 2 s padding at each end, measured removal",
+  "cmd": [
+   "/opt/data/skills/.venv/bin/python",
+   "/opt/data/workspace/toolbox-repo/tools/jobs/auto_editor_silence.py",
+   "--out",
+   "/opt/data/workspace/toolbox-repo/out/auto-editor-2026-12-15.mp4",
+   "--date",
+   "2026-12-15"
+  ],
+  "rc": 0,
+  "out": "/opt/data/workspace/toolbox-repo/out/auto-editor-2026-12-15.mp4",
+  "evidence": {
+   "tool": "auto-editor",
+   "source": "/opt/data/workspace/downloads/DgVRtLTN3s_/\u06a9\u06cc\u0648 \u0645\u0647\u062f\u06cc \ud83d\udd2b_DgVRtLTN3s_.mp4",
+   "source_duration": 49.62,
+   "padded_duration": 53.62,
+   "output_duration": 41.1,
+   "removed_seconds": 12.52,
+   "elapsed_seconds": 40.07,
+   "size_bytes": 32334168,
+   "auto_editor_version": "31.11.0",
+   "ok": true,
+   "test_harness_padded_input": true
+  }
  }
 ]

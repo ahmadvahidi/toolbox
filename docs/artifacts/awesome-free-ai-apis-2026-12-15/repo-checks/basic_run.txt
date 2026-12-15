@@ -1,0 +1,29 @@
+**1. Personal Q&A Chatbot (Slack / Discord)**
+- **What:** A bot that answers work‑related or hobby‑specific questions (e.g., “What’s the syntax for a Python list comprehension?”).
+- **How:** Use a free tier of OpenAI’s ChatGPT API or Hugging Face’s `distilbert-base-uncased` inference endpoint.  
+  - Set up a simple webhook (Flask/Express) that receives messages, forwards them to the LLM, and posts the reply back to the channel.  
+- **Extra polish:** Add keyword detection to route certain topics to predefined FAQs or external docs.
+
+---
+
+**2. Automated Meeting‑Notes Summarizer**
+- **What:** Upload a recorded Zoom/Google Meet transcript (or copy‑paste raw text) and get a concise bullet‑point summary with action items.
+- **How:**  
+  1. Front‑end: Tiny HTML page with a textarea/file upload.  
+  2. Backend: Call the free `gpt‑3.5‑turbo` (or a local `ggml` model via Hugging Face’s inference API) with a prompt like “Summarize the following transcript in 5 bullet points, highlight decisions and next steps.”  
+- **Extra polish:** Store past summaries in a lightweight DB (SQLite) and generate a PDF export.
+
+---
+
+**3. Creative Prompt Generator for Visual Artists**
+- **What:** A tool that produces random, high‑quality prompts for AI image generators (e.g., Stable Diffusion) based on user‑selected themes and styles.
+- **How:**  
+  - UI: Dropdowns for “Genre” (sci‑fi, fantasy, noir) and “Medium” (oil painting, watercolor, pixel art).  
+  - Backend: Send a concise request to the free LLM API:  
+    ```
+    Create a detailed Stable Diffusion prompt for a {genre} scene in {medium} style, include lighting, composition, and mood.
+    ```  
+  - Return the generated prompt with a “Copy to clipboard” button.
+- **Extra polish:** Add a “Seed” field that the LLM incorporates to produce reproducible variations.
+
+Tokens used: 599

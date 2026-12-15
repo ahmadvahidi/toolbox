@@ -1,0 +1,208 @@
+{
+  "repo": "RitOnchain/awesome-free-ai-apis",
+  "commit": "be44c5d654178be46d5e28854ef7d224fa5e30d1",
+  "checked_utc": "2026-12-15",
+  "repo_checks": {
+    "validate": "89 providers, 504 model rows (458 API + 46 local), 10 local tools: OK",
+    "generated_files": "116 up to date",
+    "examples_compile": "all examples/python and scripts passed py_compile"
+  },
+  "anonymous_or_no_account_probes": [
+    {
+      "provider": "blockrun",
+      "models_status": 200,
+      "models_seconds": 0.359,
+      "model_count": 124,
+      "model_listed": true,
+      "chat_status": 429,
+      "chat_seconds": 0.29,
+      "chat_error_code": "FREE_MODEL_FAILED"
+    },
+    {
+      "provider": "kilo-ai-gateway",
+      "models_status": 200,
+      "models_seconds": 0.268,
+      "model_count": 464,
+      "model_listed": true,
+      "chat_status": 200,
+      "chat_seconds": 1.321,
+      "chat_error_code": null
+    },
+    {
+      "provider": "ovh-ai-endpoints",
+      "models_status": 200,
+      "models_seconds": 0.089,
+      "model_count": 33,
+      "model_listed": true,
+      "chat_status": 200,
+      "chat_seconds": 1.498,
+      "chat_error_code": null
+    },
+    {
+      "provider": "kilo-nemotron",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "status": 200,
+      "seconds": 1.026,
+      "content": "PONG",
+      "returned_model": "nvidia/nemotron-3.5-lightning:free",
+      "usage": {
+        "prompt_tokens": 22,
+        "completion_tokens": 136,
+        "total_tokens": 158,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 132,
+          "image_tokens": 0
+        },
+        "cache_creation_input_tokens": 0
+      },
+      "error_summary": null
+    },
+    {
+      "provider": "kilo-auto",
+      "model": "kilo-auto/free",
+      "status": 200,
+      "seconds": 1.265,
+      "content": "PONG",
+      "returned_model": "nvidia/nemotron-3.5-super-vl:free",
+      "usage": {
+        "prompt_tokens": 22,
+        "completion_tokens": 61,
+        "total_tokens": 83,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 57,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error_summary": null
+    },
+    {
+      "provider": "ovh-gpt-oss",
+      "model": "gpt-oss-120b",
+      "status": 429,
+      "seconds": 0.079,
+      "content": null,
+      "returned_model": null,
+      "usage": null,
+      "error_summary": "HTTP 429"
+    },
+    {
+      "provider": "blockrun-nano",
+      "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "status": 429,
+      "seconds": 0.217,
+      "content": null,
+      "returned_model": null,
+      "usage": null,
+      "error_summary": "HTTP 429"
+    },
+    {
+      "provider": "vlmrun-anon",
+      "model": "qwen/qwen3.8-27b",
+      "status": 401,
+      "seconds": 1.671,
+      "content": null,
+      "returned_model": null,
+      "usage": null,
+      "error_summary": "HTTP 401"
+    },
+    {
+      "provider": "vlmrun-small-anon",
+      "model": "qwen/qwen3.5-0.8b",
+      "status": 200,
+      "seconds": 0.191,
+      "content": "PONG",
+      "returned_model": "qwen/qwen3.5-0.8b",
+      "usage": {
+        "prompt_tokens": 18,
+        "total_tokens": 21,
+        "completion_tokens": 3,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": null,
+        "cost": 2e-06
+      },
+      "error_summary": null
+    },
+    {
+      "provider": "aihorde-anon",
+      "model": "koboldcpp/Llama-3.2-1B-Instruct",
+      "status": 200,
+      "seconds": 21.873,
+      "content": "PONG",
+      "returned_model": "koboldcpp/Llama-3.2-1B-Instruct",
+      "usage": {
+        "prompt_tokens": 41,
+        "completion_tokens": 3,
+        "total_tokens": 44
+      },
+      "error_summary": null
+    },
+    {
+      "provider": "blockrun-bolt",
+      "model": "nvidia/nemotron-3.5-bolt",
+      "status": 429,
+      "seconds": 0.311,
+      "content": null,
+      "returned_model": null,
+      "usage": null,
+      "error_summary": "HTTP 429"
+    }
+  ],
+  "keyed_probes": [
+    {
+      "provider": "groq",
+      "model_catalog": "6/6 listed models live",
+      "chat": "PONG, 0.372 s",
+      "cost": "free tier"
+    },
+    {
+      "provider": "openrouter",
+      "model_catalog": "7/14 listed models live",
+      "missing_models": [
+        "recursive/flint-v1.0:free",
+        "cohere/north-mini-code:free",
+        "dots-studio/dots-3-note-preview:free",
+        "baidu/ernie-5.5-flash-preview:free",
+        "inclusionai/ling-3.2-flash:free",
+        "particle-ai/particle-1:free",
+        "thinkingmachines/inkling-2-small:free"
+      ],
+      "chat": "HTTP 429 upstream on google/gemma-4-31b-it:free"
+    }
+  ],
+  "caveats": [
+    "89 = 32 permanent free tiers + 29 renewable-credit providers + 28 one-time trials; not 89 permanent free APIs.",
+    "Only BlockRun is marked no-account; its three free-capacity probes all returned 429.",
+    "The repo was 3 days old with one commit at this read; stars are not independent verification.",
+    "Model lists rotate: Kilo had 6/11 listed models live and OpenRouter 7/14, so every provider/model must be re-checked at use time.",
+    "Free endpoints may log or train on prompts; the daily job sends only generic public technical prompts."
+  ],
+  "vlm_run_note": "qwen/qwen3.5-0.8b answered anonymously; the larger qwen/qwen3.8-27b returned 401 model_not_entitled (card required), so anonymous access is model-dependent."
+}

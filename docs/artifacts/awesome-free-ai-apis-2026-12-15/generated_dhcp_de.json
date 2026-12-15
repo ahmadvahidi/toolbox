@@ -1,0 +1,49 @@
+{
+  "out": "out/free-ai-api-2026-12-15.json",
+  "tool": "awesome-free-ai-apis",
+  "date": "2026-12-15",
+  "source_commit": "be44c5d654178be46d5e28854ef7d224fa5e30d1",
+  "topic": "a DHCP lease",
+  "provider_count": 89,
+  "tiers": {
+    "permanent": 32,
+    "renewable": 29,
+    "trial": 28
+  },
+  "api_model_routes": 458,
+  "local_model_routes": 46,
+  "kilo_listed_models": 11,
+  "kilo_live_models": 464,
+  "kilo_listed_live": 6,
+  "latency_seconds": 6.664,
+  "fallback_errors": [],
+  "generated_draft_not_published": true,
+  "provider": "kilo-ai-gateway",
+  "model": "kilo-auto/free",
+  "returned_model": "nvidia/nemotron-3.5-super-vl:free",
+  "content": "Ein DHCP-Server leiht einem Client für eine begrenzte Zeit eine IP-Adresse, die der Client vor Ablauf verlängern oder freigeben muss.",
+  "usage": {
+    "prompt_tokens": 47,
+    "completion_tokens": 676,
+    "total_tokens": 723,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 640,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "finish_reason": "stop"
+}

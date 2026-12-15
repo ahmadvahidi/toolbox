@@ -1,0 +1,1 @@
+Ein DHCP-Server leiht einem Client für eine begrenzte Zeit eine IP-Adresse, die der Client vor Ablauf verlängern oder freigeben muss.
