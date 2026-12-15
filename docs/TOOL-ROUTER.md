@@ -40,6 +40,7 @@ Rules:
 | Download a post/reel | `yt-dlp` → browser for carousels | Instagram page-JSON fast path | `workspace/downloads/<id>/` |
 | Local LLM for batch text | **llama.cpp** (2B at usable speed) | **colibri** / **Edge0** for big MoE, 6-11 tok/s | see entry `why` for measured tok/s |
 | PDF / DOCX deliverable | `pdf`, `docx`, `persian-rtl-documents` skills | `branded-pdf-presentation` | `img2pdf` for slide-per-page |
+| UI/UX system, art direction and pre-ship design QA | **ui-ux-pro-max** + **design-taste-frontend**; **impeccable** (63 rules + Hermes hook) | `claude-design` for a one-off bespoke HTML artifact | `/opt/data/scripts/design-skills-daily.sh` · skills: `/opt/data/skills/creative/ui-ux-pro-max`, `/opt/data/skills/creative/design-taste-frontend`, `/opt/data/skills/impeccable` |
 | Code work by another agent | `claude-code` / `codex` / `opencode` skills | ECC `consider` — only the missing phase checklists | — |
 | Prove a gate can fail (mutation score on a small pure function) | **100x checker** `consider` — copy `<clone>/skills/100x/assets/property-checker.mjs`, model the block, `100x verify mutate` | hand-typed failing run; nothing else measures this | `/opt/data/workspace/100x-skill/bin/100x.mjs` (skill `mutation-score-gate`; example in `docs/examples/100x-quota-gate/`: 16 states exhaustive, 44/50 caught) |
 | Network / VPN (Iran) | **usque** (WARP/MASQUE) | rVPN `consider` (needs a VPS) | skill `censorship-circumvention` |
@@ -64,6 +65,9 @@ These are chains, not lists — each one has produced a file on this box:
 
 - **05:10 UTC** — `toolbox daily refresh` re-reads stars/licence/last-push for all entries and pushes
   any numeric change. Numbers older than a day are a bug, not a memory.
+- **05:45 UTC** — `design-skills-daily.sh` runs UI UX Pro Max, Taste Skill and Impeccable against a
+  rotating design brief/HTML surface and stores three artifacts in the dated directory under
+  `out/design-skills/`. The Impeccable Hermes hook also checks ordinary UI edits during the day.
 - **During the day** — every content cron picks its tool from the table above; a tool that fails twice
   in the environment moves to its fallback and the reason lands in the index `why`.
 - **When a `consider` tool's trigger fires** (a key arrives, a GPU exists, a client deliverable needs
