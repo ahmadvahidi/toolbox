@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-15",
+  "styles": [
+    {
+      "style": "Pop Comic",
+      "prompt": "A red fox with a blue-tipped tail and yellow scarf sits on a rock beside a glowing forest pond at night; fireflies drift, water ripples, and the fox turns its head toward camera. Style: Pop Comic",
+      "out": "/opt/data/workspace/flow-style-lab/out/pop-comic.mp4",
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4,
+      "resolution": "960x540",
+      "bytes": 2679943,
+      "render": "local code study, not Veo/Flow output"
+    },
+    {
+      "style": "Claymation",
+      "prompt": "A red fox with a blue-tipped tail and yellow scarf sits on a rock beside a glowing forest pond at night; fireflies drift, water ripples, and the fox turns its head toward camera. Style: Claymation",
+      "out": "/opt/data/workspace/flow-style-lab/out/claymation.mp4",
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4,
+      "resolution": "960x540",
+      "bytes": 1759894,
+      "render": "local code study, not Veo/Flow output"
+    },
+    {
+      "style": "8-Bit Retro",
+      "prompt": "A red fox with a blue-tipped tail and yellow scarf sits on a rock beside a glowing forest pond at night; fireflies drift, water ripples, and the fox turns its head toward camera. Style: 8-Bit Retro",
+      "out": "/opt/data/workspace/flow-style-lab/out/8-bit-retro.mp4",
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4,
+      "resolution": "960x540",
+      "bytes": 417883,
+      "render": "local code study, not Veo/Flow output"
+    },
+    {
+      "style": "Needle Felt",
+      "prompt": "A red fox with a blue-tipped tail and yellow scarf sits on a rock beside a glowing forest pond at night; fireflies drift, water ripples, and the fox turns its head toward camera. Style: Needle Felt",
+      "out": "/opt/data/workspace/flow-style-lab/out/needle-felt.mp4",
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4,
+      "resolution": "960x540",
+      "bytes": 1194900,
+      "render": "local code study, not Veo/Flow output"
+    },
+    {
+      "style": "Rubber Hose",
+      "prompt": "A red fox with a blue-tipped tail and yellow scarf sits on a rock beside a glowing forest pond at night; fireflies drift, water ripples, and the fox turns its head toward camera. Style: Rubber Hose",
+      "out": "/opt/data/workspace/flow-style-lab/out/rubber-hose.mp4",
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4,
+      "resolution": "960x540",
+      "bytes": 2543086,
+      "render": "local code study, not Veo/Flow output"
+    },
+    {
+      "style": "Brick Builder",
+      "prompt": "A red fox with a blue-tipped tail and yellow scarf sits on a rock beside a glowing forest pond at night; fireflies drift, water ripples, and the fox turns its head toward camera. Style: Brick Builder",
+      "out": "/opt/data/workspace/flow-style-lab/out/brick-builder.mp4",
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4,
+      "resolution": "960x540",
+      "bytes": 939804,
+      "render": "local code study, not Veo/Flow output"
+    },
+    {
+      "style": "Sketchbook",
+      "prompt": "A red fox with a blue-tipped tail and yellow scarf sits on a rock beside a glowing forest pond at night; fireflies drift, water ripples, and the fox turns its head toward camera. Style: Sketchbook",
+      "out": "/opt/data/workspace/flow-style-lab/out/sketchbook.mp4",
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4,
+      "resolution": "960x540",
+      "bytes": 2264033,
+      "render": "local code study, not Veo/Flow output"
+    },
+    {
+      "style": "Sand Animation",
+      "prompt": "A red fox with a blue-tipped tail and yellow scarf sits on a rock beside a glowing forest pond at night; fireflies drift, water ripples, and the fox turns its head toward camera. Style: Sand Animation",
+      "out": "/opt/data/workspace/flow-style-lab/out/sand-animation.mp4",
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4,
+      "resolution": "960x540",
+      "bytes": 8756901,
+      "render": "local code study, not Veo/Flow output"
+    },
+    {
+      "style": "Crayon Drawing",
+      "prompt": "A red fox with a blue-tipped tail and yellow scarf sits on a rock beside a glowing forest pond at night; fireflies drift, water ripples, and the fox turns its head toward camera. Style: Crayon Drawing",
+      "out": "/opt/data/workspace/flow-style-lab/out/crayon-drawing.mp4",
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4,
+      "resolution": "960x540",
+      "bytes": 1818203,
+      "render": "local code study, not Veo/Flow output"
+    },
+    {
+      "style": "Neon Lines",
+      "prompt": "A red fox with a blue-tipped tail and yellow scarf sits on a rock beside a glowing forest pond at night; fireflies drift, water ripples, and the fox turns its head toward camera. Style: Neon Lines",
+      "out": "/opt/data/workspace/flow-style-lab/out/neon-lines.mp4",
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4,
+      "resolution": "960x540",
+      "bytes": 2029828,
+      "render": "local code study, not Veo/Flow output"
+    }
+  ],
+  "contact_sheet": "/opt/data/workspace/flow-style-lab/out/contact-sheet.png",
+  "atlas": "/opt/data/workspace/flow-style-lab/out/style-atlas.mp4",
+  "atlas_bytes": 3591548
+}

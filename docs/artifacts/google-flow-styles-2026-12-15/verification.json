@@ -1,0 +1,102 @@
+{
+  "styles": [
+    "Pop Comic",
+    "Claymation",
+    "8-Bit Retro",
+    "Needle Felt",
+    "Rubber Hose",
+    "Brick Builder",
+    "Sketchbook",
+    "Sand Animation",
+    "Crayon Drawing",
+    "Neon Lines"
+  ],
+  "clips": [
+    {
+      "style": "Pop Comic",
+      "file": "pop-comic.mp4",
+      "bytes": 2679943,
+      "motion_mad": 12.48
+    },
+    {
+      "style": "Claymation",
+      "file": "claymation.mp4",
+      "bytes": 1759894,
+      "motion_mad": 15.5
+    },
+    {
+      "style": "8-Bit Retro",
+      "file": "8-bit-retro.mp4",
+      "bytes": 417883,
+      "motion_mad": 11.22
+    },
+    {
+      "style": "Needle Felt",
+      "file": "needle-felt.mp4",
+      "bytes": 1194900,
+      "motion_mad": 12.79
+    },
+    {
+      "style": "Rubber Hose",
+      "file": "rubber-hose.mp4",
+      "bytes": 2543086,
+      "motion_mad": 21.91
+    },
+    {
+      "style": "Brick Builder",
+      "file": "brick-builder.mp4",
+      "bytes": 939804,
+      "motion_mad": 13.07
+    },
+    {
+      "style": "Sketchbook",
+      "file": "sketchbook.mp4",
+      "bytes": 2264033,
+      "motion_mad": 28.23
+    },
+    {
+      "style": "Sand Animation",
+      "file": "sand-animation.mp4",
+      "bytes": 8756901,
+      "motion_mad": 19.98
+    },
+    {
+      "style": "Crayon Drawing",
+      "file": "crayon-drawing.mp4",
+      "bytes": 1818203,
+      "motion_mad": 11.08
+    },
+    {
+      "style": "Neon Lines",
+      "file": "neon-lines.mp4",
+      "bytes": 2029828,
+      "motion_mad": 16.35
+    }
+  ],
+  "clip_spec": {
+    "duration_seconds": 4.0,
+    "frames": 96,
+    "fps": 24,
+    "width": 960,
+    "height": 540,
+    "codec": "h264"
+  },
+  "atlas": {
+    "file": "style-atlas.mp4",
+    "bytes": 3591548,
+    "duration_seconds": 4.0,
+    "frames": 96,
+    "fps": 24,
+    "width": 960,
+    "height": 1350,
+    "motion_mad": 14.622,
+    "decode_check": "ffmpeg -f null - passed"
+  },
+  "visual_qa": "vision_analyze on the mid-atlas frame: all 10 labels legible, all styles distinct, no black/distorted/mislabeled tile.",
+  "video_analyze_attempt": "The multimodal video tool returned HTTP 400 invalid message format; verification used ffprobe, full decode, frame-difference motion metrics and vision_analyze on a rendered atlas frame instead.",
+  "flow_probe": {
+    "video_generate": "OpenRouter HTTP 402 insufficient credits",
+    "flow_web": "about page and Create with Google Flow load from this box; sign-in link present; no consumer API in the existing toolbox entry"
+  },
+  "claim_boundary": "All MP4s are local code studies of the style grammar. They are not Veo/Flow renders and are not for direct channel upload."
+}

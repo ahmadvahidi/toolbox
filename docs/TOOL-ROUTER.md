@@ -20,7 +20,8 @@ Rules:
 | Vertical short from a trend/topic (DOPEAK) | our trend-short lane | AI Video Factory once provider keys exist | `/opt/data/scripts/run_trend_short.sh` |
 | CS/tech short, ALGORHYTHM + IG | `cs-videos` uploader | repo-short lane (cron Wed/Sat) | `workspace/cs-videos/yt_uploader.py` |
 | Narrated slideshow long-form | `faceless-youtube` pipeline | — | `workspace/faceless-youtube/` |
-| Motion-graphics film (HTML → MP4) | `motionmaxxing` | film-toolpromo format file | `workspace/motionmaxxing/` + `team/formats/tool-promo-40s.md` |
+| Motion-graphics film (HTML → MP4) | **motionmaxxing** | film-toolpromo format file | `workspace/motionmaxxing/` + `team/formats/tool-promo-40s.md` |
+| Prompt-style study for AI video (10 named `Style:` suffixes) | **Google Flow** manually for real Veo output; **flow_style_lab** for local studies | `video_generate` only after credits exist (2026-12-15: 402) | `/opt/data/scripts/flow-style-daily.sh` · prompts: `/opt/data/workspace/toolbox-repo/docs/artifacts/google-flow-styles-2026-12-15/prompts.json` |
 | 3D world / diorama plate (still or slow B-roll) | **Codevember 2026** scenes via our headless capturer (clean 1080x1920, ~4 s/still) | MuJoCo / physics-broll for physics-only shots; creator GIFs 260 px = reference only | `workspace/codevember-kit/codevember_capture.py` + `codevember_material.py` (format: `workspace/codevember-kit/FORMAT.md`) |
 | Character body animation from footage | **RGB MoCap** `watch` — needs Windows + CUDA GPU, not runnable here | hand-keyed Manim / LivLiv (no body motion today) | repo: `toyxyz/toyxyz_RGBMocap` · trigger: a CUDA machine, then one clip → FBX → Blender |
 | Exploded / cutaway view of a machine (mechanism short) | **cutaway** `consider` — 896 KB offline three.js HTML builds in 0.11 s, but capture is ~13 s/frame at 540x960 on SwiftShader | our scene_forge moving-object shorts for daily output; cutaway only for a special film or when a GPU host exists | `cd /opt/data/workspace/tools/cutaway && node sims/build.mjs piranha-film` · stills: `node sims/capture.mjs piranha-film --stills 0,5,10 --cols 3` (set `CHROMIUM=/opt/data/home/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome`) |
@@ -68,6 +69,8 @@ These are chains, not lists — each one has produced a file on this box:
 - **05:45 UTC** — `design-skills-daily.sh` runs UI UX Pro Max, Taste Skill and Impeccable against a
   rotating design brief/HTML surface and stores three artifacts in the dated directory under
   `out/design-skills/`. The Impeccable Hermes hook also checks ordinary UI edits during the day.
+- **06:00 UTC** — `flow-style-daily.sh` renders one local Google Flow `Style:` suffix study and
+  keeps the exact prompt + MP4 + JSON under `out/flow-styles/`; it is not a Veo render.
 - **During the day** — every content cron picks its tool from the table above; a tool that fails twice
   in the environment moves to its fallback and the reason lands in the index `why`.
 - **When a `consider` tool's trigger fires** (a key arrives, a GPU exists, a client deliverable needs

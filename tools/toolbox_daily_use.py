@@ -244,6 +244,10 @@ JOBS = {
                 "impeccable", "--out", os.path.join(ROOT, "out", "design-skills", "{date}",
                                                     "impeccable-{date}.json")],
     },
+    "Google Flow": {
+        "what": "one local study of a rotating Flow style suffix (exact prompt + 4 s MP4); not Veo output",
+        "cmd": ["/opt/data/scripts/flow-style-daily.sh"],
+    },
 }
 
 
