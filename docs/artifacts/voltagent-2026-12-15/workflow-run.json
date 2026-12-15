@@ -1,0 +1,26 @@
+{
+  "repo": "VoltAgent/voltagent",
+  "package": "@voltagent/core",
+  "packageVersion": "2.11.1",
+  "node": "v26.12.1",
+  "date": "2026-12-15T17:47:21.957Z",
+  "input": {
+    "employeeId": "EMP-123",
+    "amount": 250,
+    "category": "office-supplies",
+    "description": "New laptop mouse and keyboard"
+  },
+  "status": "completed",
+  "result": {
+    "status": "approved",
+    "approvedBy": "system",
+    "finalAmount": 250
+  },
+  "usage": {
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "totalTokens": 0
+  },
+  "elapsedMs": 11.71,
+  "llmKeyRequired": false
+}
