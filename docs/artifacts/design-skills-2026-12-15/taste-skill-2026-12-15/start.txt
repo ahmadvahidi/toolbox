@@ -1,0 +1,18 @@
+PALETTES for a consumer product (made for the trade; take the first, the next only when the first clashes with the client's own logo or photographs; ignore a "note" about layout):
+  white-signal-red           Signal red, white  bg #ffffff surface #f2f2f2 ink #0a0a0a accent #d92b21  [mono-accent]
+      white ground, red accent; made for consumer-product
+  blush-sage-slate           Blush, sage, slate  bg #a6b3bc surface #b2bdc5 ink #1c1c1c accent #2c3620  [pastel-fields, earth]
+      cool putty ground, muted olive accent; made for consumer-product
+  offwhite-bottle-yellow     Bottle ink, yellow  bg #f7f7f7 surface #ebebeb ink #0d2a1c accent #f6e016  [mono-accent]
+      off-white ground, yellow accent; made for consumer-product
+  plan line 2: "palette white-signal-red" and one sentence on why it fits a consumer product: what in the trade its white ground and red accent answer (the room, the material, the goods; never a fact the brief does not give)
+TYPE for software (take the first; all Google Fonts; headlines 400 or 500, text 400, 500 for buttons and labels; sentence case, sizes come from system.css):
+  geist              Geist + Geist Mono  (neo-grotesk; display 500, tracking -4.5% at hero size, axis wght; precise, technical, calm)
+      suits: developer tools, AI, infrastructure, fintech: exact, plain and fast
+  funnel             Funnel Display / Funnel Sans + DM Mono  (neo-grotesk; display 400, tracking -4% at hero size, axis wght; friendly, bold)
+      suits: consumer apps and products with a friendly, bright voice
+  host               Host Grotesk + JetBrains Mono  (neo-grotesk; display 500, tracking -4% at hero size, axis wght; calm, precise)
+      suits: software, studios and agencies that want a quiet, exact page
+  (a word or editorial hero needs a weight or width axis: deal again with --axis)
+
+then: node /opt/data/skills/creative/design-taste-frontend/scripts/start.mjs css --page software --palette <id> --type <id> --radius soft --history .taste-skill/history.json

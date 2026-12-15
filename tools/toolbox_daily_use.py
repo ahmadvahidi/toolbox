@@ -226,6 +226,24 @@ JOBS = {
         "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "auto_editor_silence.py"),
                 "--out", os.path.join(ROOT, "out", "auto-editor-{date}.mp4"), "--date", "{date}"],
     },
+    "ui-ux-pro-max-skill": {
+        "what": "one local design system plus a real HTML preview from the 194-profile UI/UX catalogue",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "design_skill_daily.py"),
+                "uiux", "--out", os.path.join(ROOT, "out", "design-skills", "{date}",
+                                              "ui-ux-pro-max-{date}")],
+    },
+    "taste-skill": {
+        "what": "one art-directed palette, type pairing and hero layout from Taste Skill's deterministic dealer",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "design_skill_daily.py"),
+                "taste", "--out", os.path.join(ROOT, "out", "design-skills", "{date}",
+                                               "taste-skill-{date}")],
+    },
+    "impeccable": {
+        "what": "one deterministic design-quality scan of a real HTML surface, findings saved as JSON",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "design_skill_daily.py"),
+                "impeccable", "--out", os.path.join(ROOT, "out", "design-skills", "{date}",
+                                                    "impeccable-{date}.json")],
+    },
 }
 
 

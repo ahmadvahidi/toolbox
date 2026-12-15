@@ -17,7 +17,7 @@
         "cuda",
         "windows"
       ],
-      "stars": 5294,
+      "stars": 5293,
       "forks": 707,
       "license": "NOASSERTION",
       "pushed": "2026-12-12",
@@ -428,7 +428,7 @@
         "llm",
         "local"
       ],
-      "stars": 139256,
+      "stars": 139257,
       "forks": 27230,
       "license": "MIT",
       "pushed": "2026-12-15",
@@ -562,7 +562,7 @@
       "tags": [
         "video"
       ],
-      "stars": 26590,
+      "stars": 26591,
       "forks": 2597,
       "license": "NOASSERTION",
       "pushed": "2026-12-15",
@@ -910,7 +910,7 @@
         "cpu",
         "no-gpu"
       ],
-      "stars": 56470,
+      "stars": 56471,
       "forks": 6860,
       "license": "Apache-2.0",
       "pushed": "2026-12-14",
@@ -956,7 +956,7 @@
       ],
       "status": "carded",
       "date": "2026-11-18",
-      "forks": 24097,
+      "forks": 24098,
       "archived": false
     },
     {
@@ -1080,7 +1080,7 @@
         "motion-design",
         "intake"
       ],
-      "stars": 27204,
+      "stars": 27205,
       "forks": 2449,
       "license": "Apache-2.0",
       "pushed": "2026-12-14",
@@ -1166,8 +1166,8 @@
         "motion",
         "html"
       ],
-      "stars": 105921,
-      "forks": 10029,
+      "stars": 105926,
+      "forks": 10028,
       "license": "Apache-2.0",
       "pushed": "2026-12-15",
       "archived": false
@@ -1185,7 +1185,7 @@
         "ffmpeg",
         "agent-tooling"
       ],
-      "stars": 16886,
+      "stars": 16887,
       "forks": 1289,
       "license": "MIT",
       "pushed": "2026-12-12",
@@ -1221,7 +1221,7 @@
         "download",
         "media"
       ],
-      "stars": 215696,
+      "stars": 215697,
       "forks": 19174,
       "license": "Unlicense",
       "pushed": "2026-12-14",
@@ -1278,7 +1278,7 @@
         "motion",
         "claim-check"
       ],
-      "stars": 3143,
+      "stars": 3144,
       "forks": 363,
       "license": "MIT",
       "pushed": "2026-12-09",
@@ -1353,7 +1353,7 @@
         "editing",
         "agent"
       ],
-      "stars": 32380,
+      "stars": 32381,
       "forks": 3722,
       "license": "MIT",
       "pushed": "2026-10-08",
@@ -1576,7 +1576,7 @@
         "video",
         "core"
       ],
-      "stars": 69524,
+      "stars": 69527,
       "forks": 14993,
       "license": "NOASSERTION",
       "pushed": "2026-12-15",
@@ -1594,7 +1594,7 @@
         "video",
         "react"
       ],
-      "stars": 79622,
+      "stars": 79623,
       "forks": 6972,
       "license": "NOASSERTION",
       "pushed": "2026-12-15",
@@ -1632,7 +1632,7 @@
         "hyperframes",
         "shorts"
       ],
-      "stars": 3601,
+      "stars": 3602,
       "forks": 798,
       "license": "NOASSERTION",
       "pushed": "2026-10-14",
@@ -1651,7 +1651,7 @@
         "react",
         "ui"
       ],
-      "stars": 36614,
+      "stars": 36615,
       "forks": 1732,
       "license": "MIT",
       "pushed": "2026-12-15",
@@ -1706,7 +1706,7 @@
         "motion",
         "principles"
       ],
-      "stars": 4585,
+      "stars": 4586,
       "forks": 363,
       "license": "MIT",
       "pushed": "2026-11-23",
@@ -2343,7 +2343,7 @@
         "codex",
         "devtools"
       ],
-      "stars": 7223,
+      "stars": 7222,
       "forks": 533,
       "license": "MIT",
       "pushed": "2026-12-14",
@@ -2964,7 +2964,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 213584,
+      "stars": 213587,
       "forks": 12665,
       "license": "MIT",
       "pushed": "2026-12-14",
@@ -2981,7 +2981,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 140755,
+      "stars": 140758,
       "forks": 15254,
       "license": "MIT",
       "pushed": "2026-12-11",
@@ -3016,7 +3016,7 @@
         "intake"
       ],
       "stars": 122984,
-      "forks": 10772,
+      "forks": 10773,
       "license": "Apache-2.0",
       "pushed": "2026-12-15",
       "archived": false
@@ -3072,7 +3072,7 @@
         "mcp",
         "video"
       ],
-      "stars": 27520,
+      "stars": 27525,
       "forks": 2130,
       "license": "GPL-3.0",
       "pushed": "2026-12-14",
@@ -3235,8 +3235,8 @@
         "render",
         "styles"
       ],
-      "stars": 1873,
-      "forks": 231,
+      "stars": 1875,
+      "forks": 232,
       "license": "MIT",
       "pushed": "2026-12-12",
       "archived": false
@@ -3295,7 +3295,7 @@
         "zero-key"
       ],
       "why": "Ran with no API keys: `python3 render_demo.py world-in-numbers` produced a 23.061 s 1920x1080 H.264/AAC MP4, 690 frames, 4.4 MB. The daily rotation then rendered a second demo, stop-procrastinating-with-this-1-hack: 21.056 s, 1920x1080, 2.72 MB in 80.87 s. Installed the local `openmontage-video` skill and wired tools/jobs/openmontage_demo.py, which rotates all five checked-in demos. Generated-image/video provider paths were not exercised; those need their own keys. Reel card showed 86,234 stars on 8 Dec; live API at this read was 87,212.",
-      "stars": 88342,
+      "stars": 88345,
       "forks": 12086,
       "license": "AGPL-3.0",
       "pushed": "2026-12-14",
@@ -3316,7 +3316,7 @@
         "agentskills"
       ],
       "why": "The Code Engine ran without a paid video model. b5-causal-interruption rendered 300 frames to a 10.0 s 1920x1080 H.264 clip (565,617 bytes). A second bundled example, b5-mei-event-relay, rendered 341 frames to 11.367 s 1920x1080 H.264 (409,686 bytes) in 4.67 s. Skill is installed and tools/jobs/stickman_director.py alternates both examples. These stage demos are silent, so narration/music must be added separately. Model Engine paths through Google Flow or paid providers were not exercised. The reel card claimed 15,302 stars; live API showed 11,446 at this read, so the card is not a current count.",
-      "stars": 11875,
+      "stars": 11876,
       "forks": 1961,
       "license": "MIT",
       "pushed": "2026-12-15",
@@ -3426,6 +3426,69 @@
       "forks": 351,
       "license": "NOASSERTION",
       "pushed": "2026-12-10",
+      "archived": false
+    },
+    {
+      "name": "ui-ux-pro-max-skill",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "what": "Seven-skill UI/UX design-intelligence family: 194 product profiles, 141 UX guidelines, design-system generation and HTML previews.",
+      "verdict": "use",
+      "why": "Installed all seven skills into Hermes; core is v2.0.0. Data counts verified from CSV: 194 products/palettes/reasoning profiles, 80 searchable styles (51 active), 141 UX guidelines, 105 icons, 20 motion presets, 25 chart types, 23 stacks; validate_data.py rc=0. Real run produced design-system.txt (8,545 B) and preview.html (18,643 B). Daily uiux job in toolbox_daily_use.py and 05:45 UTC suite write out/design-skills/YYYY-MM-DD/ui-ux-pro-max-YYYY-MM-DD/; durable evidence is docs/artifacts/design-skills-2026-12-15/.",
+      "status": "used",
+      "date": "2026-12-15",
+      "tags": [
+        "design",
+        "ui-ux",
+        "frontend",
+        "design-system",
+        "agent-skill"
+      ],
+      "stars": 163980,
+      "forks": 17221,
+      "license": "MIT",
+      "pushed": "2026-12-15",
+      "archived": false
+    },
+    {
+      "name": "taste-skill",
+      "repo": "Leonxlnx/taste-skill",
+      "what": "Art-direction skill that deals palette, typography and hero systems, then enforces the result with Node and real-browser checks.",
+      "verdict": "use",
+      "why": "Installed design-taste-frontend v2.5.1 with assets, references and Node scripts. Real run on 2026-12-15 dealt palette white-signal-red and hero split; start.txt/layout.txt are 2,008/2,120 B. Daily taste job in toolbox_daily_use.py and 05:45 UTC suite write design-plan.json plus raw dealer output under out/design-skills/YYYY-MM-DD/taste-skill-YYYY-MM-DD/; durable evidence is docs/artifacts/design-skills-2026-12-15/. Browser path uses the box Chromium build through CHROME_PATH.",
+      "status": "used",
+      "date": "2026-12-15",
+      "tags": [
+        "design",
+        "frontend",
+        "art-direction",
+        "browser-qa",
+        "agent-skill"
+      ],
+      "stars": 129507,
+      "forks": 8791,
+      "license": "MIT",
+      "pushed": "2026-12-15",
+      "archived": false
+    },
+    {
+      "name": "impeccable",
+      "repo": "pbakaus/impeccable",
+      "what": "24-command frontend design skill with a deterministic 63-rule detector and official Hermes edit/stop hooks.",
+      "verdict": "use",
+      "why": "Installed v4.13.16 and the official Hermes plugin; plugin doctor passed with 2 hooks and the gateway enabled it. Detector --list-rules returned 63 rules. Real scans found 116 issues on opengym/guide-ahmad-fa.html and 41 on ccna-200-301/guide.html; the 2026-12-15 daily scan found 1 wide-tracking issue on forward-observer.html. Daily impeccable job in toolbox_daily_use.py and 05:45 UTC suite save findings plus evidence JSON under out/design-skills/YYYY-MM-DD/; durable evidence is docs/artifacts/design-skills-2026-12-15/.",
+      "status": "used",
+      "date": "2026-12-15",
+      "tags": [
+        "design",
+        "frontend",
+        "ux-audit",
+        "accessibility",
+        "agent-skill"
+      ],
+      "stars": 126765,
+      "forks": 7736,
+      "license": "Apache-2.0",
+      "pushed": "2026-12-15",
       "archived": false
     }
   ]

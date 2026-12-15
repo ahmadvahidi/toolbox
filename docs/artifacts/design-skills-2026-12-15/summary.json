@@ -1,0 +1,33 @@
+[
+  {
+    "tool": "ui-ux-pro-max-skill",
+    "query": "creative portfolio editorial bold",
+    "out": "/opt/data/workspace/toolbox-repo/out/design-skills/2026-12-15/ui-ux-pro-max-2026-12-15/preview.html",
+    "preview_bytes": 18643,
+    "design_system_bytes": 8545
+  },
+  {
+    "tool": "taste-skill",
+    "trade": "analytics product",
+    "palette": "white-signal-red",
+    "hero": "split",
+    "out": "/opt/data/workspace/toolbox-repo/out/design-skills/2026-12-15/taste-skill-2026-12-15/design-plan.json",
+    "start_bytes": 2008,
+    "layout_bytes": 2120
+  },
+  {
+    "tool": "impeccable",
+    "target": "/opt/data/workspace/forward-observer/forward-observer.html",
+    "out": "/opt/data/workspace/toolbox-repo/out/design-skills/2026-12-15/impeccable-2026-12-15.json",
+    "findings": 1,
+    "top_rules": [
+      [
+        "wide-tracking",
+        1
+      ]
+    ],
+    "severities": {
+      "warning": 1
+    }
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "tool": "impeccable",
+  "target": "/opt/data/workspace/forward-observer/forward-observer.html",
+  "out": "/opt/data/workspace/toolbox-repo/out/design-skills/2026-12-15/impeccable-2026-12-15.json",
+  "findings": 1,
+  "top_rules": [
+    [
+      "wide-tracking",
+      1
+    ]
+  ],
+  "severities": {
+    "warning": 1
+  }
+}

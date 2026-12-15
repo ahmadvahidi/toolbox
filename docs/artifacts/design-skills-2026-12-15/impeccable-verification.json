@@ -1,0 +1,127 @@
+{
+  "workout-guide": {
+    "findings": 116,
+    "rules": [
+      [
+        "tiny-text",
+        67
+      ],
+      [
+        "undersized-ui-text",
+        42
+      ],
+      [
+        "wide-tracking",
+        5
+      ],
+      [
+        "low-contrast",
+        1
+      ],
+      [
+        "skipped-heading",
+        1
+      ]
+    ],
+    "severities": {
+      "warning": 116
+    }
+  },
+  "ccna-guide": {
+    "findings": 41,
+    "rules": [
+      [
+        "tiny-text",
+        26
+      ],
+      [
+        "undersized-ui-text",
+        12
+      ],
+      [
+        "low-contrast",
+        1
+      ],
+      [
+        "kicker-above-heading",
+        1
+      ],
+      [
+        "em-dash-overuse",
+        1
+      ]
+    ],
+    "severities": {
+      "warning": 40,
+      "advisory": 1
+    }
+  },
+  "detector_rules": {
+    "count": 63,
+    "ids": [
+      "side-tab",
+      "border-accent-on-rounded",
+      "overused-font",
+      "flat-type-hierarchy",
+      "gradient-text",
+      "ai-color-palette",
+      "cream-palette",
+      "nested-cards",
+      "monotonous-spacing",
+      "bounce-easing",
+      "pulsing-dot",
+      "blinking-cursor",
+      "shape-assembled-illustration",
+      "dark-glow",
+      "radial-halo",
+      "radial-spotlight-glow",
+      "marquee",
+      "icon-tile-stack",
+      "italic-serif-display",
+      "hero-eyebrow-chip",
+      "kicker-above-heading",
+      "numbered-section-labels",
+      "em-dash-overuse",
+      "marketing-buzzword",
+      "aphoristic-cadence",
+      "oversized-h1",
+      "extreme-negative-tracking",
+      "gpt-thin-border-wide-shadow",
+      "repeating-stripes-gradient",
+      "codex-grid-background",
+      "theater-slop-phrase",
+      "organic-clip-path",
+      "buried-raster",
+      "hard-offset-shadow",
+      "broken-image",
+      "script-error",
+      "content-hidden-at-rest",
+      "edge-flush-cards",
+      "text-occlusion",
+      "first-viewport-column-overflow",
+      "hover-layout-shift",
+      "gray-on-color",
+      "low-contrast",
+      "line-length",
+      "cramped-padding",
+      "body-text-viewport-edge",
+      "tight-leading",
+      "skipped-heading",
+      "heading-rhythm",
+      "justified-text",
+      "straggler",
+      "unbalanced-heading",
+      "tiny-text",
+      "undersized-ui-text",
+      "all-caps-body",
+      "wide-tracking",
+      "text-overflow",
+      "repeated-container-text",
+      "clipped-overflow-container",
+      "design-system-font",
+      "design-system-color",
+      "design-system-radius",
+      "design-system-font-size"
+    ]
+  }
+}
