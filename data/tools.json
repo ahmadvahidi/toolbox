@@ -3546,6 +3546,25 @@
         "ai-agents",
         "observability"
       ]
+    },
+    {
+      "name": "Hermes 3D skills (anatomy / system-atlas / dream-loop / scrollcraft / pretext)",
+      "repo": null,
+      "url": "https://hermes-agent.nousresearch.com/docs/",
+      "what": "Five official Hermes skills that build 3D in the browser: anatomy (isometric machine figures), system-atlas (explorable isometric architecture atlases), dream-loop (concept-art fidelity loop for 3D scenes), scrollcraft (scroll-driven landing pages), pretext (DOM-free text around a 3D orb). All MIT, source=official, installed via hermes skills install.",
+      "verdict": "use",
+      "why": "Checked 2026-12-17 from a Julian Goldie reel (Dgw64JEE1lP). All five are REAL official catalog skills (verified with hermes skills search). Installed anatomy + system-atlas into /opt/data/skills/creative/ and produced a real artifact with anatomy: built the dial-indicator example (node build.mjs -> dial-indicator.html + -light.html, ~136KB) and captured a correct isometric dial-indicator figure (downloads/Dgw64JEE1lP/anatomy-dial-indicator.png). Browser-rendered (HTML/WebGL/Three.js), so they fit the existing html-video/motion-graphics render path with no GPU (SwiftShader fallback). anatomy maps directly onto DOPEAK's how-it-works series ('the object is the explanation' — a pin-tumbler lock for a cache key); system-atlas maps team/pipeline explainers. dream-loop needs the image_generate tool (not yet wired), scrollcraft/pretext are web-first — all three 'consider' with triggers. Next move: wire anatomy into scene_forge as a new short format (isometric machine explaining one mechanism). Evidence: downloads/Dgw64JEE1lP/NOTES.md.",
+      "status": "checked",
+      "date": "2026-12-17",
+      "tags": [
+        "hermes",
+        "skills",
+        "3d",
+        "isometric",
+        "diagram",
+        "explainer",
+        "video"
+      ]
     }
   ]
 }
