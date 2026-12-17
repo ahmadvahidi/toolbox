@@ -3529,6 +3529,23 @@
         "hosted",
         "model-comparison"
       ]
+    },
+    {
+      "name": "Hermes Agent plugin catalog",
+      "repo": null,
+      "url": "https://hermes-agent.nousresearch.com/docs/",
+      "what": "The curated plugin catalog inside Hermes Agent itself (hermes plugins install/search/browse): 3170 catalog entries — tools, general observability, models, web, and desktop (themes/games/UI) plugins, each with declared capabilities.",
+      "verdict": "consider",
+      "why": "Checked 2026-12-17 from a Julian Goldie reel (DhAl7w8jDcc) claiming '219 new free plugins since 28 Nov'. Claim is REAL: hermes plugins is a live command here, and search --json returned 3170 entries; 15 of the reel's 30 named plugins mapped to exact slugs (send-cards, traceverse_hermes_otel, omniscience, cron-control, fleet-model-matrix, hermes-kanban-capacity, writing-studio, sourcebook, design-review, hermes-ultramarine, mercury, icarus-flight, bot-cabinet-v2, hermes-context-bar, hermes-usage-tracker). Most of the 30 are desktop-category (themes/games/Electron UI) and do nothing for our headless Telegram gateway. The ones that DO apply: send-cards (approval cards for outgoing messages — our #1 channel rule as a plugin), traceverse_hermes_otel / omniscience (observability), fleet-model-matrix (multi-profile model compare), design-review (HTML mockup review). None installed yet: plugins run with declared capabilities, and the reel's own warning ('read what a plugin can access before you say yes') applies — read each entry's capabilities dict first. The '219 since Nov 28' count itself is unverified; 3170 total is measured. Evidence: downloads/DhAl7w8jDcc/NOTES.md. Trigger for install: send-cards when outbound-approval hardening is wanted; traceverse/omniscience for gateway observability.",
+      "status": "checked",
+      "date": "2026-12-17",
+      "tags": [
+        "hermes",
+        "plugins",
+        "catalog",
+        "ai-agents",
+        "observability"
+      ]
     }
   ]
 }
