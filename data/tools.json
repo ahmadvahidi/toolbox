@@ -3565,6 +3565,25 @@
         "explainer",
         "video"
       ]
+    },
+    {
+      "name": "Hermes plugins — 8 starter picks (freebusy/mandate/telegram-business/podcast/canonry/cobrain/ads-uploader/company)",
+      "repo": null,
+      "url": "https://hermes-agent.nousresearch.com/docs/",
+      "what": "Eight Hermes plugins from a Julian Goldie 'top 40' listicle: freebusy (CalDAV+IMAP meeting booking), hermes-telegram-business (approval-gated customer replies), ads-uploader (Meta ads via MCP), podcast (article->two-host show), company (desktop org chart), canonry (AEO/brand mention tracking), cobrain (shared cross-agent memory), mandate (least-privilege cron gatekeeper).",
+      "verdict": "consider",
+      "why": "Checked 2026-12-17 from reel Dg7aqw2Dx1e ('2,600+ free plugins and skills, 8 to start'). All 8 install slugs verified as exact matches in hermes plugins search --json (3170-entry catalog): freebusy [automation], hermes-telegram-business [platform], ads-uploader [tools], podcast [voice], company [desktop], canonry [tools], cobrain [memory], mandate [automation]. Two directly relevant to our headless/Telegram setup: mandate (least-privilege cron gatekeeper — we run many crons, no external account, top candidate) and hermes-telegram-business (approval-gated replies, needs a Telegram Business account). The rest need accounts (CalDAV/IMAP, Meta OAuth, neural TTS) or are desktop/other-agent-only. None installed this round — mandate would gate every cron, a deliberate change not a silent one. Evidence: downloads/Dg7aqw2Dx1e/NOTES.md.",
+      "status": "checked",
+      "date": "2026-12-17",
+      "tags": [
+        "hermes",
+        "plugins",
+        "automation",
+        "cron",
+        "telegram",
+        "meetings",
+        "podcast"
+      ]
     }
   ]
 }
