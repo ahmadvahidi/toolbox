@@ -3601,6 +3601,29 @@
         "agents",
         "mcp"
       ]
+    },
+    {
+      "name": "Ultimate Dashboard (Hermes plugin)",
+      "repo": "Yazeed-A-H/Ultimate-Dashboard",
+      "url": "https://github.com/Yazeed-A-H/Ultimate-Dashboard",
+      "what": "A 16-card dashboard plugin for Hermes Desktop and Webapp: pending approvals, sessions, scheduled jobs, usage/spend, live tasks, health, machine, logs, agent memory, skills, files, workers — all on one page with drag-and-drop layouts and Quick-launch.",
+      "verdict": "consider",
+      "why": "Checked 2026-12-17 from an aiexplained reel (DgbU2-_qjkc). Real repo: MIT, requires_hermes >=0.23.0 (we run 0.23.5), 4 stars/2 forks, created 2026-11-10, 87 files with a real plugin/ tree, v0.5.0. Privacy is unusually good (no telemetry, state.db read-only, memory sizes never text). Directly relevant to Ahmad's cron-heavy, approval-gated setup, BUT it renders in Desktop/Webapp (hermes dashboard), not the Telegram flow he uses day-to-day, and install needs a gateway restart from a terminal. Consider — install when Ahmad wants a one-page web view of his scheduled jobs, pending approvals, usage and gateway health. Evidence: downloads/DgbU2-_qjkc/NOTES.md.",
+      "status": "checked",
+      "date": "2026-12-17",
+      "tags": [
+        "hermes",
+        "plugin",
+        "dashboard",
+        "observability",
+        "cron",
+        "monitoring"
+      ],
+      "stars": 4,
+      "forks": 2,
+      "license": "MIT",
+      "pushed": "2026-11-12",
+      "archived": false
     }
   ]
 }
