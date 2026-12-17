@@ -3584,6 +3584,23 @@
         "meetings",
         "podcast"
       ]
+    },
+    {
+      "name": "Hermes memory-cluster plugins (mem0/hindsight/supermemory/honcho/mnemosyne/screenpipe/gbrain)",
+      "repo": null,
+      "url": "https://hermes-agent.nousresearch.com/docs/",
+      "what": "A cluster of Hermes community plugins that give an agent shared/long-term memory: mem0, hindsight, supermemory, honcho, mnemosyne, screenpipe (screen memory), gbrain — plus adjacent tools hermes-studio, mission-control, obsidian, web-search-plus, hermes-live-voice.",
+      "verdict": "watch",
+      "why": "Checked 2026-12-17 from an aiexplained reel (Df3jr4gGUb8, '273 free Hermes tools + skills, top 30'). The named memory tools are REAL catalog entries (exact slug matches in search --json): mem0, hindsight, supermemory, honcho, mnemosyne, screenpipe all [memory]; gbrain-plugin; hermes-studio [tools], mission-control [desktop], obsidian [tools], web-search-plus, hermes-live-voice. Several others (open-design, draw.io, oh-my-hermes, typeai, skillclaw, melgen, misakanet, erpclaw, dashclaw, cronaly) don't resolve to a slug — vision misreads or third-party tools. We already cover the memory ground: hindsight is connected as MCP (mcp__hindsight__* live), plus local SQLite+FTS5 gabimaru-memory, plus mission-control/obsidian skills. Most of the rest are external-service-backed (mem0 API, supermemory cloud) = a new external dependency, not a local win. Watch, not use — nothing beats what we already run. Evidence: downloads/Df3jr4gGUb8/NOTES.md.",
+      "status": "checked",
+      "date": "2026-12-17",
+      "tags": [
+        "hermes",
+        "plugins",
+        "memory",
+        "agents",
+        "mcp"
+      ]
     }
   ]
 }
