@@ -23,6 +23,7 @@ TOOLS = os.path.join(ROOT, "data", "tools.json")
 STATE = os.path.join(ROOT, "data", "daily-use.json")
 KIT = "/opt/data/workspace/codevember-kit"
 PY_SKILLS = "/opt/data/skills/.venv/bin/python"
+AGNES_PY = "/opt/data/home/.venvs/agnes/bin/python"
 
 # tool name -> concrete, verifiable unit of work on this box
 JOBS = {
@@ -247,6 +248,15 @@ JOBS = {
     "Google Flow": {
         "what": "one local study of a rotating Flow style suffix (exact prompt + 4 s MP4); not Veo output",
         "cmd": ["/opt/data/scripts/flow-style-daily.sh"],
+    },
+    "agnes-video-generator": {
+        "what": "one German narrated 1080x1920 short from the Agnes manuscript pipeline: real Edge TTS "
+                "+ word-cue SRT + burn-in + concat over a real shot from data/shots, with only the "
+                "three paid API boundaries (chat/image/video) served by the repo's own mock - "
+                "no Agnes key on this box yet, so the AI shot itself is not exercised",
+        "cmd": [AGNES_PY, os.path.join(ROOT, "tools", "jobs", "agnes_pipeline.py"),
+                "--out", os.path.join(ROOT, "out", "agnes-{date}.mp4")],
+        "topic_cycle": ["Zahnradgetriebe", "TCP-Handshake", "Wasserschlag"],
     },
 }
 
