@@ -551,5 +551,29 @@
   ],
   "rc": 0,
   "out": "/opt/data/workspace/toolbox-repo/data/notes/prompts-2026-12-17.md"
+ },
+ {
+  "date": "2026-12-21",
+  "tool": "ClaudeAnimationBase",
+  "what": "one full-res 1920x1080 still from the p5.brush Clawd kit (headless Chrome on SwiftShader, acted moment rotates by day) \u2014 the painting/thumbnail lane, not the 19 s-per-frame video path",
+  "cmd": [
+   "/opt/data/skills/.venv/bin/python",
+   "/opt/data/workspace/toolbox-repo/tools/jobs/claude_anim.py",
+   "--out",
+   "/opt/data/workspace/toolbox-repo/out/claude-anim-2026-12-21.png"
+  ],
+  "rc": 0,
+  "out": "/opt/data/workspace/toolbox-repo/out/claude-anim-2026-12-21.png",
+  "evidence": {
+   "size": [
+    1920,
+    1080
+   ],
+   "luma_mean": 61.5,
+   "luma_std": 29.0,
+   "moment_s": 1.6,
+   "wall_s": 40.3,
+   "cmd": "/usr/local/bin/node render.mjs --stills=1.6 --w=1080 --soft-gl --out=/opt/data/workspace/toolbox-repo/out/.claude-anim-52278"
+  }
  }
 ]
