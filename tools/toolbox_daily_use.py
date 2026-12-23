@@ -65,6 +65,12 @@ JOBS = {
         "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "claude_anim.py"),
                 "--out", os.path.join(ROOT, "out", "claude-anim-{date}.png")],
     },
+    "code-animation-prompts": {
+        "what": "one 1080x1920 plate from a verified style in the mirrored 341-style library "
+                "(Canvas 2D + headless Chrome, style rotates by day, never twice in a row)",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "animation_style.py"),
+                "--out", os.path.join(ROOT, "out", "animstyle-{date}.mp4")],
+    },
     "Codevember 2026": {
         "what": "one clean 1080x1920 plate from today's scene",
         "cmd": [PY_SKILLS, f"{KIT}/codevember_capture.py", "{scene}", "--still", "--t0", "12",
