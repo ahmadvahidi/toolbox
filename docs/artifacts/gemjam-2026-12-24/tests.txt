@@ -1,0 +1,32 @@
+npm notice run test
+npm notice run node --conditions=react-server --import=tsx --test tests/*.test.mjs
+✔ every Choir model and sample mapping resolves to a served asset (34.440665ms)
+✔ every Jazz Trio model, bass bank, piano sample, and drum layer resolves (23.518923ms)
+✔ all generation routes return the same actionable missing-key error before parsing or fetching (13.366911ms)
+✔ readGeminiModel defaults to gemini-4-hydrogen and trims GEMINI_MODEL overrides (1.134944ms)
+✔ Playground retries an invalid preset once and returns validated playable phrases (25.414603ms)
+✔ Playground stops after a second invalid preset (5.316973ms)
+✔ Playground propagates provider errors without a correction request (2.33818ms)
+✔ Harmony lesson generation preserves structured requests and validates the result (3.28111ms)
+✔ Harmony generation rejects notes outside the playable keyboard range (1.857058ms)
+✔ Harmony assessment sends the recorded attempt and local evidence (0.967532ms)
+✔ notation splits a half note across beat 3 and preserves identity for ties (1.68541ms)
+✔ notes crossing barlines are split without losing or extending their sustain (0.472541ms)
+✔ grand staff handles overlapping notes, silent bars, and complete meter lengths (1.533202ms)
+✔ 3/4 and 6/8 use three quarter-note beats per bar (0.191854ms)
+✔ display quantization preserves the original performance and keeps short notes visible (0.37128ms)
+✔ key-aware spelling handles enharmonic octave boundaries and raised minor leading tones (0.634534ms)
+✔ only sustained pitches are tied when another chord tone is repeated (0.263673ms)
+✔ engraved dotted values and whole-measure rests fill every VexFlow voice (325.797259ms)
+✔ Choir presets have complete, playable, monophonic parts (2.633617ms)
+✔ Jazz Trio presets stay within the instruments’ playback ranges (1.820598ms)
+✔ generated track validators reject broken timelines and incomplete ensembles (0.619533ms)
+✔ Playground phrase presets pass their runtime validation (1.054413ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 630.232989

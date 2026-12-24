@@ -1,0 +1,30 @@
+== valid clip (after-hours, 204 notes)
+{
+  "valid": true,
+  "id": "after-hours",
+  "name": "After Hours",
+  "bpm": 132,
+  "timeSignature": [
+    4,
+    4
+  ],
+  "noteCount": 204,
+  "lengthBeats": 31.802
+}
+exit=0
+
+== planted defects (bpm=999, pitch=200)
+{
+  "valid": false,
+  "issues": [
+    {
+      "path": "bpm",
+      "message": "BPM must be an integer from 20 to 300."
+    },
+    {
+      "path": "notes[0].pitch",
+      "message": "Pitch must be an integer 0..127."
+    }
+  ]
+}
+exit=1

@@ -144,6 +144,12 @@ JOBS = {
                 os.path.join(ROOT, "out", "n8n-refresh-{date}.txt")],
         "topic_cycle": ["telegram", "youtube", "instagram", "rss", "googlesheets", "openai"],
     },
+    "GemJam": {
+        "what": "one offline-rendered 8-bar jazz-trio preset (samples + gain rules from "
+                "googlecreativelab/agent-skills gemjam); track rotates by date",
+        "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "gemjam_render.py"),
+                "--out", os.path.join(ROOT, "out", "gemjam-{date}.wav"), "--date", "{date}"],
+    },
     "ffmpeg-skill": {
         "what": "one Reels delivery from a real clip (540x960 -> 1080x1920, 15 s trim, -14 LUFS) "
                 "plus the skill's own delivery check and a contact sheet",

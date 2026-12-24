@@ -1,0 +1,38 @@
+[
+ {
+  "track": "after-hours",
+  "bpm": 132,
+  "beats": 32,
+  "notes": 204,
+  "seconds": 17.045,
+  "peak": 0.3212,
+  "clipped_samples_pre_clamp": 0,
+  "rms_dbfs": -26.36,
+  "wav": "/opt/data/workspace/gemjam/out/after-hours.wav",
+  "bytes": 3006894
+ },
+ {
+  "track": "window-light",
+  "bpm": 74,
+  "beats": 32,
+  "notes": 125,
+  "seconds": 28.446,
+  "peak": 0.3288,
+  "clipped_samples_pre_clamp": 0,
+  "rms_dbfs": -30.49,
+  "wav": "/opt/data/workspace/gemjam/out/window-light.wav",
+  "bytes": 5017942
+ },
+ {
+  "track": "side-street",
+  "bpm": 112,
+  "beats": 32,
+  "notes": 238,
+  "seconds": 19.643,
+  "peak": 0.3729,
+  "clipped_samples_pre_clamp": 0,
+  "rms_dbfs": -25.86,
+  "wav": "/opt/data/workspace/gemjam/out/side-street.wav",
+  "bytes": 3465078
+ }
+]
