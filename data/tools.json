@@ -3660,6 +3660,25 @@
       "license": "Apache-2.0",
       "pushed": "2026-12-14",
       "archived": false
+    },
+    {
+      "name": "openworkspace",
+      "repo": "dream-num/openworkspace",
+      "what": "Self-hosted agentic workspace suite: Office (Univer), Drive, Chat, Meet, Mail, Calendar, Projects, Flows + MCP/CLI",
+      "verdict": "consider",
+      "why": "Ran here 2026-12-24: npx openworkspace.io start booted all 32 features in ~40s on Node 26, HTTP 200 on :3099, 1.28 GB RSS, seeded 21-member demo workspace loaded (Chat + Drive); health /workspace-api/health/live = 200; docs/artifacts/openworkspace-2026-12-24/drive-sample-workspace.png. Apache-2.0, but the Univer Office SDK free licence covers only localhost/10.x/172.x/192.x — a public domain needs a Univer licence. Vendor sizing for 1-50 seats: 4 vCPU / 8 GB / 250 GB SSD (this box: 6 vCPU / 7.7 GB / 58 GB free). MCP endpoint + ows CLI exist; not wired into our pipeline.",
+      "status": "checked",
+      "date": "2026-12-24",
+      "tags": [
+        "intake",
+        "workspace",
+        "self-hosted"
+      ],
+      "stars": 883,
+      "forks": 101,
+      "license": "Apache-2.0",
+      "pushed": "2026-12-24",
+      "archived": false
     }
   ]
 }

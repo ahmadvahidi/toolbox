@@ -1,0 +1,825 @@
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+npm notice run npx
+npm notice run 'ows' start --data ./wsdata --port 3099
+Installing 32 features in /opt/data/workspace/sandbox-openworkspace/wsdata: admin, approvals, authorization, automation, calendar, chat, contacts, copilot, drive, forms, identity, interface-google, interface-slack, knowledge, localization, mail, media, meet, minutes, models, notifications, office, organization, projects, recording, region, rtc, sites, todos, transcription, translation, workbench.
+2026-12-24T22:44:12.003Z INFO  Server listening at http://127.0.0.1:3099 roles=api,collab,worker
+Set up the workspace: http://localhost:3099/#/setup/b96miUV_9tw0p0Ir9pEte6WXFuyCSNJHa6zKjxFDP9I
+The link works once, within 24 hours. Starting the server again prints a new one until the administrator can sign in.
+Set WORKSPACE_COVERS_URL (or run `pnpm covers`) to enable file covers.
+Sites: set WORKSPACE_SITES_ORIGIN to an origin apart from the workspace's, pointed at this server, to preview and publish Sites.
+  Open Workspace is ready
+  Local:      http://localhost:3099
+  Network:    To enable LAN collaboration, run
+              ows https init --ip 172.19.0.2
+              ows start --lan-https
+2026-12-24T22:44:24.486Z INFO  request roles=api,collab,worker requestId=6bdc4512-6931-46a7-b3e4-78a020bd9770 method=GET route=/* status=200 ms=8
+2026-12-24T22:44:28.667Z INFO  request roles=api,collab,worker requestId=4c60b9b8-2d23-4a44-9b20-3ea64ff4b621 method=GET route=/* status=200 ms=2
+2026-12-24T22:44:32.840Z INFO  request roles=api,collab,worker requestId=63357aa3-de17-4853-bb21-40080ccb905d method=GET route=/* status=200 ms=3
+2026-12-24T22:44:32.873Z INFO  request roles=api,collab,worker requestId=6316666d-6819-401d-a99e-75a8c05fc52f method=GET route=/* status=200 ms=12
+2026-12-24T22:44:32.875Z INFO  request roles=api,collab,worker requestId=09b508b9-6649-42d4-aba1-826803f32418 method=GET route=/* status=200 ms=15
+2026-12-24T22:44:32.876Z INFO  request roles=api,collab,worker requestId=ebfce5b0-6fba-40fe-8ed3-5136140f8471 method=GET route=/* status=200 ms=16
+2026-12-24T22:44:32.878Z INFO  request roles=api,collab,worker requestId=53dd173a-3b1d-4a99-b6e2-2a490097d33e method=GET route=/* status=200 ms=17
+2026-12-24T22:44:32.878Z INFO  request roles=api,collab,worker requestId=a94c8a0f-96eb-4e5d-a535-2454dae0042b method=GET route=/* status=200 ms=17
+2026-12-24T22:44:32.887Z INFO  request roles=api,collab,worker requestId=006a9869-f88b-4d28-b261-80635f42587b method=GET route=/* status=200 ms=29
+2026-12-24T22:44:32.895Z INFO  request roles=api,collab,worker requestId=2308dbd7-a5ee-4266-a7ea-6d45d6c23dae method=GET route=/* status=200 ms=18
+2026-12-24T22:44:32.896Z INFO  request roles=api,collab,worker requestId=a9be4e9b-90c4-447e-86ec-5ebce93cbc61 method=GET route=/* status=200 ms=20
+2026-12-24T22:44:32.897Z INFO  request roles=api,collab,worker requestId=78409afd-6cde-442a-a98e-ffddb88e7b5f method=GET route=/* status=200 ms=18
+2026-12-24T22:44:32.902Z INFO  request roles=api,collab,worker requestId=b613491d-4ed7-423c-a885-d1254afec30e method=GET route=/* status=200 ms=17
+2026-12-24T22:44:32.906Z INFO  request roles=api,collab,worker requestId=8b606644-c0a0-42ee-8326-1ddb6af27143 method=GET route=/* status=200 ms=21
+2026-12-24T22:44:32.906Z INFO  request roles=api,collab,worker requestId=061c9e70-0b2b-42a2-9620-3a171489706e method=GET route=/* status=200 ms=18
+2026-12-24T22:44:32.911Z INFO  request roles=api,collab,worker requestId=6bf95cc3-3bdc-4766-800e-b6e7aa35dcec method=GET route=/* status=200 ms=15
+2026-12-24T22:44:32.912Z INFO  request roles=api,collab,worker requestId=97a77b40-740c-4fe9-8b61-dbc957bd06f8 method=GET route=/* status=200 ms=13
+2026-12-24T22:44:32.912Z INFO  request roles=api,collab,worker requestId=27d86338-3a9e-4988-a621-9ff120c3f17d method=GET route=/* status=200 ms=13
+2026-12-24T22:44:32.914Z INFO  request roles=api,collab,worker requestId=4021ac24-0576-43db-aa41-d0bc90b07d8c method=GET route=/* status=200 ms=10
+2026-12-24T22:44:32.918Z INFO  request roles=api,collab,worker requestId=f715fe32-cecb-4fb1-84b1-7935ded60d92 method=GET route=/* status=200 ms=10
+2026-12-24T22:44:32.966Z INFO  request roles=api,collab,worker requestId=fda4ec80-fdf8-4518-ba17-0c7bd63c5bbc method=GET route=/* status=200 ms=12
+2026-12-24T22:44:32.966Z INFO  request roles=api,collab,worker requestId=6711a344-840e-4c46-ae19-07fe32a3da85 method=GET route=/* status=200 ms=12
+2026-12-24T22:44:32.967Z INFO  request roles=api,collab,worker requestId=ed568ef4-1611-401c-b6df-43061e7e6a11 method=GET route=/* status=200 ms=13
+2026-12-24T22:44:32.969Z INFO  request roles=api,collab,worker requestId=b1602c60-e141-4b50-9e61-018dd0c1ffd3 method=GET route=/* status=200 ms=15
+2026-12-24T22:44:32.969Z INFO  request roles=api,collab,worker requestId=22111b39-34b0-4415-bf61-744d3ad3c958 method=GET route=/* status=200 ms=13
+2026-12-24T22:44:32.970Z INFO  request roles=api,collab,worker requestId=e8e14274-26ca-4b22-9e4a-4815b3a4bf85 method=GET route=/* status=200 ms=14
+2026-12-24T22:44:32.980Z INFO  request roles=api,collab,worker requestId=2fc6512f-b4e6-4765-96a9-3efc23b29ad7 method=GET route=/* status=200 ms=13
+2026-12-24T22:44:32.981Z INFO  request roles=api,collab,worker requestId=d55c57f7-9114-44b4-8adc-f460ab9ccf12 method=GET route=/* status=200 ms=12
+2026-12-24T22:44:32.981Z INFO  request roles=api,collab,worker requestId=4a8f6798-4198-4197-8c5e-aa4ce17af91c method=GET route=/* status=200 ms=12
+2026-12-24T22:44:32.983Z INFO  request roles=api,collab,worker requestId=5d603641-b716-4941-a2c0-58f16ad55313 method=GET route=/* status=200 ms=13
+2026-12-24T22:44:32.988Z INFO  request roles=api,collab,worker requestId=271b5a46-7890-484c-bb0e-e8639396147a method=GET route=/* status=200 ms=15
+2026-12-24T22:44:32.988Z INFO  request roles=api,collab,worker requestId=11ea61af-c631-494c-9777-f0bf1e716ec3 method=GET route=/* status=200 ms=16
+2026-12-24T22:44:32.997Z INFO  request roles=api,collab,worker requestId=7734ab6d-45db-461e-a075-2a156b5223df method=GET route=/* status=200 ms=16
+2026-12-24T22:44:33.000Z INFO  request roles=api,collab,worker requestId=cdfa87b0-b7bd-40b0-bd99-d355db8647c2 method=GET route=/* status=200 ms=17
+2026-12-24T22:44:33.002Z INFO  request roles=api,collab,worker requestId=0b94926f-a277-4d17-a877-d4f2fe38b450 method=GET route=/* status=200 ms=17
+2026-12-24T22:44:33.003Z INFO  request roles=api,collab,worker requestId=0d51d1cc-dd6d-4e30-905e-1cd6a205795d method=GET route=/* status=200 ms=20
+2026-12-24T22:44:33.003Z INFO  request roles=api,collab,worker requestId=9f017618-d7d2-4f38-b2dd-055ada1f3b2b method=GET route=/* status=200 ms=14
+2026-12-24T22:44:33.005Z INFO  request roles=api,collab,worker requestId=b088d116-4bb1-4f90-84df-5feff83e16ba method=GET route=/* status=200 ms=15
+2026-12-24T22:44:33.019Z INFO  request roles=api,collab,worker requestId=93086aec-600f-4b34-a074-dd69ad6cc480 method=GET route=/workspace-api/server status=200 ms=3
+2026-12-24T22:44:33.028Z INFO  request roles=api,collab,worker requestId=be9e6a6b-bbac-4088-993d-aa01bed3e009 method=GET route=/* status=200 ms=11
+2026-12-24T22:44:33.028Z INFO  request roles=api,collab,worker requestId=0e2e2469-28e2-423a-adf3-aef11ad5e848 method=GET route=/* status=200 ms=11
+2026-12-24T22:44:33.032Z INFO  request roles=api,collab,worker requestId=677a3658-547e-4e76-b943-0a2279a5da79 method=GET route=/* status=200 ms=14
+2026-12-24T22:44:33.038Z INFO  request roles=api,collab,worker requestId=cc13ba65-f30a-4010-b645-9ba104a9639e method=GET route=/* status=200 ms=3
+2026-12-24T22:44:33.039Z INFO  request roles=api,collab,worker requestId=c903b28a-75c6-460b-94bc-9c00e3036052 method=GET route=/workspace-api/session status=200 ms=1
+2026-12-24T22:44:33.046Z INFO  request roles=api,collab,worker requestId=dec86164-a31b-4daa-8b5d-d527f8da6dc9 method=GET route=/* status=200 ms=10
+2026-12-24T22:44:33.048Z INFO  request roles=api,collab,worker requestId=ef495cb1-da1c-498b-84d6-77473e7db024 method=GET route=/* status=200 ms=12
+2026-12-24T22:44:33.057Z INFO  request roles=api,collab,worker requestId=e07ce65a-0c8c-4ed0-800c-59e52cdd6113 method=GET route=/* status=200 ms=13
+2026-12-24T22:44:33.058Z INFO  request roles=api,collab,worker requestId=8eb51566-ee4f-44f0-9fd9-13961dd8cba2 method=GET route=/* status=200 ms=12
+2026-12-24T22:44:33.058Z INFO  request roles=api,collab,worker requestId=8c4b88b0-30b1-4b98-8efb-3ba0e9149fe7 method=GET route=/* status=200 ms=12
+2026-12-24T22:44:33.060Z INFO  request roles=api,collab,worker requestId=86172ed7-30ad-40b6-ac0f-1ccf437d2e32 method=GET route=/* status=200 ms=14
+2026-12-24T22:44:33.071Z INFO  request roles=api,collab,worker requestId=68dfd593-d2d3-487a-b587-4de3875a7cce method=GET route=/* status=200 ms=13
+2026-12-24T22:44:33.075Z INFO  request roles=api,collab,worker requestId=8457b7b1-cb6b-4675-8c66-40efaae67bca method=GET route=/* status=200 ms=17
+2026-12-24T22:44:33.075Z INFO  request roles=api,collab,worker requestId=44be5d13-7605-4c4b-8924-2ce0d808da7a method=GET route=/* status=200 ms=17
+2026-12-24T22:44:33.075Z INFO  request roles=api,collab,worker requestId=8de04544-48cc-43cb-8de8-648d2b568275 method=GET route=/* status=200 ms=14
+2026-12-24T22:44:33.076Z INFO  request roles=api,collab,worker requestId=eadb0789-e37d-44ce-aa2b-0cdd23f5d22b method=GET route=/* status=200 ms=15
+2026-12-24T22:44:33.076Z INFO  request roles=api,collab,worker requestId=94d388d0-98a0-4d81-b59b-61451be05b6c method=GET route=/* status=200 ms=15
+2026-12-24T22:44:33.085Z INFO  request roles=api,collab,worker requestId=4d8d84c8-6fec-4374-bb9b-6f50e92dcec5 method=GET route=/* status=200 ms=13
+2026-12-24T22:44:33.088Z INFO  request roles=api,collab,worker requestId=f68bda10-267a-4767-88d0-229c67a078d3 method=GET route=/* status=200 ms=12
+2026-12-24T22:44:33.088Z INFO  request roles=api,collab,worker requestId=726d08b5-4116-4441-af20-4b3b94649302 method=GET route=/* status=200 ms=12
+2026-12-24T22:44:33.091Z INFO  request roles=api,collab,worker requestId=9bb6be05-456e-4593-bcd8-f533739e1767 method=GET route=/* status=200 ms=11
+2026-12-24T22:44:33.091Z INFO  request roles=api,collab,worker requestId=bffedea0-3fb7-47fb-8697-906fe94398da method=GET route=/* status=200 ms=12
+2026-12-24T22:44:33.092Z INFO  request roles=api,collab,worker requestId=3194a215-3fbf-41ef-81b0-7856b257e130 method=GET route=/* status=200 ms=12
+2026-12-24T22:44:33.098Z INFO  request roles=api,collab,worker requestId=c9b229be-67d0-4f81-88f5-dfaa668cb3a6 method=GET route=/* status=200 ms=13
+2026-12-24T22:44:33.103Z INFO  request roles=api,collab,worker requestId=46a94277-2f88-45f0-baaa-e4a92d0eb704 method=GET route=/* status=200 ms=12
+2026-12-24T22:44:33.103Z INFO  request roles=api,collab,worker requestId=0e98d45a-39bc-4fd3-b7ee-00b8d76885b6 method=GET route=/* status=200 ms=13
+2026-12-24T22:44:33.107Z INFO  request roles=api,collab,worker requestId=ae8df876-8f32-4bad-ac07-721ece5d65ae method=GET route=/* status=200 ms=15
+2026-12-24T22:44:33.108Z INFO  request roles=api,collab,worker requestId=d3eb0459-06fd-41d9-91ea-6ca121fb21ca method=GET route=/* status=200 ms=14
+2026-12-24T22:44:33.108Z INFO  request roles=api,collab,worker requestId=c71e86d6-5287-4c9a-9cf1-58e712e7569c method=GET route=/* status=200 ms=14
+2026-12-24T22:44:33.111Z INFO  request roles=api,collab,worker requestId=fa1ea60f-674b-45d3-8387-3d745040f1ba method=GET route=/* status=200 ms=11
+2026-12-24T22:44:33.139Z INFO  request roles=api,collab,worker requestId=10c2137e-1f34-4c16-9ff6-f001a09e42e7 method=GET route=/workspace-api/brand/sign-in status=200 ms=2
+2026-12-24T22:44:33.145Z INFO  request roles=api,collab,worker requestId=17137f6b-26ad-482b-bb24-18497d61a1f5 method=GET route=/* status=200 ms=15
+2026-12-24T22:44:33.145Z INFO  request roles=api,collab,worker requestId=20ca85e2-7748-47c8-9b84-09027e52a863 method=GET route=/* status=200 ms=16
+2026-12-24T22:44:33.145Z INFO  request roles=api,collab,worker requestId=363e2dd7-fc56-486e-9f00-278333de4be9 method=GET route=/* status=200 ms=16
+2026-12-24T22:44:33.146Z INFO  request roles=api,collab,worker requestId=acae6c27-64b3-4dc1-bf72-7975487fc370 method=GET route=/* status=200 ms=17
+2026-12-24T22:44:33.147Z INFO  request roles=api,collab,worker requestId=c0f97aac-a805-4947-9a63-5e7aa3abf8e1 method=GET route=/* status=200 ms=18
+2026-12-24T22:44:33.147Z INFO  request roles=api,collab,worker requestId=d92d1740-878a-4eb1-856a-03f716587ef5 method=GET route=/* status=200 ms=18
+2026-12-24T22:44:33.159Z INFO  request roles=api,collab,worker requestId=c6ee6846-9912-4542-96dd-e2a656afa678 method=GET route=/* status=200 ms=13
+2026-12-24T22:44:33.163Z INFO  request roles=api,collab,worker requestId=4c307dee-a844-4d7c-bf28-85f4055ae8d8 method=GET route=/* status=200 ms=12
+2026-12-24T22:44:33.163Z INFO  request roles=api,collab,worker requestId=deb9c249-dd09-4439-8472-e520c0c39e53 method=GET route=/* status=200 ms=13
+2026-12-24T22:44:33.164Z INFO  request roles=api,collab,worker requestId=b3c65a8a-ccb1-4a5d-8573-f4c7ceeba2f8 method=GET route=/* status=200 ms=13
+2026-12-24T22:44:33.164Z INFO  request roles=api,collab,worker requestId=3cbf0811-5dc6-4aa8-907d-8264a02da7e6 method=GET route=/* status=200 ms=13
+2026-12-24T22:44:33.166Z INFO  request roles=api,collab,worker requestId=59563afb-cde8-454e-9f9f-f7d8d69f56d4 method=GET route=/* status=200 ms=15
+2026-12-24T22:44:33.172Z INFO  request roles=api,collab,worker requestId=21271bc2-22ac-48b7-8d88-a2a338199f42 method=GET route=/* status=200 ms=11
+2026-12-24T22:44:33.174Z INFO  request roles=api,collab,worker requestId=b628418d-b24c-4418-a716-ceb235e0a24e method=GET route=/* status=200 ms=9
+2026-12-24T22:44:33.174Z INFO  request roles=api,collab,worker requestId=5b21fcab-563f-40cd-b6d4-ba52282ba2cb method=GET route=/* status=200 ms=9
+2026-12-24T22:44:33.176Z INFO  request roles=api,collab,worker requestId=5a6778b9-aa96-4585-8e17-6cee6160c8ff method=GET route=/* status=200 ms=9
+2026-12-24T22:44:33.437Z INFO  request roles=api,collab,worker requestId=59849121-5998-4b89-9f8f-745b026d3b35 method=GET route=/workspace-api/setup status=200 ms=1
+2026-12-24T22:44:33.465Z INFO  request roles=api,collab,worker requestId=b453022a-675d-4ea7-935b-2f76a58b3418 method=GET route=/* status=200 ms=15
+2026-12-24T22:44:33.466Z INFO  request roles=api,collab,worker requestId=b5220f91-6b72-440c-9384-52189b369bce method=GET route=/* status=200 ms=15
+2026-12-24T22:44:33.466Z INFO  request roles=api,collab,worker requestId=cdc4e3bf-ff83-4a13-9eb3-ca3deb1cf5f3 method=GET route=/* status=200 ms=15
+2026-12-24T22:44:33.466Z INFO  request roles=api,collab,worker requestId=6c001a10-a7a7-4c88-ad16-b8e92afc9ceb method=GET route=/* status=200 ms=16
+2026-12-24T22:44:33.467Z INFO  request roles=api,collab,worker requestId=64c4f8d5-b7c5-4e0e-b7ee-4ec8d33ea9c8 method=GET route=/* status=200 ms=16
+2026-12-24T22:44:33.467Z INFO  request roles=api,collab,worker requestId=f37d517d-39e2-412f-876a-fd8b4237d7c1 method=GET route=/* status=200 ms=18
+2026-12-24T22:44:33.471Z INFO  request roles=api,collab,worker requestId=d9548afb-e0be-498d-81ff-bb552d52533f method=GET route=/* status=200 ms=3
+2026-12-24T22:44:33.476Z INFO  request roles=api,collab,worker requestId=051d1997-59fd-41d4-9146-89b9126538eb method=GET route=/* status=200 ms=8
+2026-12-24T22:44:47.176Z INFO  request roles=api,collab,worker requestId=6f111bf9-8371-4bdf-80c9-b9bb2b734e09 method=POST route=/workspace-api/setup/begin status=200 ms=5
+2026-12-24T22:44:47.197Z INFO  capability roles=api,collab,worker requestId=0be8798b-221c-4f5f-aabe-733ec882af77 capability=organization.organization.update channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:47.202Z INFO  capability roles=api,collab,worker requestId=0be8798b-221c-4f5f-aabe-733ec882af77 capability=identity.setup.administrator channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:47.204Z INFO  request roles=api,collab,worker requestId=0be8798b-221c-4f5f-aabe-733ec882af77 method=POST route=/workspace-api/capabilities/identity.setup.administrator status=200 ms=24
+2026-12-24T22:44:47.494Z INFO  request roles=api,collab,worker requestId=81969262-612c-4ba5-991a-cc5ca0cd8e10 method=PUT route=/workspace-api/account/password status=200 ms=288
+2026-12-24T22:44:47.501Z INFO  capability roles=api,collab,worker requestId=87d17b04-ff28-4f69-85d4-9a5e552703d0 capability=admin.interface.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:47.501Z INFO  request roles=api,collab,worker requestId=87d17b04-ff28-4f69-85d4-9a5e552703d0 method=POST route=/workspace-api/capabilities/admin.interface.get status=200 ms=4
+2026-12-24T22:44:47.525Z INFO  capability roles=api,collab,worker requestId=eeae8fab-78da-4b42-9f93-9d0da3e66267 capability=admin.interface.update channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:47.527Z INFO  request roles=api,collab,worker requestId=eeae8fab-78da-4b42-9f93-9d0da3e66267 method=POST route=/workspace-api/capabilities/admin.interface.update status=200 ms=11
+2026-12-24T22:44:47.543Z INFO  request roles=api,collab,worker requestId=27bdf5e2-a9c0-49ce-8012-c24cf7780433 method=GET route=/* status=304 ms=2
+2026-12-24T22:44:47.618Z INFO  request roles=api,collab,worker requestId=887efcca-6837-47af-9f81-23874b86a13e method=GET route=/workspace-api/session status=200 ms=3
+2026-12-24T22:44:47.619Z INFO  request roles=api,collab,worker requestId=db54709b-3a21-42bf-9c7c-f379b4844cf9 method=GET route=/workspace-api/server status=200 ms=1
+2026-12-24T22:44:47.629Z INFO  request roles=api,collab,worker requestId=01dd1bc2-f798-4e0d-9411-10fa9571b552 method=GET route=/* status=304 ms=1
+2026-12-24T22:44:47.633Z INFO  capability roles=api,collab,worker requestId=9afaaa36-2fe4-41f5-bbad-e83c319290a3 capability=localization.preferences.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:47.634Z INFO  request roles=api,collab,worker requestId=9afaaa36-2fe4-41f5-bbad-e83c319290a3 method=POST route=/workspace-api/capabilities/localization.preferences.get status=200 ms=3
+2026-12-24T22:44:47.660Z INFO  request roles=api,collab,worker requestId=fd60f667-15b9-467c-aed7-7211b51a0a7e method=GET route=/* status=200 ms=13
+2026-12-24T22:44:47.661Z INFO  request roles=api,collab,worker requestId=f08dc8ae-e0ef-4861-ba90-166cce4b20b4 method=GET route=/* status=200 ms=12
+2026-12-24T22:44:47.662Z INFO  request roles=api,collab,worker requestId=69ee771f-f042-41e7-8f47-e09fbcf8082a method=GET route=/* status=200 ms=12
+2026-12-24T22:44:47.663Z INFO  request roles=api,collab,worker requestId=b0d2b14f-1a75-464b-8a8e-c842c953066e method=GET route=/* status=200 ms=13
+2026-12-24T22:44:47.663Z INFO  request roles=api,collab,worker requestId=36d22f71-a7ad-4d20-9bc0-74539054cf74 method=GET route=/* status=200 ms=13
+2026-12-24T22:44:47.664Z INFO  request roles=api,collab,worker requestId=6d79e02a-768b-4364-95fe-280acf76ccd3 method=GET route=/* status=200 ms=13
+2026-12-24T22:44:47.672Z INFO  request roles=api,collab,worker requestId=53e5ad69-dfa0-4caa-84e6-0c75df1d0c05 method=GET route=/* status=200 ms=10
+2026-12-24T22:44:47.672Z INFO  request roles=api,collab,worker requestId=ed0be341-4043-4c36-adaf-82eff6e210a0 method=GET route=/* status=200 ms=9
+2026-12-24T22:44:47.673Z INFO  request roles=api,collab,worker requestId=b47927a1-fbbf-48ad-aba9-d8019d779b75 method=GET route=/* status=200 ms=9
+2026-12-24T22:44:47.673Z INFO  request roles=api,collab,worker requestId=565a9475-86a0-46b5-b883-ac651e133f82 method=GET route=/* status=200 ms=9
+2026-12-24T22:44:47.673Z INFO  request roles=api,collab,worker requestId=f6940022-ec52-4fc7-9d00-345698414bd8 method=GET route=/* status=200 ms=9
+2026-12-24T22:44:47.677Z INFO  request roles=api,collab,worker requestId=bf8da5f4-7e1d-42dd-a132-1db65bbfedc1 method=GET route=/* status=200 ms=10
+2026-12-24T22:44:47.683Z INFO  request roles=api,collab,worker requestId=9846131b-3c17-483b-85e6-273a4f5beace method=GET route=/* status=200 ms=10
+2026-12-24T22:44:47.685Z INFO  request roles=api,collab,worker requestId=1cbdce03-110c-4e89-a6ac-fdade7b4368d method=GET route=/* status=200 ms=11
+2026-12-24T22:44:47.686Z INFO  request roles=api,collab,worker requestId=7fbbd812-1fbf-430e-b18b-8f453e9f28ce method=GET route=/* status=200 ms=11
+2026-12-24T22:44:47.687Z INFO  request roles=api,collab,worker requestId=bdefca2c-2782-45bc-b709-9cf429005c9e method=GET route=/* status=200 ms=11
+2026-12-24T22:44:47.687Z INFO  request roles=api,collab,worker requestId=8441cf5c-772c-4603-8177-25d3f8e84091 method=GET route=/* status=200 ms=11
+2026-12-24T22:44:47.693Z INFO  request roles=api,collab,worker requestId=c5cca6f0-7919-479a-97e9-4f7543132f66 method=GET route=/* status=200 ms=15
+2026-12-24T22:44:47.700Z INFO  request roles=api,collab,worker requestId=b04aceaa-fe69-4f87-8899-4a97b7e3defe method=GET route=/* status=200 ms=15
+2026-12-24T22:44:47.701Z INFO  request roles=api,collab,worker requestId=7636ecd2-26e6-4670-ad16-69698029c040 method=GET route=/* status=200 ms=15
+2026-12-24T22:44:47.702Z INFO  request roles=api,collab,worker requestId=b34d7b73-cc8d-45d4-b8cb-3de94a61d345 method=GET route=/* status=200 ms=11
+2026-12-24T22:44:47.702Z INFO  request roles=api,collab,worker requestId=7bb6ba03-5902-44a1-bd3f-bb0afd9bd855 method=GET route=/* status=200 ms=11
+2026-12-24T22:44:47.703Z INFO  request roles=api,collab,worker requestId=e7bd222b-cf66-454f-94ba-aa7088f66019 method=GET route=/* status=200 ms=12
+2026-12-24T22:44:47.705Z INFO  request roles=api,collab,worker requestId=12fb450e-cf89-4981-92a6-bed52591b6a1 method=GET route=/* status=200 ms=10
+2026-12-24T22:44:47.712Z INFO  request roles=api,collab,worker requestId=1a7be524-9b8d-4182-8c4e-c63b7e972bde method=GET route=/* status=200 ms=10
+2026-12-24T22:44:47.716Z INFO  request roles=api,collab,worker requestId=303bbb70-7461-4ec1-909e-1411b4d005d6 method=GET route=/* status=200 ms=13
+2026-12-24T22:44:47.721Z INFO  request roles=api,collab,worker requestId=30145bf0-1d60-45f9-80ca-86db5072221e method=GET route=/* status=200 ms=12
+2026-12-24T22:44:47.724Z INFO  capability roles=api,collab,worker requestId=21ab883a-14e4-4444-b69f-4f69964754b9 capability=admin.brand.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:47.724Z INFO  request roles=api,collab,worker requestId=21ab883a-14e4-4444-b69f-4f69964754b9 method=POST route=/workspace-api/capabilities/admin.brand.get status=200 ms=2
+2026-12-24T22:44:47.725Z INFO  request roles=api,collab,worker requestId=36eb0a3b-ac4c-4575-a8de-ab1ed70c3e20 method=GET route=/* status=200 ms=16
+2026-12-24T22:44:47.725Z INFO  request roles=api,collab,worker requestId=78a92b8c-a128-4be7-9047-2c547bdb3964 method=GET route=/* status=200 ms=16
+2026-12-24T22:44:47.726Z INFO  request roles=api,collab,worker requestId=c44da539-787c-4808-98da-e11a9543160d method=GET route=/* status=200 ms=16
+2026-12-24T22:44:47.731Z INFO  request roles=api,collab,worker requestId=372b589c-109f-4454-8569-c047458ec064 method=GET route=/workspace-api/files status=200 ms=4
+2026-12-24T22:44:47.738Z INFO  request roles=api,collab,worker requestId=4acca9b7-1f1f-4e41-baf9-74b4f2e6fcb5 method=GET route=/workspace-api/capabilities status=200 ms=7
+2026-12-24T22:44:47.740Z INFO  request roles=api,collab,worker requestId=17e72598-c9e2-4a1e-b21f-725546ce162e method=GET route=/workspace-api/setup status=200 ms=0
+2026-12-24T22:44:47.741Z INFO  request roles=api,collab,worker requestId=2093881d-f1c8-475c-b288-89e8591184be method=GET route=/* status=200 ms=25
+2026-12-24T22:44:47.741Z INFO  request roles=api,collab,worker requestId=be5aca8d-2556-4d14-a31e-d93a44d015b7 method=GET route=/* status=200 ms=24
+2026-12-24T22:44:47.749Z INFO  capability roles=api,collab,worker requestId=8055474d-3694-4444-9013-993adbb7b751 capability=admin.setup.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:47.750Z INFO  request roles=api,collab,worker requestId=8055474d-3694-4444-9013-993adbb7b751 method=POST route=/workspace-api/capabilities/admin.setup.get status=200 ms=3
+2026-12-24T22:44:47.750Z INFO  request roles=api,collab,worker requestId=2b8f0042-7d6b-4556-9093-eed962fddc31 method=GET route=/* status=200 ms=23
+2026-12-24T22:44:47.752Z INFO  request roles=api,collab,worker requestId=707c8c0a-69ba-4979-b0da-51e0bf4055fd method=GET route=/* status=304 ms=2
+2026-12-24T22:44:47.776Z INFO  request roles=api,collab,worker requestId=4677fa32-afce-499d-9846-43bb4501597f method=POST route=/workspace-api/import status=200 ms=7
+2026-12-24T22:44:47.777Z INFO  request roles=api,collab,worker requestId=cb5a4bab-ec64-4631-a658-b32872ec15cc method=GET route=/workspace-api/session status=200 ms=1
+2026-12-24T22:44:47.783Z INFO  capability roles=api,collab,worker requestId=b9542e89-57c5-4394-ae01-ee32293c0540 capability=admin.brand.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:47.783Z INFO  request roles=api,collab,worker requestId=b9542e89-57c5-4394-ae01-ee32293c0540 method=POST route=/workspace-api/capabilities/admin.brand.get status=200 ms=2
+2026-12-24T22:44:47.783Z INFO  request roles=api,collab,worker requestId=703321be-6c68-4092-8b2b-df2bbb4eeb3b method=GET route=/* status=200 ms=20
+2026-12-24T22:44:47.785Z INFO  request roles=api,collab,worker requestId=12576089-9a54-402c-a6d5-b51aaa43b932 method=GET route=/workspace-api/capabilities status=200 ms=2
+2026-12-24T22:44:47.786Z INFO  request roles=api,collab,worker requestId=b3ecf7e8-aea1-4503-8b27-e5bda0132b9e method=GET route=/* status=200 ms=23
+2026-12-24T22:44:47.786Z INFO  request roles=api,collab,worker requestId=40a0f904-c25a-455d-a275-74ac0a009070 method=GET route=/* status=200 ms=23
+2026-12-24T22:44:47.792Z INFO  request roles=api,collab,worker requestId=ca6df5ea-25c9-4f16-9789-6f588c18bf4d method=GET route=/workspace-api/files status=200 ms=5
+2026-12-24T22:44:47.799Z INFO  capability roles=api,collab,worker requestId=6074c216-31a2-4bd8-a1ef-050a027c8f18 capability=models.preset.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:47.799Z INFO  request roles=api,collab,worker requestId=6074c216-31a2-4bd8-a1ef-050a027c8f18 method=POST route=/workspace-api/capabilities/models.preset.list status=200 ms=2
+2026-12-24T22:44:47.884Z INFO  request roles=api,collab,worker requestId=952fa8af-8465-4966-87e6-d2f2e21e9c27 method=GET route=/workspace-api/files status=200 ms=3
+2026-12-24T22:44:48.100Z INFO  capability roles=api,collab,worker requestId=07b7f771-d0f3-467a-8552-967d4f7f691e capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:48.101Z INFO  request roles=api,collab,worker requestId=07b7f771-d0f3-467a-8552-967d4f7f691e method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=4
+2026-12-24T22:44:48.110Z INFO  capability roles=api,collab,worker requestId=2de60885-2323-4831-9d8f-ba9b10e370ae capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:48.110Z INFO  request roles=api,collab,worker requestId=2de60885-2323-4831-9d8f-ba9b10e370ae method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=9
+2026-12-24T22:44:48.112Z INFO  capability roles=api,collab,worker requestId=3333f7f8-8251-4505-bf7b-e96a784f1289 capability=rtc.call.ringing channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:48.113Z INFO  request roles=api,collab,worker requestId=3333f7f8-8251-4505-bf7b-e96a784f1289 method=POST route=/workspace-api/capabilities/rtc.call.ringing status=200 ms=2
+2026-12-24T22:44:48.114Z INFO  capability roles=api,collab,worker requestId=2b2b3ab2-44de-400d-9330-dd213bc92cc4 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:48.114Z INFO  request roles=api,collab,worker requestId=2b2b3ab2-44de-400d-9330-dd213bc92cc4 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:44:48.115Z INFO  capability roles=api,collab,worker requestId=0e317126-1b2c-4e82-8386-7cb22aca1a88 capability=rtc.call.ringing channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:48.115Z INFO  request roles=api,collab,worker requestId=0e317126-1b2c-4e82-8386-7cb22aca1a88 method=POST route=/workspace-api/capabilities/rtc.call.ringing status=200 ms=1
+2026-12-24T22:44:48.119Z INFO  capability roles=api,collab,worker requestId=6c0b5b8c-86e9-4c78-9c6c-689e54118528 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:48.119Z INFO  request roles=api,collab,worker requestId=6c0b5b8c-86e9-4c78-9c6c-689e54118528 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=2
+2026-12-24T22:44:52.973Z INFO  capability roles=api,collab,worker requestId=3a6944e3-e140-4b64-a7e2-e208c5d22a78 capability=admin.setup.step.defer channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:52.976Z INFO  request roles=api,collab,worker requestId=3a6944e3-e140-4b64-a7e2-e208c5d22a78 method=POST route=/workspace-api/capabilities/admin.setup.step.defer status=200 ms=9
+2026-12-24T22:44:52.980Z INFO  request roles=api,collab,worker requestId=8aba4fa5-e9ce-41d3-8387-326472843aa8 method=GET route=/workspace-api/setup status=200 ms=1
+2026-12-24T22:44:52.984Z INFO  capability roles=api,collab,worker requestId=6a4f1b81-8960-4b97-8254-902d12d176b0 capability=admin.setup.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:52.984Z INFO  request roles=api,collab,worker requestId=6a4f1b81-8960-4b97-8254-902d12d176b0 method=POST route=/workspace-api/capabilities/admin.setup.get status=200 ms=2
+2026-12-24T22:44:53.010Z INFO  request roles=api,collab,worker requestId=ef7eaa76-3dbf-4b1e-aa15-6978d77cca0f method=GET route=/* status=200 ms=17
+2026-12-24T22:44:53.010Z INFO  request roles=api,collab,worker requestId=66f348a4-ee2b-4275-8584-fe416cc27197 method=GET route=/* status=200 ms=17
+2026-12-24T22:44:53.012Z INFO  request roles=api,collab,worker requestId=287c68d0-5cbe-4b60-92fa-8c8d6fa4e6cb method=GET route=/* status=200 ms=19
+2026-12-24T22:44:53.014Z INFO  request roles=api,collab,worker requestId=b9379057-65e8-4850-bb8d-4b2a9c5b6cad method=GET route=/* status=200 ms=21
+2026-12-24T22:44:53.015Z INFO  request roles=api,collab,worker requestId=ede45ed6-f3f7-4f61-8aeb-c9091cd77128 method=GET route=/* status=200 ms=22
+2026-12-24T22:44:53.015Z INFO  request roles=api,collab,worker requestId=e5b2e339-7199-46ab-969b-22b51eb32d09 method=GET route=/* status=200 ms=23
+2026-12-24T22:44:53.028Z INFO  request roles=api,collab,worker requestId=9f7b2ce8-0020-459f-8ab0-8fdcc99f8890 method=GET route=/* status=200 ms=14
+2026-12-24T22:44:53.030Z INFO  request roles=api,collab,worker requestId=894b45e8-8b0e-46af-847d-e92c58385ffd method=GET route=/* status=200 ms=16
+2026-12-24T22:44:53.032Z INFO  request roles=api,collab,worker requestId=4be8bc82-3900-4779-ae5d-3c4198dc64ed method=GET route=/* status=200 ms=17
+2026-12-24T22:44:53.032Z INFO  request roles=api,collab,worker requestId=b2a9f2ad-1efe-4270-9637-632693dfc9b0 method=GET route=/* status=200 ms=14
+2026-12-24T22:44:53.033Z INFO  request roles=api,collab,worker requestId=304c6fab-af03-4b2d-b7c5-ce22d55afd04 method=GET route=/* status=200 ms=14
+2026-12-24T22:44:53.034Z INFO  request roles=api,collab,worker requestId=3b552ff0-71cb-447e-8b1f-ff6c27cb372f method=GET route=/* status=200 ms=17
+2026-12-24T22:44:53.040Z INFO  request roles=api,collab,worker requestId=456864e9-ec44-4d8d-9770-6a56e0fd17c8 method=GET route=/* status=200 ms=11
+2026-12-24T22:44:53.040Z INFO  request roles=api,collab,worker requestId=761b0118-e51e-4b76-ba91-ff3e06253d3d method=GET route=/* status=200 ms=9
+2026-12-24T22:44:53.043Z INFO  request roles=api,collab,worker requestId=17fd875f-61b6-41a0-89a6-7918e349bf73 method=GET route=/* status=200 ms=9
+2026-12-24T22:44:53.044Z INFO  request roles=api,collab,worker requestId=1e2b14ba-7fb9-4a0c-933c-c22b211d40cc method=GET route=/* status=200 ms=11
+2026-12-24T22:44:53.047Z INFO  request roles=api,collab,worker requestId=2a192b32-5726-4b08-a2e1-3676ae859624 method=GET route=/* status=200 ms=13
+2026-12-24T22:44:53.049Z INFO  request roles=api,collab,worker requestId=83c2dae8-aa93-49c1-aa67-200a9a52a3ce method=GET route=/* status=200 ms=13
+2026-12-24T22:44:53.054Z INFO  request roles=api,collab,worker requestId=9360dc3d-efad-4133-9684-a00df4aa69bb method=GET route=/* status=200 ms=13
+2026-12-24T22:44:53.055Z INFO  request roles=api,collab,worker requestId=268c9e59-de13-4f5e-84bb-7420f5851928 method=GET route=/* status=200 ms=13
+2026-12-24T22:44:53.058Z INFO  request roles=api,collab,worker requestId=b0281d3e-f230-4845-a651-d7e432129f86 method=GET route=/* status=200 ms=14
+2026-12-24T22:44:53.059Z INFO  request roles=api,collab,worker requestId=36fcb014-6dfa-490b-b85a-949b2611c9d0 method=GET route=/* status=200 ms=14
+2026-12-24T22:44:53.060Z INFO  request roles=api,collab,worker requestId=acac5e96-ecd1-4719-9b5e-a1adaaebc6e5 method=GET route=/* status=200 ms=11
+2026-12-24T22:44:53.060Z INFO  request roles=api,collab,worker requestId=f5c82678-a1fb-4b77-abd6-ddbac7c56845 method=GET route=/* status=200 ms=10
+2026-12-24T22:44:53.067Z INFO  request roles=api,collab,worker requestId=59f5ab12-2967-45c9-ab05-8d04e2eb1219 method=GET route=/* status=200 ms=12
+2026-12-24T22:44:53.069Z INFO  request roles=api,collab,worker requestId=e00f452d-5122-427a-b395-1945f0348306 method=GET route=/* status=200 ms=12
+2026-12-24T22:44:53.071Z INFO  request roles=api,collab,worker requestId=f11ca519-ce6e-44d2-a23e-577969ed8161 method=GET route=/* status=200 ms=8
+2026-12-24T22:44:53.071Z INFO  request roles=api,collab,worker requestId=a9e3f334-2697-450a-a116-5ef88d186de4 method=GET route=/* status=200 ms=8
+2026-12-24T22:44:53.072Z INFO  request roles=api,collab,worker requestId=7ec77a23-5254-4224-ba44-bd6f280b36b3 method=GET route=/* status=200 ms=9
+2026-12-24T22:44:53.072Z INFO  request roles=api,collab,worker requestId=f9664acd-589f-4d97-beb1-b6d79a33f57c method=GET route=/* status=200 ms=13
+2026-12-24T22:44:53.078Z INFO  request roles=api,collab,worker requestId=bee24a38-fb4b-4e77-aa10-48c2324c3600 method=GET route=/* status=200 ms=11
+2026-12-24T22:44:53.078Z INFO  request roles=api,collab,worker requestId=91b78bfa-0a0d-4ce2-a710-d4aa87003116 method=GET route=/* status=200 ms=9
+2026-12-24T22:44:53.300Z INFO  capability roles=api,collab,worker requestId=1823bf40-df8e-4c8e-b97f-d1eeee84b9cb capability=organization.starterpack.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:53.301Z INFO  request roles=api,collab,worker requestId=1823bf40-df8e-4c8e-b97f-d1eeee84b9cb method=POST route=/workspace-api/capabilities/organization.starterpack.list status=200 ms=7
+2026-12-24T22:44:53.311Z INFO  request roles=api,collab,worker requestId=6b4978bf-cccf-4398-8d38-a4a77d170d2f method=GET route=/* status=200 ms=2
+2026-12-24T22:44:53.311Z INFO  request roles=api,collab,worker requestId=20d8dfe1-3220-44d4-a71d-4526636bc75b method=GET route=/* status=200 ms=3
+2026-12-24T22:44:53.311Z INFO  request roles=api,collab,worker requestId=74637e7d-1f6e-4b94-a11a-b8f9cb60e1a9 method=GET route=/* status=200 ms=3
+2026-12-24T22:44:53.311Z INFO  request roles=api,collab,worker requestId=2bee1e75-ab33-4348-bb80-6f440e234830 method=GET route=/* status=200 ms=3
+2026-12-24T22:44:53.311Z INFO  request roles=api,collab,worker requestId=d39c85aa-9ff1-4709-a9a5-6853d0005b6f method=GET route=/* status=200 ms=3
+2026-12-24T22:44:58.687Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.department.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:58.693Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.department.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:58.699Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.department.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:58.705Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.department.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:58.711Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.role.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:58.714Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.role.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:58.718Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.role.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:58.748Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.role.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:58.751Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=drive.admin.drive.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:58.758Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=drive.drive.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:58.763Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=drive.drive.governance.update channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:58.766Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=drive.file.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:59.102Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.document.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:59.109Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=drive.access.grant channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:59.154Z INFO  request roles=api,collab,worker requestId=7a64699c-2725-49e0-aabd-9a12ca2681e1 method=GET route=/workspace-api/files status=200 ms=3
+2026-12-24T22:44:59.206Z INFO  request roles=api,collab,worker requestId=35fc6cbc-547b-4096-966b-3a55fee669ad method=GET route=/workspace-api/files status=200 ms=4
+2026-12-24T22:44:59.216Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.document.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:59.220Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=drive.access.grant channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:59.326Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.document.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:59.330Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=drive.access.grant channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:59.333Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=copilot.skill.create channel=http outcome=not_configured workspace=default actor=local-user
+2026-12-24T22:44:59.337Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=approvals.template.starters channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:59.338Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=approvals.template.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:59.452Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=approvals.template.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:59.458Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=approvals.template.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:59.462Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=drive.file.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:59.467Z INFO  request roles=api,collab,worker requestId=b75baeef-8071-46c2-b0e3-90015f2b7ef2 method=GET route=/workspace-api/files status=200 ms=3
+2026-12-24T22:44:59.565Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.document.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:59.622Z INFO  request roles=api,collab,worker requestId=43a48c66-d461-41c5-92c3-925be7c8ade2 method=GET route=/workspace-api/files status=200 ms=3
+2026-12-24T22:44:59.670Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.document.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:59.708Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.document.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:44:59.818Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=automation outcome=done workspace=default actor=sample-404bd0c0-c963-4e2a-a556-65b91d08b863
+2026-12-24T22:44:59.819Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=http outcome=done workspace=default actor=sample-404bd0c0-c963-4e2a-a556-65b91d08b863
+2026-12-24T22:44:59.840Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=automation outcome=done workspace=default actor=sample-404bd0c0-c963-4e2a-a556-65b91d08b863
+2026-12-24T22:44:59.849Z INFO  request roles=api,collab,worker requestId=d3535042-65b9-4760-b7d6-3e65243bad21 method=GET route=/workspace-api/files status=200 ms=2
+2026-12-24T22:44:59.922Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=http outcome=done workspace=default actor=sample-404bd0c0-c963-4e2a-a556-65b91d08b863
+2026-12-24T22:44:59.923Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.comment.add channel=http outcome=done workspace=default actor=sample-404bd0c0-c963-4e2a-a556-65b91d08b863
+2026-12-24T22:44:59.926Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=automation outcome=done workspace=default actor=sample-638074df-14c5-499d-8224-986d0f3de025
+2026-12-24T22:44:59.928Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=http outcome=done workspace=default actor=sample-638074df-14c5-499d-8224-986d0f3de025
+2026-12-24T22:44:59.944Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=automation outcome=done workspace=default actor=sample-638074df-14c5-499d-8224-986d0f3de025
+2026-12-24T22:45:00.020Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=http outcome=done workspace=default actor=sample-638074df-14c5-499d-8224-986d0f3de025
+2026-12-24T22:45:00.021Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.comment.add channel=http outcome=done workspace=default actor=sample-638074df-14c5-499d-8224-986d0f3de025
+2026-12-24T22:45:00.025Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=automation outcome=done workspace=default actor=sample-5025e13e-01c6-44fc-940b-4a5230eeac32
+2026-12-24T22:45:00.026Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=http outcome=done workspace=default actor=sample-5025e13e-01c6-44fc-940b-4a5230eeac32
+2026-12-24T22:45:00.050Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=automation outcome=done workspace=default actor=sample-5025e13e-01c6-44fc-940b-4a5230eeac32
+2026-12-24T22:45:00.082Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=http outcome=done workspace=default actor=sample-5025e13e-01c6-44fc-940b-4a5230eeac32
+2026-12-24T22:45:00.082Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.comment.add channel=http outcome=done workspace=default actor=sample-5025e13e-01c6-44fc-940b-4a5230eeac32
+2026-12-24T22:45:00.086Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=automation outcome=done workspace=default actor=sample-c6e63f9a-9616-466f-90f4-76a80a5b5248
+2026-12-24T22:45:00.087Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=http outcome=done workspace=default actor=sample-c6e63f9a-9616-466f-90f4-76a80a5b5248
+2026-12-24T22:45:00.117Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=automation outcome=done workspace=default actor=sample-c6e63f9a-9616-466f-90f4-76a80a5b5248
+2026-12-24T22:45:00.171Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=http outcome=done workspace=default actor=sample-c6e63f9a-9616-466f-90f4-76a80a5b5248
+2026-12-24T22:45:00.171Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.comment.add channel=http outcome=done workspace=default actor=sample-c6e63f9a-9616-466f-90f4-76a80a5b5248
+2026-12-24T22:45:00.174Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=automation outcome=done workspace=default actor=sample-35e542ad-d5db-4aef-a820-2625de65ebea
+2026-12-24T22:45:00.175Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=http outcome=done workspace=default actor=sample-35e542ad-d5db-4aef-a820-2625de65ebea
+2026-12-24T22:45:00.203Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=automation outcome=done workspace=default actor=sample-35e542ad-d5db-4aef-a820-2625de65ebea
+2026-12-24T22:45:00.241Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=http outcome=done workspace=default actor=sample-35e542ad-d5db-4aef-a820-2625de65ebea
+2026-12-24T22:45:00.241Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.comment.add channel=http outcome=done workspace=default actor=sample-35e542ad-d5db-4aef-a820-2625de65ebea
+2026-12-24T22:45:00.245Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=automation outcome=done workspace=default actor=sample-ccc77a86-9fcb-4bce-a705-3737ce94d11e
+2026-12-24T22:45:00.246Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=http outcome=done workspace=default actor=sample-ccc77a86-9fcb-4bce-a705-3737ce94d11e
+2026-12-24T22:45:00.275Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=automation outcome=done workspace=default actor=sample-ccc77a86-9fcb-4bce-a705-3737ce94d11e
+2026-12-24T22:45:00.311Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=http outcome=done workspace=default actor=sample-ccc77a86-9fcb-4bce-a705-3737ce94d11e
+2026-12-24T22:45:00.311Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.comment.add channel=http outcome=done workspace=default actor=sample-ccc77a86-9fcb-4bce-a705-3737ce94d11e
+2026-12-24T22:45:00.315Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=automation outcome=done workspace=default actor=sample-c49c8d10-9747-46d5-b009-e4f2b1e79414
+2026-12-24T22:45:00.316Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=http outcome=done workspace=default actor=sample-c49c8d10-9747-46d5-b009-e4f2b1e79414
+2026-12-24T22:45:00.337Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=automation outcome=done workspace=default actor=sample-c49c8d10-9747-46d5-b009-e4f2b1e79414
+2026-12-24T22:45:00.364Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=http outcome=done workspace=default actor=sample-c49c8d10-9747-46d5-b009-e4f2b1e79414
+2026-12-24T22:45:00.364Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.comment.add channel=http outcome=done workspace=default actor=sample-c49c8d10-9747-46d5-b009-e4f2b1e79414
+2026-12-24T22:45:00.368Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=automation outcome=done workspace=default actor=sample-7636660e-c4af-40ba-86e6-59c16803b4ac
+2026-12-24T22:45:00.369Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=http outcome=done workspace=default actor=sample-7636660e-c4af-40ba-86e6-59c16803b4ac
+2026-12-24T22:45:00.405Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=automation outcome=done workspace=default actor=sample-7636660e-c4af-40ba-86e6-59c16803b4ac
+2026-12-24T22:45:00.436Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.people.get channel=http outcome=done workspace=default actor=sample-7636660e-c4af-40ba-86e6-59c16803b4ac
+2026-12-24T22:45:00.436Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.comment.add channel=http outcome=done workspace=default actor=sample-7636660e-c4af-40ba-86e6-59c16803b4ac
+2026-12-24T22:45:00.457Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.conversation.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.460Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.member.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.465Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.conversation.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.467Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.member.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.472Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.conversation.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.473Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.member.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.477Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.conversation.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.478Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.member.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.493Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-638074df-14c5-499d-8224-986d0f3de025
+2026-12-24T22:45:00.506Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-638074df-14c5-499d-8224-986d0f3de025
+2026-12-24T22:45:00.514Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-5025e13e-01c6-44fc-940b-4a5230eeac32
+2026-12-24T22:45:00.520Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-638074df-14c5-499d-8224-986d0f3de025
+2026-12-24T22:45:00.526Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-404bd0c0-c963-4e2a-a556-65b91d08b863
+2026-12-24T22:45:00.531Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-5025e13e-01c6-44fc-940b-4a5230eeac32
+2026-12-24T22:45:00.541Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-638074df-14c5-499d-8224-986d0f3de025
+2026-12-24T22:45:00.565Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=calendar.event.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.574Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=calendar.event.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.580Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=calendar.event.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.584Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.conversation.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.589Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.version.current channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.592Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.version.current channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.602Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.version.current channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.615Z INFO  capability roles=api,collab,worker requestId=be6b2b35-78b0-4226-9ce7-1f8f666251ec capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.615Z INFO  request roles=api,collab,worker requestId=be6b2b35-78b0-4226-9ce7-1f8f666251ec method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=3
+2026-12-24T22:45:00.616Z INFO  capability roles=api,collab,worker requestId=bc7ae568-fb31-4b82-817d-70a63cdfb590 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.617Z INFO  request roles=api,collab,worker requestId=bc7ae568-fb31-4b82-817d-70a63cdfb590 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:00.635Z INFO  capability roles=api,collab,worker requestId=33d3548d-37e7-41c5-b138-66a968687eae capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.636Z INFO  request roles=api,collab,worker requestId=33d3548d-37e7-41c5-b138-66a968687eae method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=3
+2026-12-24T22:45:00.637Z INFO  capability roles=api,collab,worker requestId=f9ac148e-c1ba-4804-9c3c-70d4bb660f18 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.638Z INFO  request roles=api,collab,worker requestId=f9ac148e-c1ba-4804-9c3c-70d4bb660f18 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=2
+2026-12-24T22:45:00.648Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.version.snapshot channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.665Z INFO  request roles=api,collab,worker requestId=3e0d0fe3-d533-435f-9117-0a720c8ed31c method=GET route=/workspace-api/files status=200 ms=3
+2026-12-24T22:45:00.689Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.version.snapshot channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.700Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=office.version.snapshot channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.709Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=calendar.event.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.715Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.conversation.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.716Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=projects.project.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.724Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=todos.item.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.728Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=todos.item.complete channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.732Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=todos.item.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.736Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=todos.item.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.743Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=automation.flow.create channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.749Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-35e542ad-d5db-4aef-a820-2625de65ebea
+2026-12-24T22:45:00.754Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-404bd0c0-c963-4e2a-a556-65b91d08b863
+2026-12-24T22:45:00.761Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-638074df-14c5-499d-8224-986d0f3de025
+2026-12-24T22:45:00.766Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-ccc77a86-9fcb-4bce-a705-3737ce94d11e
+2026-12-24T22:45:00.770Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-c49c8d10-9747-46d5-b009-e4f2b1e79414
+2026-12-24T22:45:00.775Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-7636660e-c4af-40ba-86e6-59c16803b4ac
+2026-12-24T22:45:00.784Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-26ccd6e7-324e-4d67-b273-70b0cdb01e16
+2026-12-24T22:45:00.790Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-57e5c1ea-32f7-42f6-98ec-0e396096837f
+2026-12-24T22:45:00.794Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-066cc251-ae4f-440d-99ef-4051f2bdfdbf
+2026-12-24T22:45:00.799Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-65d54b2e-d679-4e8f-8e30-0aed701c602b
+2026-12-24T22:45:00.810Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-dcfaf581-07e0-488f-aeb2-42ad49a60b13
+2026-12-24T22:45:00.815Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-c2c8ebc3-b785-4b3a-bd34-4ed536b6e029
+2026-12-24T22:45:00.820Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-6a977916-fdcf-4b8e-9f4c-c6c58d7b3442
+2026-12-24T22:45:00.824Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-b1d8fd80-9789-4207-9f8b-291f84bdcde4
+2026-12-24T22:45:00.828Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-3921a9c6-e19d-4f2d-8778-e9088a671046
+2026-12-24T22:45:00.832Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-a1a4b9fd-486c-44e4-b421-7004bb2c461a
+2026-12-24T22:45:00.842Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-07f28c44-4806-479b-841b-beb4931a356b
+2026-12-24T22:45:00.847Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-00285784-9782-489b-bae0-50e5a78402cd
+2026-12-24T22:45:00.852Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-5025e13e-01c6-44fc-940b-4a5230eeac32
+2026-12-24T22:45:00.855Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-c6e63f9a-9616-466f-90f4-76a80a5b5248
+2026-12-24T22:45:00.868Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-404bd0c0-c963-4e2a-a556-65b91d08b863
+2026-12-24T22:45:00.873Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-35e542ad-d5db-4aef-a820-2625de65ebea
+2026-12-24T22:45:00.881Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=chat.message.send channel=http outcome=done workspace=default actor=sample-404bd0c0-c963-4e2a-a556-65b91d08b863
+2026-12-24T22:45:00.883Z INFO  capability roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a capability=organization.starterpack.apply channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:00.884Z INFO  request roles=api,collab,worker requestId=1cc3a515-d67e-4f1e-8080-37bcd9149d4a method=POST route=/workspace-api/capabilities/organization.starterpack.apply status=200 ms=2212
+2026-12-24T22:45:00.891Z INFO  request roles=api,collab,worker requestId=1021ff85-63f1-430c-a15f-e59e142a31d4 method=GET route=/workspace-api/files status=200 ms=4
+2026-12-24T22:45:00.903Z INFO  request roles=api,collab,worker requestId=bc6775bc-75e4-46c1-b436-edf90ba45793 method=GET route=/workspace-api/session status=200 ms=1
+2026-12-24T22:45:00.933Z INFO  request roles=api,collab,worker requestId=e596ff03-da82-412f-9aa9-84d4b204aa8b method=GET route=/* status=200 ms=21
+2026-12-24T22:45:00.933Z INFO  request roles=api,collab,worker requestId=95138b9c-993f-43c1-a415-ce4e56a0f072 method=GET route=/* status=200 ms=21
+2026-12-24T22:45:00.933Z INFO  request roles=api,collab,worker requestId=dc031bb6-9a55-4954-884d-9e76aa5ec734 method=GET route=/* status=200 ms=21
+2026-12-24T22:45:00.933Z INFO  request roles=api,collab,worker requestId=21685043-e09e-453f-a359-4bb907bc4953 method=GET route=/* status=200 ms=21
+2026-12-24T22:45:00.934Z INFO  request roles=api,collab,worker requestId=a0f4818e-9584-45e1-baeb-266a7b9ac0c4 method=GET route=/* status=200 ms=26
+2026-12-24T22:45:00.935Z INFO  request roles=api,collab,worker requestId=a4d0861f-a63e-4ad8-8e2a-a62ec6eb0347 method=GET route=/* status=200 ms=23
+2026-12-24T22:45:00.948Z INFO  request roles=api,collab,worker requestId=d573c029-a913-4e34-bd4a-5eeab659f5ab method=GET route=/* status=200 ms=12
+2026-12-24T22:45:00.949Z INFO  request roles=api,collab,worker requestId=59189d42-0e3a-458e-a0eb-7b3e9b147fdf method=GET route=/* status=200 ms=15
+2026-12-24T22:45:00.951Z INFO  request roles=api,collab,worker requestId=2d7a7c73-c336-4c7c-8d27-84870868a3ed method=GET route=/* status=200 ms=16
+2026-12-24T22:45:00.952Z INFO  request roles=api,collab,worker requestId=d04d3930-253e-4130-9e3e-1c49a3823766 method=GET route=/* status=200 ms=16
+2026-12-24T22:45:00.953Z INFO  request roles=api,collab,worker requestId=8305d66d-04e6-4aa6-8f5e-a6f7f26f23f0 method=GET route=/* status=200 ms=13
+2026-12-24T22:45:00.955Z INFO  request roles=api,collab,worker requestId=bcb469fd-a77a-40f6-bd6e-079fc2ffb3a8 method=GET route=/* status=200 ms=18
+2026-12-24T22:45:00.962Z INFO  request roles=api,collab,worker requestId=9b9f2b84-5c8b-4678-8275-8fb3ecf87b9b method=GET route=/* status=200 ms=10
+2026-12-24T22:45:00.962Z INFO  request roles=api,collab,worker requestId=1d7e7910-e8f1-45c7-aaa5-e1a0d238ce57 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:00.963Z INFO  request roles=api,collab,worker requestId=037d949f-abc9-48c9-bb61-eebe7f9b2aee method=GET route=/* status=200 ms=10
+2026-12-24T22:45:00.963Z INFO  request roles=api,collab,worker requestId=26cc99e2-678f-4184-b8e5-8c9c5984c5c2 method=GET route=/* status=200 ms=8
+2026-12-24T22:45:00.964Z INFO  request roles=api,collab,worker requestId=1c5c7603-8784-4dc9-b937-e0a9cb26bcdb method=GET route=/* status=200 ms=11
+2026-12-24T22:45:00.966Z INFO  request roles=api,collab,worker requestId=824dbb2b-5a76-4340-9b11-8c66403ce91d method=GET route=/* status=200 ms=10
+2026-12-24T22:45:00.972Z INFO  request roles=api,collab,worker requestId=46568b97-9f8e-42fd-8b49-6ac7478b7c96 method=GET route=/* status=200 ms=8
+2026-12-24T22:45:00.973Z INFO  request roles=api,collab,worker requestId=5da7a50c-5e01-4257-a891-8712d5c49855 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:00.973Z INFO  request roles=api,collab,worker requestId=c4c38247-a230-4f78-8c6f-d4819c3a94dc method=GET route=/* status=200 ms=9
+2026-12-24T22:45:00.974Z INFO  request roles=api,collab,worker requestId=fff3429c-d1ad-467e-b340-bacaa911efa0 method=GET route=/* status=200 ms=8
+2026-12-24T22:45:00.974Z INFO  request roles=api,collab,worker requestId=b5753765-7183-4f63-8feb-49b51ca2c54e method=GET route=/* status=200 ms=9
+2026-12-24T22:45:00.978Z INFO  request roles=api,collab,worker requestId=a6767244-7355-495b-9f20-76fccecd257b method=GET route=/* status=200 ms=10
+2026-12-24T22:45:00.985Z INFO  request roles=api,collab,worker requestId=d94a038d-d351-492d-a16d-51c0b85a759c method=GET route=/* status=200 ms=12
+2026-12-24T22:45:00.985Z INFO  request roles=api,collab,worker requestId=ac743bee-bd75-46ee-879a-fd287ab75b0c method=GET route=/* status=200 ms=10
+2026-12-24T22:45:00.985Z INFO  request roles=api,collab,worker requestId=0581de8b-752d-4ba0-9c23-8d7fd0a75d63 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:00.986Z INFO  request roles=api,collab,worker requestId=b465894b-81d0-4c76-9b9e-af12fd865a56 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:00.986Z INFO  request roles=api,collab,worker requestId=72302dcc-eb46-47e6-8021-18bc42799b96 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:00.987Z INFO  request roles=api,collab,worker requestId=f6206b21-0377-49eb-8667-1d97f8b89fa2 method=GET route=/* status=200 ms=8
+2026-12-24T22:45:00.995Z INFO  request roles=api,collab,worker requestId=d9fa92a3-f3d4-4d6f-b576-4b6296e9d089 method=GET route=/* status=200 ms=8
+2026-12-24T22:45:00.996Z INFO  request roles=api,collab,worker requestId=ff1a70db-9968-4811-8224-e7136870733d method=GET route=/* status=200 ms=10
+2026-12-24T22:45:00.997Z INFO  request roles=api,collab,worker requestId=03226bc3-2b69-4b2e-88c5-20c4f2911a23 method=GET route=/* status=200 ms=9
+2026-12-24T22:45:00.997Z INFO  request roles=api,collab,worker requestId=bd52b47f-254f-4c31-af80-ad9b06fae04c method=GET route=/* status=200 ms=10
+2026-12-24T22:45:00.997Z INFO  request roles=api,collab,worker requestId=4a3e03f1-6cd4-4405-b73c-3b0620d110ce method=GET route=/* status=200 ms=10
+2026-12-24T22:45:00.998Z INFO  request roles=api,collab,worker requestId=5995eba3-8d94-4208-ad51-5d1108aaf19c method=GET route=/* status=200 ms=8
+2026-12-24T22:45:01.010Z INFO  request roles=api,collab,worker requestId=0ba93406-5ea3-4fef-8b62-1feb8f86e867 method=GET route=/* status=200 ms=14
+2026-12-24T22:45:01.012Z INFO  request roles=api,collab,worker requestId=c80e6872-2f2f-4a21-a8f0-543923e44bf2 method=GET route=/* status=200 ms=14
+2026-12-24T22:45:01.012Z INFO  request roles=api,collab,worker requestId=a92c2a86-ac8d-44ae-ae18-77984d00e2f0 method=GET route=/* status=200 ms=15
+2026-12-24T22:45:01.014Z INFO  request roles=api,collab,worker requestId=a31270c8-ebba-4ed7-9ae7-dceb8671f30b method=GET route=/* status=200 ms=14
+2026-12-24T22:45:01.014Z INFO  request roles=api,collab,worker requestId=f64dbb68-c515-4790-8f76-920424dbb1eb method=GET route=/* status=200 ms=15
+2026-12-24T22:45:01.016Z INFO  request roles=api,collab,worker requestId=94ce46f1-1fed-4068-8741-de9e0aa9af47 method=GET route=/* status=200 ms=16
+2026-12-24T22:45:01.020Z INFO  request roles=api,collab,worker requestId=221ef41f-eab8-4f44-8545-a29a29e17ddf method=GET route=/* status=200 ms=9
+2026-12-24T22:45:01.022Z INFO  request roles=api,collab,worker requestId=ca14b383-9a81-4db4-a6a5-76d962b39679 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.023Z INFO  request roles=api,collab,worker requestId=59d7876c-fa4a-47b3-b811-a9516b62fec9 method=GET route=/* status=200 ms=8
+2026-12-24T22:45:01.024Z INFO  request roles=api,collab,worker requestId=5616737c-21cd-4b5a-85f6-ea4814aae78a method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.026Z INFO  request roles=api,collab,worker requestId=d046cc54-a8e5-4040-9cc9-a36775013612 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.027Z INFO  request roles=api,collab,worker requestId=bd73fc55-291b-403a-80b3-50f4fe14e073 method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.031Z INFO  request roles=api,collab,worker requestId=4e5a2c4e-bf39-4af9-8164-b576ef713815 method=GET route=/* status=200 ms=9
+2026-12-24T22:45:01.034Z INFO  request roles=api,collab,worker requestId=e145ebd4-3458-4743-8225-5ed2ff67be0a method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.035Z INFO  request roles=api,collab,worker requestId=51165af7-5ce9-455f-b0e6-30dc57e12545 method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.036Z INFO  request roles=api,collab,worker requestId=ee1511ab-9d99-452c-aaba-12a989087278 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.038Z INFO  request roles=api,collab,worker requestId=869b6b38-cf25-493c-aa64-c204c14cf331 method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.039Z INFO  request roles=api,collab,worker requestId=eaa022e1-2cd8-43b3-bd6b-0499ff457c23 method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.043Z INFO  request roles=api,collab,worker requestId=afe5ec64-c42a-4525-865e-c48cc3093987 method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.047Z INFO  request roles=api,collab,worker requestId=73117317-9945-4495-aa8c-747411b2e84b method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.048Z INFO  request roles=api,collab,worker requestId=00f65727-e1b0-45cb-b0cd-6fcdcb3a696f method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.048Z INFO  request roles=api,collab,worker requestId=049db45d-10c2-4aed-bc9d-c5bdbe52f968 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.050Z INFO  request roles=api,collab,worker requestId=12f09970-9354-42af-9953-df84b3fbe7ca method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.050Z INFO  request roles=api,collab,worker requestId=01648784-c9ac-4a01-bf6e-baf10ec71d05 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.052Z INFO  request roles=api,collab,worker requestId=246dc670-0135-4b89-9559-e5a7da1aaebd method=GET route=/* status=200 ms=9
+2026-12-24T22:45:01.058Z INFO  request roles=api,collab,worker requestId=d2a05ab5-863c-48ed-b725-6a814e77d357 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.060Z INFO  request roles=api,collab,worker requestId=129e996f-eb56-499c-9017-267725352a40 method=GET route=/* status=200 ms=12
+2026-12-24T22:45:01.062Z INFO  request roles=api,collab,worker requestId=26e8354a-59da-41cd-bc72-4d39a113622a method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.063Z INFO  request roles=api,collab,worker requestId=5cef0ddc-7807-4e86-89da-836db5e4be7b method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.063Z INFO  request roles=api,collab,worker requestId=927e445f-dcc0-4b72-b234-eeb1673f27a1 method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.064Z INFO  request roles=api,collab,worker requestId=442d4486-fd41-4445-8f40-6c63670ebdff method=GET route=/* status=200 ms=9
+2026-12-24T22:45:01.070Z INFO  request roles=api,collab,worker requestId=efad66ba-50f1-4f09-9e5c-c8fd5cda3b9c method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.073Z INFO  request roles=api,collab,worker requestId=f4a16578-a263-4218-a3de-e5204e678ecf method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.074Z INFO  request roles=api,collab,worker requestId=bc736e00-1302-457b-9d94-ffe1dec7247a method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.076Z INFO  request roles=api,collab,worker requestId=eb3ab9cf-93cb-4d29-8183-c6e5237295ff method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.076Z INFO  request roles=api,collab,worker requestId=5c7f68eb-2847-4358-8987-f9bf376a3e38 method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.076Z INFO  request roles=api,collab,worker requestId=5cb144a2-b8c0-4826-b6cf-678d90aef990 method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.082Z INFO  request roles=api,collab,worker requestId=47ebfdca-1c19-47a5-8587-2a0227249e1a method=GET route=/* status=200 ms=12
+2026-12-24T22:45:01.086Z INFO  request roles=api,collab,worker requestId=85967cdd-6ebb-47dc-8040-9313c10eb7be method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.089Z INFO  request roles=api,collab,worker requestId=b6abe477-d657-4f4a-9218-1ec1469ad6db method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.089Z INFO  request roles=api,collab,worker requestId=c6cb9b50-1b9e-4dda-a03f-5d05a7e2d7cc method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.089Z INFO  request roles=api,collab,worker requestId=48e4794e-40d9-4a8a-82b5-13866c4c69b4 method=GET route=/* status=200 ms=12
+2026-12-24T22:45:01.091Z INFO  request roles=api,collab,worker requestId=d3303875-67cf-47f2-ac0f-701e6308eb8f method=GET route=/* status=200 ms=12
+2026-12-24T22:45:01.095Z INFO  request roles=api,collab,worker requestId=6a3d4d45-138b-4cb5-a84a-e827fc8c43aa method=GET route=/* status=200 ms=12
+2026-12-24T22:45:01.100Z INFO  request roles=api,collab,worker requestId=e65ff3f0-c770-4885-8fb5-1dd7606d6899 method=GET route=/* status=200 ms=12
+2026-12-24T22:45:01.101Z INFO  request roles=api,collab,worker requestId=3d89eec7-b135-41f5-9be4-d7f48558a3e3 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.101Z INFO  request roles=api,collab,worker requestId=8613656a-acf2-406c-b11a-757f5adf9da3 method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.102Z INFO  request roles=api,collab,worker requestId=2bfed440-f4c8-4952-b5c7-8dfc818d9ca5 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.103Z INFO  request roles=api,collab,worker requestId=33c95c0c-e3f1-491c-a8a4-a8487cb5d24e method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.106Z INFO  request roles=api,collab,worker requestId=e3e9a3a5-21cb-4c08-97f2-d165061c489d method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.113Z INFO  request roles=api,collab,worker requestId=62b43e6b-bb3d-4a51-b5c3-78591469738e method=GET route=/* status=200 ms=12
+2026-12-24T22:45:01.113Z INFO  request roles=api,collab,worker requestId=52579062-ceb4-4d34-b5ca-8acc40bb0be5 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.115Z INFO  request roles=api,collab,worker requestId=3ae913f2-972f-43cc-97e8-479f411cef87 method=GET route=/* status=200 ms=12
+2026-12-24T22:45:01.116Z INFO  request roles=api,collab,worker requestId=edf9c9e1-49b5-457c-ae81-2b6782c33d59 method=GET route=/* status=200 ms=9
+2026-12-24T22:45:01.116Z INFO  request roles=api,collab,worker requestId=f8722540-0d3d-4908-9fc4-7c3a2b0089a2 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.119Z INFO  request roles=api,collab,worker requestId=f22b01de-d2eb-4b7a-ac4d-eaa9fb74564d method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.123Z INFO  request roles=api,collab,worker requestId=91cad48c-4ddf-4fef-80c6-c9518dad0b7d method=GET route=/* status=200 ms=9
+2026-12-24T22:45:01.124Z INFO  request roles=api,collab,worker requestId=d4db7c60-66bd-4f23-8f42-64e880d8b085 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.126Z INFO  request roles=api,collab,worker requestId=939e74e9-986a-429b-a5ab-7df6141ff5c1 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.127Z INFO  request roles=api,collab,worker requestId=a8cfc9ed-f2a5-42e0-88dd-d0b18e0f7b34 method=GET route=/* status=200 ms=9
+2026-12-24T22:45:01.130Z INFO  request roles=api,collab,worker requestId=ec7cad65-01d0-4b6d-ac98-61aeabbf6806 method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.130Z INFO  request roles=api,collab,worker requestId=91c6962a-c1e6-4bb4-a6c7-00a77c0b1cfb method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.147Z INFO  request roles=api,collab,worker requestId=f62bf60f-b44d-42fd-a50b-213e27d823b0 method=GET route=/* status=200 ms=23
+2026-12-24T22:45:01.150Z INFO  request roles=api,collab,worker requestId=9315cc1b-1ea8-47c6-b8a6-8ce8544ff717 method=GET route=/* status=200 ms=25
+2026-12-24T22:45:01.152Z INFO  request roles=api,collab,worker requestId=f3493616-ec94-456c-a868-0879f012d5a9 method=GET route=/* status=200 ms=24
+2026-12-24T22:45:01.153Z INFO  request roles=api,collab,worker requestId=4e5f43f4-6443-4167-b53a-b92b38f1c411 method=GET route=/* status=200 ms=19
+2026-12-24T22:45:01.153Z INFO  request roles=api,collab,worker requestId=bd504da6-58c4-4cb4-ac20-29f57dee3fdb method=GET route=/* status=200 ms=23
+2026-12-24T22:45:01.153Z INFO  request roles=api,collab,worker requestId=61828978-a385-4b80-ac15-c1e3a4145692 method=GET route=/* status=200 ms=20
+2026-12-24T22:45:01.160Z INFO  request roles=api,collab,worker requestId=caff7b51-04dd-4003-bacd-ed326bfbdbdf method=GET route=/* status=200 ms=9
+2026-12-24T22:45:01.161Z INFO  request roles=api,collab,worker requestId=2835e7bc-ebe4-45ee-acaa-420a70fdca03 method=GET route=/* status=200 ms=12
+2026-12-24T22:45:01.165Z INFO  request roles=api,collab,worker requestId=903621a9-8362-46a9-8060-fe3dd84213ca method=GET route=/workspace-api/emergency-stop status=200 ms=2
+2026-12-24T22:45:01.166Z INFO  request roles=api,collab,worker requestId=d6690cff-94a8-47b6-817e-dc2abb13c7f2 method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.166Z INFO  request roles=api,collab,worker requestId=ae51d7fe-a8d6-4349-a252-0c3340943e92 method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.166Z INFO  request roles=api,collab,worker requestId=eb2410b7-3ec3-491e-b2ee-abf4a13abb7d method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.168Z INFO  request roles=api,collab,worker requestId=f4d5315b-c886-4fff-95f6-3ecb45d9a148 method=GET route=/* status=200 ms=12
+2026-12-24T22:45:01.172Z INFO  request roles=api,collab,worker requestId=f9fdc50e-46d0-47f7-a747-ef701d65ebe7 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:01.188Z INFO  request roles=api,collab,worker requestId=19a77a3e-874e-4691-801a-6192c6084f2b method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.196Z INFO  request roles=api,collab,worker requestId=6650a56d-63e7-4917-9d44-4dcb205c3532 method=GET route=/* status=200 ms=13
+2026-12-24T22:45:01.197Z INFO  request roles=api,collab,worker requestId=d32d93b2-9f70-4e37-84bd-dbd406b264f5 method=GET route=/* status=200 ms=12
+2026-12-24T22:45:01.198Z INFO  request roles=api,collab,worker requestId=9c73ba98-7d2a-4701-a9ec-7cf0dd46e82c method=GET route=/* status=200 ms=14
+2026-12-24T22:45:01.199Z INFO  request roles=api,collab,worker requestId=52078c45-3235-42a9-9f70-c6d5821bf322 method=GET route=/* status=200 ms=14
+2026-12-24T22:45:01.199Z INFO  request roles=api,collab,worker requestId=a8465b6b-0ef6-431a-8678-3f052ab2bd4d method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.201Z INFO  request roles=api,collab,worker requestId=4aa87573-f849-4bc6-bcfc-b2f34daeac4f method=GET route=/* status=200 ms=12
+2026-12-24T22:45:01.203Z INFO  request roles=api,collab,worker requestId=3c94b89b-1234-4bfa-99f4-9b40fac9711f method=GET route=/* status=304 ms=1
+2026-12-24T22:45:01.205Z INFO  request roles=api,collab,worker requestId=6e609dbe-6ce4-432e-8c59-786f76215e26 method=GET route=/* status=200 ms=8
+2026-12-24T22:45:01.214Z INFO  capability roles=api,collab,worker requestId=2efeac43-86b0-47e6-8aa5-bf3bf6059084 capability=chat.status.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.215Z INFO  request roles=api,collab,worker requestId=2efeac43-86b0-47e6-8aa5-bf3bf6059084 method=POST route=/workspace-api/capabilities/chat.status.get status=200 ms=3
+2026-12-24T22:45:01.225Z INFO  capability roles=api,collab,worker requestId=9864fe82-a599-40bf-a517-501de3179e7b capability=copilot.agent.conversation.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.226Z INFO  request roles=api,collab,worker requestId=9864fe82-a599-40bf-a517-501de3179e7b method=POST route=/workspace-api/capabilities/copilot.agent.conversation.get status=200 ms=4
+2026-12-24T22:45:01.251Z INFO  capability roles=api,collab,worker requestId=bc5e85ee-ae04-4ee7-98bd-f867e5627b3a capability=projects.identity.me channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.252Z INFO  request roles=api,collab,worker requestId=bc5e85ee-ae04-4ee7-98bd-f867e5627b3a method=POST route=/workspace-api/capabilities/projects.identity.me status=200 ms=4
+2026-12-24T22:45:01.345Z INFO  capability roles=api,collab,worker requestId=b730f54d-6410-4ab2-9e92-7944ddad595d capability=chat.conversation.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.345Z INFO  request roles=api,collab,worker requestId=b730f54d-6410-4ab2-9e92-7944ddad595d method=POST route=/workspace-api/capabilities/chat.conversation.get status=200 ms=8
+2026-12-24T22:45:01.354Z INFO  capability roles=api,collab,worker requestId=b770df36-e066-4f7c-8734-686b0bf206df capability=chat.invitation.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.354Z INFO  request roles=api,collab,worker requestId=b770df36-e066-4f7c-8734-686b0bf206df method=POST route=/workspace-api/capabilities/chat.invitation.list status=200 ms=3
+2026-12-24T22:45:01.358Z INFO  capability roles=api,collab,worker requestId=462ddbd1-ee52-4f3b-ae90-aa3d39121c02 capability=translation.status.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.359Z INFO  request roles=api,collab,worker requestId=462ddbd1-ee52-4f3b-ae90-aa3d39121c02 method=POST route=/workspace-api/capabilities/translation.status.get status=200 ms=4
+2026-12-24T22:45:01.360Z INFO  capability roles=api,collab,worker requestId=986e0662-2795-4dab-a967-cf4c9a081c1b capability=chat.agent.home channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.361Z INFO  request roles=api,collab,worker requestId=986e0662-2795-4dab-a967-cf4c9a081c1b method=POST route=/workspace-api/capabilities/chat.agent.home status=200 ms=2
+2026-12-24T22:45:01.363Z INFO  capability roles=api,collab,worker requestId=9c025f5a-43e4-43a6-8206-b8e15f05e777 capability=chat.section.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.363Z INFO  request roles=api,collab,worker requestId=9c025f5a-43e4-43a6-8206-b8e15f05e777 method=POST route=/workspace-api/capabilities/chat.section.list status=200 ms=2
+2026-12-24T22:45:01.376Z INFO  capability roles=api,collab,worker requestId=035ea0d1-c61d-4de7-9c48-06619e1324c1 capability=chat.conversation.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.376Z INFO  request roles=api,collab,worker requestId=035ea0d1-c61d-4de7-9c48-06619e1324c1 method=POST route=/workspace-api/capabilities/chat.conversation.list status=200 ms=13
+2026-12-24T22:45:01.379Z INFO  capability roles=api,collab,worker requestId=26b87340-f94f-42d5-96fb-0dd5cde6454a capability=chat.preference.update channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.380Z INFO  request roles=api,collab,worker requestId=26b87340-f94f-42d5-96fb-0dd5cde6454a method=POST route=/workspace-api/capabilities/chat.preference.update status=200 ms=3
+2026-12-24T22:45:01.389Z INFO  capability roles=api,collab,worker requestId=f08c7549-c3e9-4fa5-a405-a2956e2c99e5 capability=chat.message.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.390Z INFO  request roles=api,collab,worker requestId=f08c7549-c3e9-4fa5-a405-a2956e2c99e5 method=POST route=/workspace-api/capabilities/chat.message.list status=200 ms=9
+2026-12-24T22:45:01.393Z INFO  capability roles=api,collab,worker requestId=aaf211c7-df4a-47ee-9781-83865c3a9a46 capability=copilot.agent.conversation.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.394Z INFO  request roles=api,collab,worker requestId=aaf211c7-df4a-47ee-9781-83865c3a9a46 method=POST route=/workspace-api/capabilities/copilot.agent.conversation.get status=200 ms=2
+2026-12-24T22:45:01.397Z INFO  capability roles=api,collab,worker requestId=0b42f682-4b6b-4b62-a35c-eb0510169945 capability=copilot.agent.conversation.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.397Z INFO  request roles=api,collab,worker requestId=0b42f682-4b6b-4b62-a35c-eb0510169945 method=POST route=/workspace-api/capabilities/copilot.agent.conversation.get status=200 ms=3
+2026-12-24T22:45:01.402Z INFO  capability roles=api,collab,worker requestId=12613730-840a-466d-8cbf-228f39cc1ece capability=contacts.addressbook.resolve channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.402Z INFO  request roles=api,collab,worker requestId=12613730-840a-466d-8cbf-228f39cc1ece method=POST route=/workspace-api/capabilities/contacts.addressbook.resolve status=200 ms=5
+2026-12-24T22:45:01.406Z INFO  capability roles=api,collab,worker requestId=595dab9c-3074-4673-b3b2-eab7a3bdb26a capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.406Z INFO  request roles=api,collab,worker requestId=595dab9c-3074-4673-b3b2-eab7a3bdb26a method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:01.411Z INFO  capability roles=api,collab,worker requestId=4ee3cdbf-29de-4f32-a0a4-b65c8e29fd6c capability=chat.conversation.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.412Z INFO  capability roles=api,collab,worker requestId=4ee3cdbf-29de-4f32-a0a4-b65c8e29fd6c capability=projects.identity.me channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.412Z INFO  request roles=api,collab,worker requestId=4ee3cdbf-29de-4f32-a0a4-b65c8e29fd6c method=POST route=/workspace-api/capabilities/projects.identity.me status=200 ms=6
+2026-12-24T22:45:01.414Z INFO  request roles=api,collab,worker requestId=c8e46582-36f6-4403-be2b-7d3c945a846d method=GET route=/* status=200 ms=174
+2026-12-24T22:45:01.419Z INFO  request roles=api,collab,worker requestId=613844e4-15f2-477f-8d48-b63cda3a9453 method=GET route=/* status=304 ms=5
+2026-12-24T22:45:01.419Z INFO  request roles=api,collab,worker requestId=a903e0c6-662f-42b8-8de6-eaa47f035c30 method=GET route=/* status=304 ms=6
+2026-12-24T22:45:01.420Z INFO  capability roles=api,collab,worker requestId=312d481b-1501-4f09-be77-bffa49b04c72 capability=copilot.agent.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.420Z INFO  capability roles=api,collab,worker requestId=14cb8de6-58a2-4dce-bcd2-c27130e85180 capability=copilot.agent.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.420Z INFO  request roles=api,collab,worker requestId=312d481b-1501-4f09-be77-bffa49b04c72 method=POST route=/workspace-api/capabilities/copilot.agent.get status=200 ms=194
+2026-12-24T22:45:01.420Z INFO  request roles=api,collab,worker requestId=14cb8de6-58a2-4dce-bcd2-c27130e85180 method=POST route=/workspace-api/capabilities/copilot.agent.get status=200 ms=18
+2026-12-24T22:45:01.421Z INFO  request roles=api,collab,worker requestId=7e2182ac-1795-43af-9424-e99dab0f5848 method=GET route=/* status=304 ms=6
+2026-12-24T22:45:01.423Z INFO  request roles=api,collab,worker requestId=a3da2acb-efba-4383-ab6d-58d52e00021a method=GET route=/* status=200 ms=5
+2026-12-24T22:45:01.424Z INFO  request roles=api,collab,worker requestId=145fe222-08f2-413f-b507-9103c15f2b84 method=GET route=/* status=200 ms=3
+2026-12-24T22:45:01.425Z INFO  request roles=api,collab,worker requestId=d2763cf6-36bb-435c-b92e-f47ec25e9a05 method=GET route=/* status=200 ms=3
+2026-12-24T22:45:01.446Z INFO  request roles=api,collab,worker requestId=dfdaffd2-6867-4768-b649-5879432d5eda method=GET route=/* status=200 ms=12
+2026-12-24T22:45:01.447Z INFO  request roles=api,collab,worker requestId=661ca7b6-5880-4a47-b44f-f939576037f9 method=GET route=/* status=200 ms=13
+2026-12-24T22:45:01.447Z INFO  request roles=api,collab,worker requestId=355bfe29-5acd-40e6-b55f-c9c6958d6c00 method=GET route=/* status=200 ms=13
+2026-12-24T22:45:01.469Z INFO  capability roles=api,collab,worker requestId=2ee47ee2-201f-4cd9-8630-6422932ec9c2 capability=chat.forwardrule.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.470Z INFO  request roles=api,collab,worker requestId=2ee47ee2-201f-4cd9-8630-6422932ec9c2 method=POST route=/workspace-api/capabilities/chat.forwardrule.list status=200 ms=4
+2026-12-24T22:45:01.479Z INFO  request roles=api,collab,worker requestId=44b504f6-7463-4772-aeb0-3c0bb761c2a8 method=GET route=/* status=200 ms=4
+2026-12-24T22:45:01.479Z INFO  request roles=api,collab,worker requestId=07d9a716-d2dc-4591-8d14-9834e89eb598 method=GET route=/* status=200 ms=5
+2026-12-24T22:45:01.479Z INFO  request roles=api,collab,worker requestId=8ce2b32c-59db-4b44-9683-79fdd938478e method=GET route=/* status=200 ms=4
+2026-12-24T22:45:01.479Z INFO  request roles=api,collab,worker requestId=c139431f-ed0f-4070-80d5-df16cf7d1865 method=GET route=/* status=200 ms=4
+2026-12-24T22:45:01.479Z INFO  request roles=api,collab,worker requestId=cebd7bc8-9b0f-4451-b0fd-ce667e95474a method=GET route=/* status=200 ms=5
+2026-12-24T22:45:01.480Z INFO  request roles=api,collab,worker requestId=dc7b2622-08e1-4e8a-b1cc-a7e1d9a0f2af method=GET route=/* status=200 ms=5
+2026-12-24T22:45:01.491Z INFO  request roles=api,collab,worker requestId=c99d7ff9-10d1-4198-9083-aeb56aeb7793 method=GET route=/* status=200 ms=8
+2026-12-24T22:45:01.491Z INFO  request roles=api,collab,worker requestId=b6066ea5-75ed-40e5-8349-31e41ebd5056 method=GET route=/* status=200 ms=8
+2026-12-24T22:45:01.491Z INFO  request roles=api,collab,worker requestId=2792ab91-24d2-4141-b86f-54d173fae173 method=GET route=/* status=200 ms=8
+2026-12-24T22:45:01.492Z INFO  request roles=api,collab,worker requestId=92b48081-eb48-4cdb-aa69-67b24fdcf887 method=GET route=/* status=200 ms=6
+2026-12-24T22:45:01.492Z INFO  request roles=api,collab,worker requestId=2ce5b5da-99ad-4c3b-aa22-79a896f31f96 method=GET route=/* status=200 ms=7
+2026-12-24T22:45:01.493Z INFO  request roles=api,collab,worker requestId=6851579d-d6b4-4019-9f8f-be3c2f8b61bb method=GET route=/* status=200 ms=11
+2026-12-24T22:45:01.506Z INFO  capability roles=api,collab,worker requestId=d7e3d03f-694f-4b77-9bc9-d741eea9ee80 capability=contacts.addressbook.resolve channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.507Z INFO  request roles=api,collab,worker requestId=d7e3d03f-694f-4b77-9bc9-d741eea9ee80 method=POST route=/workspace-api/capabilities/contacts.addressbook.resolve status=200 ms=12
+2026-12-24T22:45:01.535Z INFO  capability roles=api,collab,worker requestId=fa111f31-183d-490c-9052-4d85962a7d44 capability=chat.message.cards channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.536Z INFO  request roles=api,collab,worker requestId=fa111f31-183d-490c-9052-4d85962a7d44 method=POST route=/workspace-api/capabilities/chat.message.cards status=200 ms=28
+2026-12-24T22:45:01.538Z INFO  capability roles=api,collab,worker requestId=c1a2adac-3fda-44c4-970d-877bbbcf9db1 capability=notifications.mention.pending channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.538Z INFO  request roles=api,collab,worker requestId=c1a2adac-3fda-44c4-970d-877bbbcf9db1 method=POST route=/workspace-api/capabilities/notifications.mention.pending status=200 ms=2
+2026-12-24T22:45:01.540Z INFO  request roles=api,collab,worker requestId=0ad1e4ec-84fb-4460-a06c-eb0ec8577a73 method=GET route=/workspace-api/agent-faces/v1/:shape/:color/:eyes/:state.png status=200 ms=1
+2026-12-24T22:45:01.543Z INFO  request roles=api,collab,worker requestId=512da6a2-3e11-46d2-aec3-fda4c27f724c method=GET route=/* status=304 ms=7
+2026-12-24T22:45:01.543Z INFO  request roles=api,collab,worker requestId=b4bc2b67-4634-4648-8a93-899e7f4152a4 method=GET route=/* status=200 ms=36
+2026-12-24T22:45:01.568Z INFO  capability roles=api,collab,worker requestId=16a10f41-c625-422a-9523-4f9774878c1c capability=models.voice.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:01.568Z INFO  request roles=api,collab,worker requestId=16a10f41-c625-422a-9523-4f9774878c1c method=POST route=/workspace-api/capabilities/models.voice.get status=200 ms=4
+2026-12-24T22:45:01.571Z INFO  request roles=api,collab,worker requestId=4f07352b-1ff5-46e2-a9e4-9e4863c1555b method=GET route=/* status=200 ms=31
+2026-12-24T22:45:01.575Z INFO  request roles=api,collab,worker requestId=9ad200f9-de5c-42cc-972a-8dbe0df9ec50 method=GET route=/* status=200 ms=29
+2026-12-24T22:45:01.670Z INFO  request roles=api,collab,worker requestId=6720a1d7-2000-4bfa-987c-21211b496c1e method=GET route=/workspace-api/files status=200 ms=4
+2026-12-24T22:45:03.354Z INFO  capability roles=api,collab,worker requestId=f240d616-2162-47bd-a769-d1a487fa902f capability=calendar.event.get channel=automation outcome=done workspace=default actor=local-user
+2026-12-24T22:45:03.356Z INFO  capability roles=api,collab,worker requestId=e281b263-5c9a-4b7a-83f0-ac74dac0cbf1 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:03.357Z INFO  request roles=api,collab,worker requestId=e281b263-5c9a-4b7a-83f0-ac74dac0cbf1 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:03.370Z INFO  capability roles=api,collab,worker requestId=7b903fbf-5082-47c7-9e3a-d8c27adf19ef capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:03.371Z INFO  request roles=api,collab,worker requestId=7b903fbf-5082-47c7-9e3a-d8c27adf19ef method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:03.375Z INFO  capability roles=api,collab,worker requestId=659301bb-b9d9-45a0-8194-5e77da800981 capability=notifications.notification.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:03.375Z INFO  request roles=api,collab,worker requestId=659301bb-b9d9-45a0-8194-5e77da800981 method=POST route=/workspace-api/capabilities/notifications.notification.list status=200 ms=5
+2026-12-24T22:45:03.378Z INFO  capability roles=api,collab,worker requestId=985d61e7-cb6d-47b9-bff1-7a5c422e40cf capability=notifications.attention.preferences.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:03.379Z INFO  request roles=api,collab,worker requestId=985d61e7-cb6d-47b9-bff1-7a5c422e40cf method=POST route=/workspace-api/capabilities/notifications.attention.preferences.get status=200 ms=3
+2026-12-24T22:45:03.383Z INFO  capability roles=api,collab,worker requestId=2d7c2cb1-5ed1-454a-80a2-29d725baf649 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:03.384Z INFO  request roles=api,collab,worker requestId=2d7c2cb1-5ed1-454a-80a2-29d725baf649 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=3
+2026-12-24T22:45:03.388Z INFO  capability roles=api,collab,worker requestId=c558f8da-790a-4348-893e-167edbb0da73 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:03.388Z INFO  request roles=api,collab,worker requestId=c558f8da-790a-4348-893e-167edbb0da73 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=3
+2026-12-24T22:45:03.478Z INFO  capability roles=api,collab,worker requestId=d4c14645-8554-4288-b42c-f94f552c4538 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:03.478Z INFO  request roles=api,collab,worker requestId=d4c14645-8554-4288-b42c-f94f552c4538 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=3
+2026-12-24T22:45:04.183Z INFO  capability roles=api,collab,worker requestId=f273258d-92f8-429a-a9d0-b47a46f560af capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:04.183Z INFO  request roles=api,collab,worker requestId=f273258d-92f8-429a-a9d0-b47a46f560af method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:04.194Z INFO  capability roles=api,collab,worker requestId=40ba544b-d553-473c-b5ae-90205c356d9a capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:04.194Z INFO  request roles=api,collab,worker requestId=40ba544b-d553-473c-b5ae-90205c356d9a method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:04.196Z INFO  capability roles=api,collab,worker requestId=041d71c0-958c-4a5f-9098-f652b57e25fe capability=notifications.notification.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:04.196Z INFO  request roles=api,collab,worker requestId=041d71c0-958c-4a5f-9098-f652b57e25fe method=POST route=/workspace-api/capabilities/notifications.notification.list status=200 ms=2
+2026-12-24T22:45:04.198Z INFO  capability roles=api,collab,worker requestId=6459018c-e7fb-4ff0-945d-ba2634249e8a capability=notifications.attention.preferences.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:04.198Z INFO  request roles=api,collab,worker requestId=6459018c-e7fb-4ff0-945d-ba2634249e8a method=POST route=/workspace-api/capabilities/notifications.attention.preferences.get status=200 ms=2
+2026-12-24T22:45:04.203Z INFO  capability roles=api,collab,worker requestId=6d416bec-edc1-4d67-81ab-77ad71222bd9 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:04.203Z INFO  request roles=api,collab,worker requestId=6d416bec-edc1-4d67-81ab-77ad71222bd9 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=3
+2026-12-24T22:45:04.205Z INFO  capability roles=api,collab,worker requestId=b5697406-0b43-4f00-b312-9cc6a0134466 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:04.206Z INFO  request roles=api,collab,worker requestId=b5697406-0b43-4f00-b312-9cc6a0134466 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=2
+2026-12-24T22:45:04.302Z INFO  capability roles=api,collab,worker requestId=2dc81542-1903-4a92-9b55-6d7f3cc339ed capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:04.302Z INFO  request roles=api,collab,worker requestId=2dc81542-1903-4a92-9b55-6d7f3cc339ed method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:04.970Z INFO  capability roles=api,collab,worker requestId=eb18c21f-e5d5-4340-b4b2-4957bcb52623 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:04.971Z INFO  request roles=api,collab,worker requestId=eb18c21f-e5d5-4340-b4b2-4957bcb52623 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:04.977Z INFO  capability roles=api,collab,worker requestId=e36ebdd4-713f-4262-ace8-479885dbd32c capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:04.977Z INFO  request roles=api,collab,worker requestId=e36ebdd4-713f-4262-ace8-479885dbd32c method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:04.979Z INFO  capability roles=api,collab,worker requestId=b26a42a9-5c18-40b8-bd00-18ee03d332b1 capability=notifications.notification.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:04.979Z INFO  request roles=api,collab,worker requestId=b26a42a9-5c18-40b8-bd00-18ee03d332b1 method=POST route=/workspace-api/capabilities/notifications.notification.list status=200 ms=2
+2026-12-24T22:45:04.981Z INFO  capability roles=api,collab,worker requestId=5d285b5f-40ac-448e-ab5c-d979f360a4ee capability=notifications.attention.preferences.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:04.981Z INFO  request roles=api,collab,worker requestId=5d285b5f-40ac-448e-ab5c-d979f360a4ee method=POST route=/workspace-api/capabilities/notifications.attention.preferences.get status=200 ms=2
+2026-12-24T22:45:04.985Z INFO  capability roles=api,collab,worker requestId=a313663a-1d2f-492c-b8a9-cada46c3adde capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:04.985Z INFO  request roles=api,collab,worker requestId=a313663a-1d2f-492c-b8a9-cada46c3adde method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=2
+2026-12-24T22:45:04.987Z INFO  capability roles=api,collab,worker requestId=0025251a-9869-42c7-91be-ad55454e23ff capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:04.987Z INFO  request roles=api,collab,worker requestId=0025251a-9869-42c7-91be-ad55454e23ff method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=1
+2026-12-24T22:45:05.085Z INFO  capability roles=api,collab,worker requestId=df4ca277-771a-4dd9-aa3a-b8abf7c5554e capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.086Z INFO  request roles=api,collab,worker requestId=df4ca277-771a-4dd9-aa3a-b8abf7c5554e method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:05.197Z INFO  capability roles=api,collab,worker requestId=6b1f972f-0d6b-42a5-bb46-b54ac663d7c8 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.197Z INFO  request roles=api,collab,worker requestId=6b1f972f-0d6b-42a5-bb46-b54ac663d7c8 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:05.205Z INFO  capability roles=api,collab,worker requestId=9ad2f313-1bce-47c3-9032-259d538e8ab2 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.205Z INFO  request roles=api,collab,worker requestId=9ad2f313-1bce-47c3-9032-259d538e8ab2 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:05.207Z INFO  capability roles=api,collab,worker requestId=5bc98616-c081-4c05-bcd0-012fd8e69463 capability=notifications.notification.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.207Z INFO  request roles=api,collab,worker requestId=5bc98616-c081-4c05-bcd0-012fd8e69463 method=POST route=/workspace-api/capabilities/notifications.notification.list status=200 ms=2
+2026-12-24T22:45:05.209Z INFO  capability roles=api,collab,worker requestId=a333b117-2c8e-4a61-86b5-326d227e4743 capability=notifications.attention.preferences.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.209Z INFO  request roles=api,collab,worker requestId=a333b117-2c8e-4a61-86b5-326d227e4743 method=POST route=/workspace-api/capabilities/notifications.attention.preferences.get status=200 ms=2
+2026-12-24T22:45:05.216Z INFO  capability roles=api,collab,worker requestId=ac0ef684-1c4b-4bd7-9125-31b3a24afc85 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.216Z INFO  request roles=api,collab,worker requestId=ac0ef684-1c4b-4bd7-9125-31b3a24afc85 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=3
+2026-12-24T22:45:05.218Z INFO  capability roles=api,collab,worker requestId=9e3bec3a-2184-4274-9204-13bb0ac2217f capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.218Z INFO  request roles=api,collab,worker requestId=9e3bec3a-2184-4274-9204-13bb0ac2217f method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=2
+2026-12-24T22:45:05.315Z INFO  capability roles=api,collab,worker requestId=e3bbf430-41d6-4ec1-b69f-82ce19e8498f capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.315Z INFO  request roles=api,collab,worker requestId=e3bbf430-41d6-4ec1-b69f-82ce19e8498f method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:05.361Z INFO  capability roles=api,collab,worker requestId=fe84104a-f599-4306-9758-c7c8aae9e935 capability=calendar.event.get channel=automation outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.640Z INFO  capability roles=api,collab,worker requestId=ff81ae1d-a251-4c71-8f82-8a366839e251 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.640Z INFO  request roles=api,collab,worker requestId=ff81ae1d-a251-4c71-8f82-8a366839e251 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:05.645Z INFO  capability roles=api,collab,worker requestId=9c515ab1-9ba2-4886-b5da-9e86b304ad33 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.646Z INFO  request roles=api,collab,worker requestId=9c515ab1-9ba2-4886-b5da-9e86b304ad33 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:05.648Z INFO  capability roles=api,collab,worker requestId=d8f7457c-0581-4aa0-a8a4-a112963884a8 capability=notifications.notification.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.648Z INFO  request roles=api,collab,worker requestId=d8f7457c-0581-4aa0-a8a4-a112963884a8 method=POST route=/workspace-api/capabilities/notifications.notification.list status=200 ms=2
+2026-12-24T22:45:05.650Z INFO  capability roles=api,collab,worker requestId=1b05607b-e60b-4480-ad28-2fb4a56087fa capability=notifications.attention.preferences.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.650Z INFO  request roles=api,collab,worker requestId=1b05607b-e60b-4480-ad28-2fb4a56087fa method=POST route=/workspace-api/capabilities/notifications.attention.preferences.get status=200 ms=2
+2026-12-24T22:45:05.657Z INFO  capability roles=api,collab,worker requestId=5864a37f-dc5f-4cc0-9204-01302a3fa6c3 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.657Z INFO  request roles=api,collab,worker requestId=5864a37f-dc5f-4cc0-9204-01302a3fa6c3 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=3
+2026-12-24T22:45:05.659Z INFO  capability roles=api,collab,worker requestId=9ee69be6-3a61-4afb-b2ec-e4ab2f993dd9 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.660Z INFO  request roles=api,collab,worker requestId=9ee69be6-3a61-4afb-b2ec-e4ab2f993dd9 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=2
+2026-12-24T22:45:05.760Z INFO  capability roles=api,collab,worker requestId=425c0e2a-441b-44f0-b035-3df908fa5b57 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.760Z INFO  request roles=api,collab,worker requestId=425c0e2a-441b-44f0-b035-3df908fa5b57 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:05.895Z INFO  capability roles=api,collab,worker requestId=b6475173-11bf-457a-8657-74c4c03aa0df capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.895Z INFO  request roles=api,collab,worker requestId=b6475173-11bf-457a-8657-74c4c03aa0df method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:05.901Z INFO  capability roles=api,collab,worker requestId=ecc98ab1-d272-4640-9ec9-27f7d53c3b58 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.902Z INFO  request roles=api,collab,worker requestId=ecc98ab1-d272-4640-9ec9-27f7d53c3b58 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:05.904Z INFO  capability roles=api,collab,worker requestId=97f9b985-c536-4f0e-9633-09701e424a63 capability=notifications.notification.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.904Z INFO  request roles=api,collab,worker requestId=97f9b985-c536-4f0e-9633-09701e424a63 method=POST route=/workspace-api/capabilities/notifications.notification.list status=200 ms=2
+2026-12-24T22:45:05.907Z INFO  capability roles=api,collab,worker requestId=d2054cc2-0880-4de5-8561-0f033fff0f34 capability=notifications.attention.preferences.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.907Z INFO  request roles=api,collab,worker requestId=d2054cc2-0880-4de5-8561-0f033fff0f34 method=POST route=/workspace-api/capabilities/notifications.attention.preferences.get status=200 ms=2
+2026-12-24T22:45:05.910Z INFO  capability roles=api,collab,worker requestId=6bfb706e-55b8-402d-9a8b-4f0b0ce3a195 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.910Z INFO  request roles=api,collab,worker requestId=6bfb706e-55b8-402d-9a8b-4f0b0ce3a195 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=2
+2026-12-24T22:45:05.912Z INFO  capability roles=api,collab,worker requestId=2bc9bb17-b30e-4c4f-a2da-04570bc74e35 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:05.913Z INFO  request roles=api,collab,worker requestId=2bc9bb17-b30e-4c4f-a2da-04570bc74e35 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=2
+2026-12-24T22:45:06.010Z INFO  capability roles=api,collab,worker requestId=b0468c03-e69c-4fdb-98d8-3df8e0a7b46c capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:06.011Z INFO  request roles=api,collab,worker requestId=b0468c03-e69c-4fdb-98d8-3df8e0a7b46c method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:06.193Z INFO  capability roles=api,collab,worker requestId=fe84104a-f599-4306-9758-c7c8aae9e935 capability=calendar.event.get channel=automation outcome=done workspace=default actor=local-user
+2026-12-24T22:45:06.567Z INFO  capability roles=api,collab,worker requestId=f240d616-2162-47bd-a769-d1a487fa902f capability=calendar.event.get channel=automation outcome=done workspace=default actor=local-user
+2026-12-24T22:45:06.839Z INFO  capability roles=api,collab,worker requestId=e0c4f1ea-32c9-48b1-98f2-6f5a36e7564d capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:06.840Z INFO  request roles=api,collab,worker requestId=e0c4f1ea-32c9-48b1-98f2-6f5a36e7564d method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:06.846Z INFO  capability roles=api,collab,worker requestId=ebfeed74-1bbc-478c-9bb5-0b3a75491df9 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:06.846Z INFO  request roles=api,collab,worker requestId=ebfeed74-1bbc-478c-9bb5-0b3a75491df9 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:06.849Z INFO  capability roles=api,collab,worker requestId=87953311-1818-4d31-a74c-3d84047a6208 capability=notifications.notification.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:06.849Z INFO  request roles=api,collab,worker requestId=87953311-1818-4d31-a74c-3d84047a6208 method=POST route=/workspace-api/capabilities/notifications.notification.list status=200 ms=3
+2026-12-24T22:45:06.852Z INFO  capability roles=api,collab,worker requestId=a41abed4-0faa-44e4-b070-4d16d6bb3706 capability=notifications.attention.preferences.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:06.852Z INFO  request roles=api,collab,worker requestId=a41abed4-0faa-44e4-b070-4d16d6bb3706 method=POST route=/workspace-api/capabilities/notifications.attention.preferences.get status=200 ms=3
+2026-12-24T22:45:06.855Z INFO  capability roles=api,collab,worker requestId=ca95281c-fbe9-41e0-8a63-e23dd2fdcfa5 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:06.855Z INFO  request roles=api,collab,worker requestId=ca95281c-fbe9-41e0-8a63-e23dd2fdcfa5 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=3
+2026-12-24T22:45:06.858Z INFO  capability roles=api,collab,worker requestId=beb0062d-05a0-4f01-b32b-f8ec73f7e976 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:06.858Z INFO  request roles=api,collab,worker requestId=beb0062d-05a0-4f01-b32b-f8ec73f7e976 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=3
+2026-12-24T22:45:06.966Z INFO  capability roles=api,collab,worker requestId=3429f612-44df-4ffd-86ec-e7cc92e4e0f7 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:06.967Z INFO  request roles=api,collab,worker requestId=3429f612-44df-4ffd-86ec-e7cc92e4e0f7 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:08.206Z INFO  capability roles=api,collab,worker requestId=bbcbf02f-b69a-47e7-8cd6-8fa320b050bd capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.206Z INFO  request roles=api,collab,worker requestId=bbcbf02f-b69a-47e7-8cd6-8fa320b050bd method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:08.222Z INFO  capability roles=api,collab,worker requestId=990f863e-588f-4f6f-a061-1993079c1b53 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.223Z INFO  request roles=api,collab,worker requestId=990f863e-588f-4f6f-a061-1993079c1b53 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:08.224Z INFO  capability roles=api,collab,worker requestId=dac40bc0-164e-41f0-9418-5c115b1b2e9c capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.224Z INFO  request roles=api,collab,worker requestId=dac40bc0-164e-41f0-9418-5c115b1b2e9c method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:08.228Z INFO  capability roles=api,collab,worker requestId=5d62c454-958e-4dcc-8801-fd24c571dc7c capability=notifications.notification.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.228Z INFO  request roles=api,collab,worker requestId=5d62c454-958e-4dcc-8801-fd24c571dc7c method=POST route=/workspace-api/capabilities/notifications.notification.list status=200 ms=4
+2026-12-24T22:45:08.230Z INFO  capability roles=api,collab,worker requestId=3ddfc248-a101-481a-ac56-9d7c7fe704b9 capability=notifications.attention.preferences.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.231Z INFO  request roles=api,collab,worker requestId=3ddfc248-a101-481a-ac56-9d7c7fe704b9 method=POST route=/workspace-api/capabilities/notifications.attention.preferences.get status=200 ms=2
+2026-12-24T22:45:08.232Z INFO  capability roles=api,collab,worker requestId=00e00488-2a1f-405c-8d6b-b3b100a19310 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.232Z INFO  request roles=api,collab,worker requestId=00e00488-2a1f-405c-8d6b-b3b100a19310 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:08.235Z INFO  capability roles=api,collab,worker requestId=ab06289a-3456-4014-8beb-bb00c6c45ddf capability=notifications.notification.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.235Z INFO  request roles=api,collab,worker requestId=ab06289a-3456-4014-8beb-bb00c6c45ddf method=POST route=/workspace-api/capabilities/notifications.notification.list status=200 ms=3
+2026-12-24T22:45:08.241Z INFO  capability roles=api,collab,worker requestId=05c12f02-ee3f-48c5-b553-87f510d7f903 capability=notifications.attention.preferences.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.241Z INFO  request roles=api,collab,worker requestId=05c12f02-ee3f-48c5-b553-87f510d7f903 method=POST route=/workspace-api/capabilities/notifications.attention.preferences.get status=200 ms=2
+2026-12-24T22:45:08.243Z INFO  capability roles=api,collab,worker requestId=482cc32b-be8f-4adc-9541-81a4f5998ebc capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.243Z INFO  request roles=api,collab,worker requestId=482cc32b-be8f-4adc-9541-81a4f5998ebc method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:08.245Z INFO  capability roles=api,collab,worker requestId=7f432baa-0515-425c-834f-ad52e39ec10f capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.245Z INFO  request roles=api,collab,worker requestId=7f432baa-0515-425c-834f-ad52e39ec10f method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=2
+2026-12-24T22:45:08.248Z INFO  capability roles=api,collab,worker requestId=67bd39cb-c3b8-4be9-ad13-b5830e116f08 capability=notifications.notification.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.249Z INFO  request roles=api,collab,worker requestId=67bd39cb-c3b8-4be9-ad13-b5830e116f08 method=POST route=/workspace-api/capabilities/notifications.notification.list status=200 ms=3
+2026-12-24T22:45:08.250Z INFO  capability roles=api,collab,worker requestId=d099da32-d705-46ae-8e84-09ad92868f0f capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.250Z INFO  request roles=api,collab,worker requestId=d099da32-d705-46ae-8e84-09ad92868f0f method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:08.252Z INFO  capability roles=api,collab,worker requestId=f381656f-ffe0-4d96-8a17-ddb148e88dd6 capability=notifications.attention.preferences.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.252Z INFO  request roles=api,collab,worker requestId=f381656f-ffe0-4d96-8a17-ddb148e88dd6 method=POST route=/workspace-api/capabilities/notifications.attention.preferences.get status=200 ms=2
+2026-12-24T22:45:08.253Z INFO  capability roles=api,collab,worker requestId=537b274b-2479-452e-879b-cd755137d79e capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.253Z INFO  request roles=api,collab,worker requestId=537b274b-2479-452e-879b-cd755137d79e method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:08.254Z INFO  capability roles=api,collab,worker requestId=24b8ffcf-c94e-4876-be0d-8da829b6f07e capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.254Z INFO  request roles=api,collab,worker requestId=24b8ffcf-c94e-4876-be0d-8da829b6f07e method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:08.257Z INFO  capability roles=api,collab,worker requestId=48ce43fb-f4aa-426b-ad23-cbc061f47973 capability=notifications.notification.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.257Z INFO  request roles=api,collab,worker requestId=48ce43fb-f4aa-426b-ad23-cbc061f47973 method=POST route=/workspace-api/capabilities/notifications.notification.list status=200 ms=3
+2026-12-24T22:45:08.259Z INFO  capability roles=api,collab,worker requestId=34cec762-27ac-448a-ad6b-0fbe3fd2a482 capability=notifications.attention.preferences.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.259Z INFO  request roles=api,collab,worker requestId=34cec762-27ac-448a-ad6b-0fbe3fd2a482 method=POST route=/workspace-api/capabilities/notifications.attention.preferences.get status=200 ms=2
+2026-12-24T22:45:08.261Z INFO  capability roles=api,collab,worker requestId=7a3e350d-7f02-4937-bff3-9e03e09ac6d1 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.261Z INFO  request roles=api,collab,worker requestId=7a3e350d-7f02-4937-bff3-9e03e09ac6d1 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=2
+2026-12-24T22:45:08.262Z INFO  capability roles=api,collab,worker requestId=f03815c2-ed8d-4063-99ca-f0255fd53e42 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.262Z INFO  request roles=api,collab,worker requestId=f03815c2-ed8d-4063-99ca-f0255fd53e42 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=1
+2026-12-24T22:45:08.264Z INFO  capability roles=api,collab,worker requestId=e34fe0b1-4d9a-43ca-bb7f-15f6d5df3189 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.264Z INFO  request roles=api,collab,worker requestId=e34fe0b1-4d9a-43ca-bb7f-15f6d5df3189 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=1
+2026-12-24T22:45:08.265Z INFO  capability roles=api,collab,worker requestId=85e71668-38ec-4a60-8ea1-6fbfff6db69c capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.265Z INFO  request roles=api,collab,worker requestId=85e71668-38ec-4a60-8ea1-6fbfff6db69c method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=1
+2026-12-24T22:45:08.267Z INFO  capability roles=api,collab,worker requestId=ba613456-9249-4d67-9c90-03d435bbffa8 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.267Z INFO  request roles=api,collab,worker requestId=ba613456-9249-4d67-9c90-03d435bbffa8 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=1
+2026-12-24T22:45:08.268Z INFO  capability roles=api,collab,worker requestId=9025e2a4-487c-40cd-a2b9-58c330495928 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.268Z INFO  request roles=api,collab,worker requestId=9025e2a4-487c-40cd-a2b9-58c330495928 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=1
+2026-12-24T22:45:08.270Z INFO  capability roles=api,collab,worker requestId=eabdc2f0-3378-4880-993f-5bfd6d3c4a2e capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.270Z INFO  request roles=api,collab,worker requestId=eabdc2f0-3378-4880-993f-5bfd6d3c4a2e method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=1
+2026-12-24T22:45:08.351Z INFO  capability roles=api,collab,worker requestId=95f2d95c-0ff0-4704-985b-bf781c4c91d7 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:08.352Z INFO  request roles=api,collab,worker requestId=95f2d95c-0ff0-4704-985b-bf781c4c91d7 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=3
+2026-12-24T22:45:09.215Z INFO  capability roles=api,collab,worker requestId=dfcda92c-78db-4934-97b1-dc1dbec0fb48 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.216Z INFO  request roles=api,collab,worker requestId=dfcda92c-78db-4934-97b1-dc1dbec0fb48 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:09.225Z INFO  capability roles=api,collab,worker requestId=ff0b69f0-7917-4984-8014-ee0f0c19927b capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.226Z INFO  request roles=api,collab,worker requestId=ff0b69f0-7917-4984-8014-ee0f0c19927b method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:09.228Z INFO  capability roles=api,collab,worker requestId=80ea47fd-6d39-4fb0-a534-497ab130f6fb capability=notifications.notification.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.229Z INFO  request roles=api,collab,worker requestId=80ea47fd-6d39-4fb0-a534-497ab130f6fb method=POST route=/workspace-api/capabilities/notifications.notification.list status=200 ms=3
+2026-12-24T22:45:09.231Z INFO  capability roles=api,collab,worker requestId=c3b2edd6-6e2f-4464-a676-8d30df851c53 capability=notifications.attention.preferences.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.231Z INFO  request roles=api,collab,worker requestId=c3b2edd6-6e2f-4464-a676-8d30df851c53 method=POST route=/workspace-api/capabilities/notifications.attention.preferences.get status=200 ms=2
+2026-12-24T22:45:09.232Z INFO  capability roles=api,collab,worker requestId=78091fd7-1b96-442c-b4b2-c48c0e128568 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.232Z INFO  request roles=api,collab,worker requestId=78091fd7-1b96-442c-b4b2-c48c0e128568 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:09.233Z INFO  capability roles=api,collab,worker requestId=ae3dbaec-409b-4f01-afbe-b9b236672ee1 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.233Z INFO  request roles=api,collab,worker requestId=ae3dbaec-409b-4f01-afbe-b9b236672ee1 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:09.234Z INFO  capability roles=api,collab,worker requestId=1d936061-a87d-4233-a53f-82227564a7bc capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.234Z INFO  request roles=api,collab,worker requestId=1d936061-a87d-4233-a53f-82227564a7bc method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:09.237Z INFO  capability roles=api,collab,worker requestId=c51cf61c-e69e-4db1-a12f-49c6a5bf8162 capability=notifications.notification.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.237Z INFO  request roles=api,collab,worker requestId=c51cf61c-e69e-4db1-a12f-49c6a5bf8162 method=POST route=/workspace-api/capabilities/notifications.notification.list status=200 ms=3
+2026-12-24T22:45:09.240Z INFO  capability roles=api,collab,worker requestId=682c537d-908a-4ed1-89e0-64d01ea1d5ee capability=notifications.attention.preferences.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.240Z INFO  request roles=api,collab,worker requestId=682c537d-908a-4ed1-89e0-64d01ea1d5ee method=POST route=/workspace-api/capabilities/notifications.attention.preferences.get status=200 ms=3
+2026-12-24T22:45:09.243Z INFO  capability roles=api,collab,worker requestId=51d0520b-1509-456d-87cc-02e17507e497 capability=notifications.notification.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.243Z INFO  request roles=api,collab,worker requestId=51d0520b-1509-456d-87cc-02e17507e497 method=POST route=/workspace-api/capabilities/notifications.notification.list status=200 ms=3
+2026-12-24T22:45:09.245Z INFO  capability roles=api,collab,worker requestId=cd7cb4bb-b310-4dca-a284-c31866f9c73e capability=notifications.attention.preferences.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.246Z INFO  request roles=api,collab,worker requestId=cd7cb4bb-b310-4dca-a284-c31866f9c73e method=POST route=/workspace-api/capabilities/notifications.attention.preferences.get status=200 ms=2
+2026-12-24T22:45:09.247Z INFO  capability roles=api,collab,worker requestId=e60bf1a9-76af-4f67-a813-e01ad133fb0d capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.247Z INFO  request roles=api,collab,worker requestId=e60bf1a9-76af-4f67-a813-e01ad133fb0d method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:09.248Z INFO  capability roles=api,collab,worker requestId=c4546203-da84-4523-8eb4-254e3764e825 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.248Z INFO  request roles=api,collab,worker requestId=c4546203-da84-4523-8eb4-254e3764e825 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:09.249Z INFO  capability roles=api,collab,worker requestId=77479c23-eff3-4c72-88db-c36b2e5db0f0 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.250Z INFO  request roles=api,collab,worker requestId=77479c23-eff3-4c72-88db-c36b2e5db0f0 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=1
+2026-12-24T22:45:09.252Z INFO  capability roles=api,collab,worker requestId=9940f867-f607-4685-ae8a-4dfed8d33861 capability=notifications.attention.preferences.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.253Z INFO  request roles=api,collab,worker requestId=9940f867-f607-4685-ae8a-4dfed8d33861 method=POST route=/workspace-api/capabilities/notifications.attention.preferences.get status=200 ms=3
+2026-12-24T22:45:09.255Z INFO  capability roles=api,collab,worker requestId=dc1009b1-c2f6-4158-8ff4-5d1ff6e85d77 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.255Z INFO  request roles=api,collab,worker requestId=dc1009b1-c2f6-4158-8ff4-5d1ff6e85d77 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=3
+2026-12-24T22:45:09.258Z INFO  capability roles=api,collab,worker requestId=fd8b9aa8-8ca6-4f8d-881e-ac720905f0d9 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.258Z INFO  request roles=api,collab,worker requestId=fd8b9aa8-8ca6-4f8d-881e-ac720905f0d9 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=2
+2026-12-24T22:45:09.260Z INFO  capability roles=api,collab,worker requestId=8bec9670-4e3c-4563-a514-6d062058e73a capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.260Z INFO  request roles=api,collab,worker requestId=8bec9670-4e3c-4563-a514-6d062058e73a method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=2
+2026-12-24T22:45:09.262Z INFO  capability roles=api,collab,worker requestId=bd0660ef-c19d-487d-bc61-dfa9d475da9c capability=notifications.notification.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.263Z INFO  request roles=api,collab,worker requestId=bd0660ef-c19d-487d-bc61-dfa9d475da9c method=POST route=/workspace-api/capabilities/notifications.notification.list status=200 ms=3
+2026-12-24T22:45:09.269Z INFO  capability roles=api,collab,worker requestId=68cfbb56-d88e-4d75-b2f7-95f4f578d908 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.270Z INFO  request roles=api,collab,worker requestId=68cfbb56-d88e-4d75-b2f7-95f4f578d908 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=3
+2026-12-24T22:45:09.272Z INFO  capability roles=api,collab,worker requestId=2b2b30a9-d4d2-409d-9fc7-bda7308ab49b capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.272Z INFO  request roles=api,collab,worker requestId=2b2b30a9-d4d2-409d-9fc7-bda7308ab49b method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=3
+2026-12-24T22:45:09.275Z INFO  capability roles=api,collab,worker requestId=b53d1b4f-9461-4be1-8f57-389b931e1014 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.275Z INFO  request roles=api,collab,worker requestId=b53d1b4f-9461-4be1-8f57-389b931e1014 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=2
+2026-12-24T22:45:09.277Z INFO  capability roles=api,collab,worker requestId=c14b3cae-cf38-468c-befa-493be5ef592d capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.277Z INFO  request roles=api,collab,worker requestId=c14b3cae-cf38-468c-befa-493be5ef592d method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=2
+2026-12-24T22:45:09.278Z INFO  capability roles=api,collab,worker requestId=0b2c9ebe-26ba-4abd-a708-0d07df10ecce capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.279Z INFO  request roles=api,collab,worker requestId=0b2c9ebe-26ba-4abd-a708-0d07df10ecce method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=2
+2026-12-24T22:45:09.340Z INFO  capability roles=api,collab,worker requestId=6f6e54ff-a4af-4352-ac84-7014b888d239 capability=notifications.notification.count channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:09.340Z INFO  request roles=api,collab,worker requestId=6f6e54ff-a4af-4352-ac84-7014b888d239 method=POST route=/workspace-api/capabilities/notifications.notification.count status=200 ms=2
+2026-12-24T22:45:18.102Z INFO  capability roles=api,collab,worker requestId=8becca8f-d49f-45f7-801a-15c2e91ee7c6 capability=notifications.attention.nextcard channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:18.103Z INFO  request roles=api,collab,worker requestId=8becca8f-d49f-45f7-801a-15c2e91ee7c6 method=POST route=/workspace-api/capabilities/notifications.attention.nextcard status=200 ms=3
+2026-12-24T22:45:23.013Z INFO  request roles=api,collab,worker requestId=aeb0933e-2d4b-40b8-971e-d6b66afca5e3 method=GET route=/workspace-api/session status=200 ms=2
+2026-12-24T22:45:23.020Z INFO  request roles=api,collab,worker requestId=da2b96f6-fd16-4625-a4c5-a603d4107635 method=GET route=/workspace-api/emergency-stop status=200 ms=1
+2026-12-24T22:45:23.035Z INFO  request roles=api,collab,worker requestId=c60df005-ba40-40d6-a566-708b12bba2fa method=GET route=/* status=200 ms=14
+2026-12-24T22:45:23.035Z INFO  request roles=api,collab,worker requestId=d3412c5f-7802-43fc-b30a-16ddd0e8d556 method=GET route=/* status=200 ms=14
+2026-12-24T22:45:23.036Z INFO  request roles=api,collab,worker requestId=46cd8735-516e-4fdd-8537-7fa34a8fa32f method=GET route=/* status=200 ms=15
+2026-12-24T22:45:23.039Z INFO  request roles=api,collab,worker requestId=cf1c6f2e-c847-4ae8-a877-143ca7be4594 method=GET route=/* status=200 ms=14
+2026-12-24T22:45:23.041Z INFO  request roles=api,collab,worker requestId=a0ea104f-28a8-4371-b2fa-23329e2b9f7a method=GET route=/* status=200 ms=15
+2026-12-24T22:45:23.043Z INFO  request roles=api,collab,worker requestId=0999ecb9-6460-4646-ae04-88e5cf213e78 method=GET route=/* status=200 ms=18
+2026-12-24T22:45:23.050Z INFO  request roles=api,collab,worker requestId=d2b9200e-11e9-4eb6-942a-47499e1b299b method=GET route=/* status=200 ms=12
+2026-12-24T22:45:23.051Z INFO  request roles=api,collab,worker requestId=84ddee2f-5642-44be-8351-e92763a03fe0 method=GET route=/* status=200 ms=12
+2026-12-24T22:45:23.051Z INFO  request roles=api,collab,worker requestId=12737c34-ed1f-4fc9-b9f9-5f987b8e6c27 method=GET route=/* status=200 ms=13
+2026-12-24T22:45:23.053Z INFO  request roles=api,collab,worker requestId=83698cd1-9ce9-46cb-9d3a-48413d0b529e method=GET route=/* status=200 ms=11
+2026-12-24T22:45:23.053Z INFO  request roles=api,collab,worker requestId=227f1cbb-e367-4ee4-b6a1-af620533c3d7 method=GET route=/* status=200 ms=11
+2026-12-24T22:45:23.054Z INFO  request roles=api,collab,worker requestId=e3556b83-fd4f-4e3e-ac48-5a438d024faf method=GET route=/* status=200 ms=10
+2026-12-24T22:45:23.062Z INFO  request roles=api,collab,worker requestId=7e22e62e-346c-4ce1-8694-585a35e2bf79 method=GET route=/* status=200 ms=10
+2026-12-24T22:45:23.065Z INFO  request roles=api,collab,worker requestId=2bbb7082-8082-442e-8187-ae8031cb693a method=GET route=/* status=200 ms=11
+2026-12-24T22:45:23.067Z INFO  request roles=api,collab,worker requestId=8803522d-a0dd-4c9a-844d-2ea36e45db2e method=GET route=/* status=200 ms=12
+2026-12-24T22:45:23.068Z INFO  request roles=api,collab,worker requestId=4eb62878-c4b7-4301-b2f7-4f12def0daa2 method=GET route=/* status=200 ms=12
+2026-12-24T22:45:23.069Z INFO  request roles=api,collab,worker requestId=36dbedce-a672-43f6-84dc-3a21b0e0a7e0 method=GET route=/* status=200 ms=12
+2026-12-24T22:45:23.069Z INFO  request roles=api,collab,worker requestId=a60b988e-6792-4a5d-be64-5296deee9add method=GET route=/* status=200 ms=13
+2026-12-24T22:45:23.076Z INFO  request roles=api,collab,worker requestId=49183163-ab31-4eef-a89c-3f486194e629 method=GET route=/* status=200 ms=13
+2026-12-24T22:45:23.078Z INFO  request roles=api,collab,worker requestId=12456abd-e78e-496f-9975-a32be508c869 method=GET route=/* status=200 ms=9
+2026-12-24T22:45:23.079Z INFO  request roles=api,collab,worker requestId=4b7aa16e-ed75-4d27-a1af-4f4a93ea874b method=GET route=/* status=200 ms=11
+2026-12-24T22:45:23.080Z INFO  request roles=api,collab,worker requestId=8b8e3130-cbcd-4be0-8465-92b45b9ae4b3 method=GET route=/* status=200 ms=9
+2026-12-24T22:45:23.094Z INFO  request roles=api,collab,worker requestId=04e14193-ed86-480a-8645-58afd87f5baf method=GET route=/* status=200 ms=10
+2026-12-24T22:45:23.095Z INFO  request roles=api,collab,worker requestId=fe5624b7-e06d-4ad3-978e-e02f07c994b9 method=GET route=/* status=200 ms=11
+2026-12-24T22:45:23.095Z INFO  request roles=api,collab,worker requestId=94ec73a1-ec47-4895-a14e-65444b004317 method=GET route=/* status=200 ms=11
+2026-12-24T22:45:23.096Z INFO  request roles=api,collab,worker requestId=98b228c8-1ef9-4483-ac9c-c7eeefb5baa7 method=GET route=/* status=200 ms=11
+2026-12-24T22:45:23.120Z INFO  capability roles=api,collab,worker requestId=a5398938-b892-4f3f-9ab6-9da1a385c598 capability=drive.storage.summary channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:23.121Z INFO  request roles=api,collab,worker requestId=a5398938-b892-4f3f-9ab6-9da1a385c598 method=POST route=/workspace-api/capabilities/drive.storage.summary status=200 ms=8
+2026-12-24T22:45:23.123Z INFO  capability roles=api,collab,worker requestId=2e5c4c30-f8bb-4260-8c36-b30a2556ea56 capability=drive.policy.creation.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:23.124Z INFO  request roles=api,collab,worker requestId=2e5c4c30-f8bb-4260-8c36-b30a2556ea56 method=POST route=/workspace-api/capabilities/drive.policy.creation.get status=200 ms=3
+2026-12-24T22:45:23.126Z INFO  capability roles=api,collab,worker requestId=cad7dd0a-3861-4706-9990-a21c3f8413e2 capability=drive.label.definition.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:23.126Z INFO  request roles=api,collab,worker requestId=cad7dd0a-3861-4706-9990-a21c3f8413e2 method=POST route=/workspace-api/capabilities/drive.label.definition.list status=200 ms=2
+2026-12-24T22:45:23.127Z INFO  capability roles=api,collab,worker requestId=3f9acb9c-6456-4786-926b-413cb248a5ec capability=drive.policy.approvals.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:23.128Z INFO  request roles=api,collab,worker requestId=3f9acb9c-6456-4786-926b-413cb248a5ec method=POST route=/workspace-api/capabilities/drive.policy.approvals.get status=200 ms=2
+2026-12-24T22:45:23.146Z INFO  capability roles=api,collab,worker requestId=d3ddb64b-c687-4c02-bbb3-dcd5401e34f6 capability=copilot.agent.conversation.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:23.146Z INFO  request roles=api,collab,worker requestId=d3ddb64b-c687-4c02-bbb3-dcd5401e34f6 method=POST route=/workspace-api/capabilities/copilot.agent.conversation.get status=200 ms=3
+2026-12-24T22:45:23.148Z INFO  capability roles=api,collab,worker requestId=b821923c-2323-495f-afa1-4effaf18945c capability=knowledge.source.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:23.149Z INFO  request roles=api,collab,worker requestId=b821923c-2323-495f-afa1-4effaf18945c method=POST route=/workspace-api/capabilities/knowledge.source.list status=200 ms=2
+2026-12-24T22:45:23.150Z INFO  capability roles=api,collab,worker requestId=5d545a19-2e9f-4aed-af86-b56f0f9a0790 capability=drive.policy.creation.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:23.150Z INFO  request roles=api,collab,worker requestId=5d545a19-2e9f-4aed-af86-b56f0f9a0790 method=POST route=/workspace-api/capabilities/drive.policy.creation.get status=200 ms=1
+2026-12-24T22:45:23.152Z INFO  capability roles=api,collab,worker requestId=6fb58dd7-aebb-4864-8c7e-e76f69736a6c capability=drive.label.definition.list channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:23.152Z INFO  request roles=api,collab,worker requestId=6fb58dd7-aebb-4864-8c7e-e76f69736a6c method=POST route=/workspace-api/capabilities/drive.label.definition.list status=200 ms=2
+2026-12-24T22:45:23.153Z INFO  capability roles=api,collab,worker requestId=90e82296-a5e8-4759-a1b2-1b194d74a2b0 capability=drive.policy.approvals.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:23.153Z INFO  request roles=api,collab,worker requestId=90e82296-a5e8-4759-a1b2-1b194d74a2b0 method=POST route=/workspace-api/capabilities/drive.policy.approvals.get status=200 ms=1
+2026-12-24T22:45:23.154Z INFO  request roles=api,collab,worker requestId=2c65523c-dae3-41ba-854b-98e0b44adaab method=GET route=/workspace-api/capabilities status=200 ms=1
+2026-12-24T22:45:23.156Z INFO  capability roles=api,collab,worker requestId=e61fd9e1-0d9f-4dd2-9464-4ee071d6fb55 capability=copilot.agent.conversation.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:23.156Z INFO  request roles=api,collab,worker requestId=e61fd9e1-0d9f-4dd2-9464-4ee071d6fb55 method=POST route=/workspace-api/capabilities/copilot.agent.conversation.get status=200 ms=1
+2026-12-24T22:45:23.159Z INFO  capability roles=api,collab,worker requestId=be55d40e-e086-494c-a2f6-04b3df8bca7b capability=copilot.agent.get channel=http outcome=done workspace=default actor=local-user
+2026-12-24T22:45:23.160Z INFO  request roles=api,collab,worker requestId=be55d40e-e086-494c-a2f6-04b3df8bca7b method=POST route=/workspace-api/capabilities/copilot.agent.get status=200 ms=2
