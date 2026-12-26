@@ -575,5 +575,24 @@
    "wall_s": 40.3,
    "cmd": "/usr/local/bin/node render.mjs --stills=1.6 --w=1080 --soft-gl --out=/opt/data/workspace/toolbox-repo/out/.claude-anim-52278"
   }
+ },
+ {
+  "date": "2026-12-26",
+  "tool": "pixelfx",
+  "what": "one code-drawn pixel effect (rotates by day) rendered to a dated mp4 \u2014 real footage for a short",
+  "cmd": [
+   "/opt/data/skills/.venv/bin/python",
+   "/opt/data/workspace/toolbox-repo/tools/jobs/pixelfx.py",
+   "--out",
+   "/opt/data/workspace/toolbox-repo/out/pixelfx-2026-12-26.mp4"
+  ],
+  "rc": 0,
+  "out": "/opt/data/workspace/toolbox-repo/out/pixelfx-2026-12-26.mp4",
+  "evidence": {
+   "effect": "shadow/void-orb",
+   "frames": 96,
+   "seconds": 1.53,
+   "bytes": 1506787
+  }
  }
 ]
