@@ -54,6 +54,11 @@ Rules:
 | Pre-publish QA of a rendered clip | `ai-video-qa` checklist + `audio-editing` numbers | review_gate frames + volumedetect (what the Skill2Env verifier does) | `skills/hub-video/ai-video-qa` |
 | Voice clone / cloned-TTS diagnosis on CPU | `local-voice-cloning` (OpenVoice v2) | edge-tts stock voice | numbers in `persian-video-shorts` "Keyless Persian voice cloning" |
 | LAN/host service not reachable from the box | `local-service-connectivity` (status code → gateway route → prove one write) | cloudflared/ngrok fallback | skill `devops/local-service-connectivity` |
+| Reference reel/short link → learn the format | `reference-video-teardown` skill (yt-dlp -J, faster-whisper, contact sheet, vision) | `reel-fact-check` for claims | skill `media/reference-video-teardown` |
+| Meme clip remake / dub (Persian) | `meme-clip-recreation` + `kinetic-typography-reel` §9 | `animated-photo-clip` for a single still | skill `creative/meme-clip-recreation` |
+| Voice clone / voice conversion (Seed-VC ONNX, ElevenLabs IVC) | `voice-cloning` (decision order: key first, else Seed-VC v2 ONNX) | `local-voice-cloning` (OpenVoice v2 numbers) | skill `media/voice-cloning`; scripts fixed for Windows (tempfile) |
+| 30 s Persian reel from script | `workspace/persian-reel-pipeline` (tts→subs2→audio→shots→final→verify2) | `persian-video-shorts` skill + `procedural-video-shorts` | `workspace/persian-reel-pipeline/` |
+| Pick a 3D/CAD/splat repo for an agent | `3d-repos-for-agents` skill (20 repos, verdicts in toolbox index) | `three_d_kit.py` (trimesh+manifold3d) for actual meshes | skill `creative/3d-repos-for-agents` |
 | Parametric mesh / STL + GLB from code (bracket, gear, enclosure) | **trimesh 5.2.6 + manifold3d** in skills/.venv (needs scipy) | cadgen 0.7.14 lane for STEP/DXF, `skills/cad` | `skills/.venv python tools/jobs/three_d_kit.py --out out/3d-kit` (ran 2026-12-29: watertight, 19,681 mm3, genus 5) |
 
 ## Combinations that are actually wired
