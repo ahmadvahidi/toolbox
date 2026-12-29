@@ -54,6 +54,7 @@ Rules:
 | Pre-publish QA of a rendered clip | `ai-video-qa` checklist + `audio-editing` numbers | review_gate frames + volumedetect (what the Skill2Env verifier does) | `skills/hub-video/ai-video-qa` |
 | Voice clone / cloned-TTS diagnosis on CPU | `local-voice-cloning` (OpenVoice v2) | edge-tts stock voice | numbers in `persian-video-shorts` "Keyless Persian voice cloning" |
 | LAN/host service not reachable from the box | `local-service-connectivity` (status code → gateway route → prove one write) | cloudflared/ngrok fallback | skill `devops/local-service-connectivity` |
+| Parametric mesh / STL + GLB from code (bracket, gear, enclosure) | **trimesh 5.2.6 + manifold3d** in skills/.venv (needs scipy) | cadgen 0.7.14 lane for STEP/DXF, `skills/cad` | `skills/.venv python tools/jobs/three_d_kit.py --out out/3d-kit` (ran 2026-12-29: watertight, 19,681 mm3, genus 5) |
 
 ## Combinations that are actually wired
 
