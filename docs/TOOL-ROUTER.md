@@ -46,6 +46,14 @@ Rules:
 | Prove a gate can fail (mutation score on a small pure function) | **100x checker** `consider` — copy `<clone>/skills/100x/assets/property-checker.mjs`, model the block, `100x verify mutate` | hand-typed failing run; nothing else measures this | `/opt/data/workspace/100x-skill/bin/100x.mjs` (skill `mutation-score-gate`; example in `docs/examples/100x-quota-gate/`: 16 states exhaustive, 44/50 caught) |
 | Network / VPN (Iran) | **usque** (WARP/MASQUE) | rVPN `consider` (needs a VPS) | skill `censorship-circumvention` |
 | Remember / recall | `gabimaru-memory` SQLite+FTS5 | `toolbox` repo for tool verdicts | `workspace/gabimaru-memory/brief.py` |
+| Narrated slideshow from stills (ffmpeg) | `slideshow-video` skill | `faceless-youtube` pipeline | skill `creative/slideshow-video`; ran 2026-12-29: 36.0 s 1080p, verifier 6/6 (workspace/skill2env-sample/run/out/reel.mp4) |
+| One still photo + one spoken line → animated clip | `animated-photo-clip` skill (PIL envelope loop, mouth warp) | `kinetic-typography-reel` for meme-clip remakes | skill `creative/animated-photo-clip` |
+| 9:16 kinetic type / HTML-timeline reel | `kinetic-typography-reel` | `hyperframes` (render contract) | skill `creative/kinetic-typography-reel` |
+| HTML → MP4 | `hyperframes` + `hyperframes-cli` + `hyperframes-registry` (~450 blocks) | `motion-graphics-films` | skills at `skills/hyperframes*` |
+| Code-rendered 2D short (PIL/numpy) | `procedural-video-shorts` + `procedural-2d-animation` | `manim-video` | skills |
+| Pre-publish QA of a rendered clip | `ai-video-qa` checklist + `audio-editing` numbers | review_gate frames + volumedetect (what the Skill2Env verifier does) | `skills/hub-video/ai-video-qa` |
+| Voice clone / cloned-TTS diagnosis on CPU | `local-voice-cloning` (OpenVoice v2) | edge-tts stock voice | numbers in `persian-video-shorts` "Keyless Persian voice cloning" |
+| LAN/host service not reachable from the box | `local-service-connectivity` (status code → gateway route → prove one write) | cloudflared/ngrok fallback | skill `devops/local-service-connectivity` |
 
 ## Combinations that are actually wired
 
@@ -73,6 +81,10 @@ These are chains, not lists — each one has produced a file on this box:
   keeps the exact prompt + MP4 + JSON under `out/flow-styles/`; it is not a Veo render.
 - **During the day** — every content cron picks its tool from the table above; a tool that fails twice
   in the environment moves to its fallback and the reason lands in the index `why`.
+- **06:15 (local)** — the *Daily video skill slot* rotates one of the 24 skills installed 2026-12-29
+  (`workspace/skills-daily/rotation.json`), applies it to that day's real render/QA and appends one
+  measured line to `workspace/skills-daily/LOG.md`. First entries: slideshow-video + audio-editing on
+  the Skill2Env run (reward 1.0, 6/6 metrics, 2026-12-29).
 - **When a `consider` tool's trigger fires** (a key arrives, a GPU exists, a client deliverable needs
   it) — it moves into the first column the same day it produces its first real output, and
   `docs/INSTALL-LEDGER.md` gets the verdict change.
