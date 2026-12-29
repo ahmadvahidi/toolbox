@@ -5,6 +5,7 @@ sources that were live when it was written. If a note and a source disagree late
 
 | note | filed | one line |
 |---|---|---|
+| [uncensored-local-models-2026-12-29.md](uncensored-local-models-2026-12-29.md) | 2026-12-29 | Five uncensored GGUF picks from an X post: all links real, all 39 GB downloaded, all five load on CPU (2B 15.1 t/s down to 27B 1.4 t/s) |
 | [awesome-free-ai-apis-2026-12-15.md](awesome-free-ai-apis-2026-12-15.md) | 2026-12-15 | 89 free-API leads tested live: Kilo keyless generation works, OpenRouter list is half stale, and today's auto-editor rotation hole is closed |
 | [video-skills-reel-2026-12-13.md](video-skills-reel-2026-12-13.md) | 2026-12-13 | Ten video skills from one reel: all identified, run and installed; seven daily jobs, plus the LivLiv rotation hole closed |
 | [cross-section-explainer.md](cross-section-explainer.md) | 2026-12-12 | The anatomy-channel method rebuilt in PixiJS: 16 s layered explainer, 72 ms/frame capture, four faults that each cost a re-render |
