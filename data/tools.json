@@ -223,8 +223,8 @@
         "mcp",
         "harness"
       ],
-      "stars": 331862,
-      "forks": 48280,
+      "stars": 331864,
+      "forks": 48281,
       "license": "MIT",
       "pushed": "2026-12-29",
       "archived": false
@@ -241,7 +241,7 @@
         "design",
         "video"
       ],
-      "stars": 1483,
+      "stars": 1484,
       "forks": 90,
       "license": "MIT",
       "pushed": "2026-12-21",
@@ -293,7 +293,7 @@
       "tags": [
         "animation"
       ],
-      "stars": 9290,
+      "stars": 9291,
       "forks": 909,
       "license": "MIT",
       "pushed": "2026-12-27",
@@ -342,7 +342,7 @@
       "tags": [
         "desktop"
       ],
-      "stars": 8468,
+      "stars": 8469,
       "forks": 721,
       "license": "GPL-3.0",
       "pushed": "2026-12-30",
@@ -493,7 +493,7 @@
         "audio",
         "gpu"
       ],
-      "stars": 137954,
+      "stars": 137959,
       "forks": 15475,
       "license": "AGPL-3.0",
       "pushed": "2026-12-30",
@@ -526,8 +526,8 @@
       "tags": [
         "productivity"
       ],
-      "stars": 81078,
-      "forks": 6556,
+      "stars": 81079,
+      "forks": 6557,
       "license": "AGPL-3.0",
       "pushed": "2026-12-23",
       "archived": false
@@ -542,10 +542,10 @@
       "tags": [
         "productivity"
       ],
-      "stars": 64826,
+      "stars": 64827,
       "forks": 6859,
       "license": "AGPL-3.0",
-      "pushed": "2026-12-29",
+      "pushed": "2026-12-30",
       "archived": false
     },
     {
@@ -558,10 +558,10 @@
       "tags": [
         "business"
       ],
-      "stars": 42102,
+      "stars": 42103,
       "forks": 10285,
       "license": "NOASSERTION",
-      "pushed": "2026-12-29",
+      "pushed": "2026-12-30",
       "archived": false
     },
     {
@@ -574,7 +574,7 @@
       "tags": [
         "video"
       ],
-      "stars": 27294,
+      "stars": 27295,
       "forks": 2745,
       "license": "NOASSERTION",
       "pushed": "2026-12-30",
@@ -721,7 +721,7 @@
         "lip-sync"
       ],
       "stars": 1822,
-      "forks": 182,
+      "forks": 183,
       "license": "Apache-2.0",
       "pushed": "2026-12-25",
       "archived": false
@@ -742,7 +742,7 @@
         "animation"
       ],
       "stars": 19439,
-      "forks": 2323,
+      "forks": 2324,
       "license": "Apache-2.0",
       "pushed": "2026-12-29",
       "archived": false
@@ -762,7 +762,7 @@
         "templates",
         "content"
       ],
-      "stars": 149962,
+      "stars": 149964,
       "forks": 22175,
       "license": "Apache-2.0",
       "pushed": "2026-12-30",
@@ -881,7 +881,7 @@
         "video-subject"
       ],
       "stars": 10544,
-      "forks": 1274,
+      "forks": 1275,
       "license": "Apache-2.0",
       "pushed": "2026-12-24",
       "archived": false,
@@ -902,7 +902,7 @@
         "mcp",
         "writing"
       ],
-      "stars": 181817,
+      "stars": 181818,
       "forks": 22976,
       "license": "NOASSERTION",
       "pushed": "2026-12-29",
@@ -922,7 +922,7 @@
         "cpu",
         "no-gpu"
       ],
-      "stars": 57984,
+      "stars": 57986,
       "forks": 6980,
       "license": "Apache-2.0",
       "pushed": "2026-12-30",
@@ -935,7 +935,7 @@
       "what": "94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, plus an MCP route from blockout to engine export.",
       "verdict": "use",
       "verdict_note": "2026-11-17: shipped the 40 s tool-promo built from this repo - ALGORHYTHM youtube NuwRsp-nPRw, Instagram 18159702259524741. Facts re-verified on api.github.com (4,097 stars, MIT, 94 skills, last push 2026-11-06). Blender is not installed here, so the piece is a format-and-facts review, not a hands-on test.",
-      "stars": 10309,
+      "stars": 10310,
       "license": "MIT",
       "pushed": "2026-12-29",
       "tags": [
@@ -956,7 +956,7 @@
       "what": "Topic or keyword in, finished 9:16 video out: LLM script -> footage search keywords -> stock clips -> subtitles -> BGM -> render. WebUI plus HTTP API; provider-agnostic (many LLM keys, Pexels/Pixabay/Coverr or local material for footage).",
       "verdict": "consider",
       "verdict_note": "Checked 2026-11-18 by cloning it (341 MB, 359 py files, deps: moviepy 2.2.1, streamlit, faster-whisper, edge-tts, openai). Verified on api.github.com: 144,268 stars, MIT, created 2024-03-11, pushed 2026-11-18, not archived. NOT adopted as our engine, and the reason is measured, not aesthetic: it produces stock-footage explainers, and our channel's own retention data says the format that holds viewers is a made-up-looking claim proven by motion (35 s clip 53 % retention, 1038 views), not a stock-clip montage. Volume was never our bottleneck - topic consistency and retention were. It needs one free key we do not have (Pexels/Pixabay) OR video_source='local' with our own clips. Its 29 bundled mp3 beds under resource/songs are NOT usable: the repo is MIT for CODE, the audio provenance is unstated, so lifting them into monetised videos is a copyright risk. BEST POSITION: content. It is a strong dev-lane story (144k stars, one-keyword-to-video) and the cards for that short are built at team/formats/demo-moneyprinter/.",
-      "stars": 151367,
+      "stars": 151370,
       "license": "MIT",
       "pushed": "2026-12-30",
       "tags": [
@@ -1092,7 +1092,7 @@
         "motion-design",
         "intake"
       ],
-      "stars": 29885,
+      "stars": 29886,
       "forks": 2744,
       "license": "Apache-2.0",
       "pushed": "2026-12-29",
@@ -1178,7 +1178,7 @@
         "motion",
         "html"
       ],
-      "stars": 116537,
+      "stars": 116546,
       "forks": 11302,
       "license": "Apache-2.0",
       "pushed": "2026-12-30",
@@ -1197,7 +1197,7 @@
         "ffmpeg",
         "agent-tooling"
       ],
-      "stars": 19194,
+      "stars": 19198,
       "forks": 1499,
       "license": "NOASSERTION",
       "pushed": "2026-12-30",
@@ -1215,7 +1215,7 @@
         "asr",
         "transcription"
       ],
-      "stars": 116911,
+      "stars": 116913,
       "forks": 14211,
       "license": "MIT",
       "pushed": "2026-08-31",
@@ -1233,7 +1233,7 @@
         "download",
         "media"
       ],
-      "stars": 219479,
+      "stars": 219480,
       "forks": 19480,
       "license": "Unlicense",
       "pushed": "2026-12-26",
@@ -1290,7 +1290,7 @@
         "motion",
         "claim-check"
       ],
-      "stars": 3918,
+      "stars": 3919,
       "forks": 482,
       "license": "MIT",
       "pushed": "2026-12-09",
@@ -1403,7 +1403,7 @@
         "subtitles",
         "diarization"
       ],
-      "stars": 27278,
+      "stars": 27280,
       "forks": 2864,
       "license": "BSD-2-Clause",
       "pushed": "2026-12-24",
@@ -1606,7 +1606,7 @@
         "video",
         "react"
       ],
-      "stars": 82397,
+      "stars": 82404,
       "forks": 7362,
       "license": "NOASSERTION",
       "pushed": "2026-12-30",
@@ -1663,7 +1663,7 @@
         "react",
         "ui"
       ],
-      "stars": 37839,
+      "stars": 37842,
       "forks": 1855,
       "license": "MIT",
       "pushed": "2026-12-29",
@@ -1699,7 +1699,7 @@
         "animation",
         "js"
       ],
-      "stars": 33396,
+      "stars": 33399,
       "forks": 2720,
       "license": "none",
       "pushed": "2026-11-04",
@@ -2017,7 +2017,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 123422,
+      "stars": 123425,
       "forks": 37618,
       "license": "MIT",
       "pushed": "2026-12-30",
@@ -2085,7 +2085,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 103848,
+      "stars": 103849,
       "forks": 7375,
       "license": "Apache-2.0",
       "pushed": "2026-12-30",
@@ -2355,7 +2355,7 @@
         "codex",
         "devtools"
       ],
-      "stars": 12267,
+      "stars": 12277,
       "forks": 725,
       "license": "MIT",
       "pushed": "2026-12-29",
@@ -2367,7 +2367,7 @@
       "what": "244 pixel-art effects, each one a small piece of code; palette/mirror/reseed options and an act system for character moves",
       "verdict": "use",
       "why": "Ran on this CPU box 2026-12-04: campfire 90 frames in 0.85 s, check.mjs clean, --sheet gave a 1280x1152 Aseprite sheet, montage 12 effects to 1182x744 H.264 in 4.1 s; MIT, no install step, Node only. Reels DgTtfWuB5-a and DfSZuNNoIpN.",
-      "stars": 14566,
+      "stars": 14567,
       "forks": 1812,
       "license": "MIT",
       "pushed": "2026-11-13",
@@ -2925,7 +2925,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 34018,
+      "stars": 34021,
       "forks": 3325,
       "license": "Apache-2.0",
       "pushed": "2026-11-02",
@@ -2942,7 +2942,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 33566,
+      "stars": 33567,
       "forks": 4874,
       "license": "Apache-2.0",
       "pushed": "2026-12-30",
@@ -2976,7 +2976,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 222111,
+      "stars": 222120,
       "forks": 13239,
       "license": "MIT",
       "pushed": "2026-12-14",
@@ -2993,8 +2993,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 148994,
-      "forks": 15776,
+      "stars": 149005,
+      "forks": 15778,
       "license": "MIT",
       "pushed": "2026-12-21",
       "archived": false
@@ -3010,8 +3010,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 7380,
-      "forks": 978,
+      "stars": 7381,
+      "forks": 979,
       "license": "MIT",
       "pushed": "2026-10-07",
       "archived": false
@@ -3027,7 +3027,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 124597,
+      "stars": 124601,
       "forks": 11050,
       "license": "Apache-2.0",
       "pushed": "2026-12-30",
@@ -3061,7 +3061,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 57721,
+      "stars": 57722,
       "forks": 7767,
       "license": "MIT",
       "pushed": "2026-06-24",
@@ -3084,7 +3084,7 @@
         "mcp",
         "video"
       ],
-      "stars": 42088,
+      "stars": 42096,
       "forks": 3221,
       "license": "MIT",
       "pushed": "2026-12-29",
@@ -3105,7 +3105,7 @@
         "video",
         "game"
       ],
-      "stars": 3974,
+      "stars": 3976,
       "forks": 311,
       "license": "MIT",
       "pushed": "2026-12-27",
@@ -3125,7 +3125,7 @@
         "mcp",
         "agent-tool"
       ],
-      "stars": 7287,
+      "stars": 7289,
       "forks": 929,
       "license": "Apache-2.0",
       "pushed": "2026-12-28",
@@ -3310,7 +3310,7 @@
         "zero-key"
       ],
       "why": "Ran with no API keys: `python3 render_demo.py world-in-numbers` produced a 23.061 s 1920x1080 H.264/AAC MP4, 690 frames, 4.4 MB. The daily rotation then rendered a second demo, stop-procrastinating-with-this-1-hack: 21.056 s, 1920x1080, 2.72 MB in 80.87 s. Installed the local `openmontage-video` skill and wired tools/jobs/openmontage_demo.py, which rotates all five checked-in demos. Generated-image/video provider paths were not exercised; those need their own keys. Reel card showed 86,234 stars on 8 Dec; live API at this read was 87,212.",
-      "stars": 91945,
+      "stars": 91946,
       "forks": 12589,
       "license": "AGPL-3.0",
       "pushed": "2026-12-28",
@@ -3331,8 +3331,8 @@
         "agentskills"
       ],
       "why": "The Code Engine ran without a paid video model. b5-causal-interruption rendered 300 frames to a 10.0 s 1920x1080 H.264 clip (565,617 bytes). A second bundled example, b5-mei-event-relay, rendered 341 frames to 11.367 s 1920x1080 H.264 (409,686 bytes) in 4.67 s. Skill is installed and tools/jobs/stickman_director.py alternates both examples. These stage demos are silent, so narration/music must be added separately. Model Engine paths through Google Flow or paid providers were not exercised. The reel card claimed 15,302 stars; live API showed 11,446 at this read, so the card is not a current count.",
-      "stars": 15521,
-      "forks": 2544,
+      "stars": 15526,
+      "forks": 2545,
       "license": "MIT",
       "pushed": "2026-12-28",
       "archived": false
@@ -3353,8 +3353,8 @@
         "qa"
       ],
       "why": "Installed as `cartoon-3d-short` and exercised two of its engines. Its original music code synthesized the 67.5 s 48 kHz stereo march in 17.88 s on CPU (19.44 MB WAV, 1.62 MB MP3). Its short_qa.py measured a real 6.421 s edit: 385 frames, no black/white/frozen spans, seven cut spikes, motion mean 0.38; report and six contact sheets were written. tools/jobs/cartoon_shorts.py alternates the synthesized score and QA of the newest real out/ clip. The full 55-70 s bridge visual template was not rendered: it expects a host Remotion project and its public bundle can consume about 1.3 GB per temp copy. That scope is recorded, not hidden.",
-      "stars": 8070,
-      "forks": 1616,
+      "stars": 8071,
+      "forks": 1617,
       "license": "MIT",
       "pushed": "2026-11-01",
       "archived": false
@@ -3394,7 +3394,7 @@
         "license-gate"
       ],
       "why": "Ran the reachable parts: all 11 portable script tests pass, npm typecheck passes, and the G1 preview rendered 90 frames to a 3.051 s 1280x720 H.264/AAC clip (378,778 bytes). Installed for reference only. The blocker is the toolkit licence, PolyForm Noncommercial 1.0.0: commercial use requires prior authorization from the author. Our channels are monetized, so it is not wired into production, not scheduled and the test clip is not for publication. Trigger to revisit: written commercial authorization. The repo says videos made with it are yours, but that does not remove the commercial-use gate on the toolkit itself.",
-      "stars": 4373,
+      "stars": 4374,
       "forks": 549,
       "license": "NOASSERTION",
       "pushed": "2026-12-23",
@@ -3458,8 +3458,8 @@
         "design-system",
         "agent-skill"
       ],
-      "stars": 176038,
-      "forks": 18206,
+      "stars": 176048,
+      "forks": 18207,
       "license": "MIT",
       "pushed": "2026-12-29",
       "archived": false
@@ -3500,7 +3500,7 @@
         "accessibility",
         "agent-skill"
       ],
-      "stars": 133285,
+      "stars": 133291,
       "forks": 8164,
       "license": "Apache-2.0",
       "pushed": "2026-12-29",
@@ -3642,7 +3642,7 @@
       "repo": "lcy362/agnes-video-generator",
       "what": "Ran it, not read it. Clone 133 MB, MIT, 1,180 stars / 401 forks, pushed the same day. A venv on Python 3.14 installed clean from requirements.txt and the repo's own mock regression passed 30/30 in 69.8 s (all six pipelines, real ffmpeg composition). Then drove the real ManuscriptVideoPipeline with only the three paid API boundaries mocked and Edge TTS left REAL: a 3-paragraph German gear script produced out/agnes-2026-12-21.mp4 - 24.542 s, 1080x1920 h264 + aac, 3,267,016 B, narration 24.528 s from de-DE-KatjaNeural, 6 SRT cues taken from edge-tts word boundaries and burned in over a real diorama shot (data/shots/agnes-shot8s.mp4), umlauts and eszett rendering correctly. Web app boots: uvicorn server:app on :8799, / -> 200, /api/models -> 200 with app_version 8.3.8 (agnes-3.0-flash text, agnes-image-2.5-flash, agnes-video-2.5-flash); a dummy key makes /v1/models return 401 and the app falls back to a cached list, so a real key is genuinely required. Free tier: agnes-video-2.5-flash (4-12 s, 720P, no watermark); the 2.5 model is paid at 0.025 USD/s for 720P and 0.04 for 1080P. Voice catalog loads 193 voices / 22 languages. WIRED: tools/jobs/agnes_pipeline.py plus a daily slot in toolbox_daily_use.py, topic rotating between Zahnradgetriebe, TCP-Handshake and Wasserschlag. NOT PROVEN: the AI shot itself - no Agnes key on this box, so text-to-video and image-to-video are unmeasured; everything around the shot (script split, TTS, cue timing, burn-in, concat) is measured. Verdict use is for the orchestration and the TTS/subtitle chain, with the model call still pending a free key from platform.agnes-ai.com.  UPDATE 2026-12-21 (owner-supplied key sk-Jw5...GHu9, stored in workspace/.secrets/agnes.env and the repo .env): the key is REAL and live from this box - GET /v1/models 200 with agnes-3.0-flash / agnes-image-2.x / agnes-video-2.5-flash / 2.5 / 3.0-preview; text agnes-3.0-flash answered in 0.79 s (0.7 s latency, 34 completion tokens); image agnes-image-2.1-flash returned a real 1,197,050 B 1024x1024 PNG in 12.0 s, checked by eye: coherent helical gear photo, no watermark, no text (out/agnes-key-test-image.png); video lanes measured the hard way: agnes-video-2.5-flash answers video_queue_full on every one of 10+ submits over 4 minutes (free lane = shared queue, saturated), agnes-video-2.5 and agnes-video-3.0-preview answer insufficient_user_quota remaining $0.000000 (free account carries no paid credit, 3.0-preview also forces size=1080P). Web app booted with the key: /api/models 200 app_version 8.3.8 -> 6 text, 3 image, 3 video; /api/config/keys shows the key enabled from env, mask sk-Jw5...GHu9. So: key = real, image+text = usable tonight, free video = a queue lottery, paid video = not funded.",
       "verdict": "use",
-      "why": "Ran it, not read it. Clone 133 MB, MIT, 1,180 stars / 401 forks, pushed the same day. A venv on Python 3.14 installed clean from requirements.txt and the repo's own mock regression passed 30/30 in 69.8 s (all six pipelines, real ffmpeg composition). Then drove the real ManuscriptVideoPipeline with only the three paid API boundaries mocked and Edge TTS left REAL: a 3-paragraph German gear script produced out/agnes-2026-12-21.mp4 - 24.542 s, 1080x1920 h264 + aac, 3,267,016 B, narration 24.528 s from de-DE-KatjaNeural, 6 SRT cues taken from edge-tts word boundaries and burned in over a real diorama shot (data/shots/agnes-shot8s.mp4), umlauts and eszett rendering correctly. Web app boots: uvicorn server:app on :8799, / -> 200, /api/models -> 200 with app_version 8.3.8 (agnes-3.0-flash text, agnes-image-2.5-flash, agnes-video-2.5-flash); a dummy key makes /v1/models return 401 and the app falls back to a cached list, so a real key is genuinely required. Free tier: agnes-video-2.5-flash (4-12 s, 720P, no watermark); the 2.5 model is paid at 0.025 USD/s for 720P and 0.04 for 1080P. Voice catalog loads 193 voices / 22 languages. WIRED: tools/jobs/agnes_pipeline.py plus a daily slot in toolbox_daily_use.py, topic rotating between Zahnradgetriebe, TCP-Handshake and Wasserschlag. NOT PROVEN: the AI shot itself - no Agnes key on this box, so text-to-video and image-to-video are unmeasured; everything around the shot (script split, TTS, cue timing, burn-in, concat) is measured. Verdict use is for the orchestration and the TTS/subtitle chain, with the model call still pending a free key from platform.agnes-ai.com.",
+      "why": "Ran it, not read it. Clone 133 MB, MIT, 1,180 stars / 401 forks, pushed the same day. A venv on Python 3.14 installed clean from requirements.txt and the repo's own mock regression passed 30/30 in 69.8 s (all six pipelines, real ffmpeg composition). Then drove the real ManuscriptVideoPipeline with only the three paid API boundaries mocked and Edge TTS left REAL: a 3-paragraph German gear script produced out/agnes-2026-12-21.mp4 - 24.542 s, 1080x1920 h264 + aac, 3,267,016 B, narration 24.528 s from de-DE-KatjaNeural, 6 SRT cues taken from edge-tts word boundaries and burned in over a real diorama shot (data/shots/agnes-shot8s.mp4), umlauts and eszett rendering correctly. Web app boots: uvicorn server:app on :8799, / -> 200, /api/models -> 200 with app_version 8.3.8 (agnes-3.0-flash text, agnes-image-2.5-flash, agnes-video-2.5-flash); a dummy key makes /v1/models return 401 and the app falls back to a cached list, so a real key is genuinely required. Free tier: agnes-video-2.5-flash (4-12 s, 720P, no watermark); the 2.5 model is paid at 0.025 USD/s for 720P and 0.04 for 1080P. Voice catalog loads 193 voices / 22 languages. WIRED: tools/jobs/agnes_pipeline.py plus a daily slot in toolbox_daily_use.py, topic rotating between Zahnradgetriebe, TCP-Handshake and Wasserschlag. NOT PROVEN: the AI shot itself - no Agnes key on this box, so text-to-video and image-to-video are unmeasured; everything around the shot (script split, TTS, cue timing, burn-in, concat) is measured. Verdict use is for the orchestration and the TTS/subtitle chain, with the model call still pending a free key from platform.agnes-ai.com. UPDATE 2026-12-30 (reel DhhoaHbuEQ5 + note v8.3.11): fresh clone + venv, server :8796 app_version 8.3.11, key from workspace/.secrets/agnes.env valid (models 200). keyframes mode (first_frame_image+last_frame_image+prompt, 4 s 720P) submitted as task a6aad90ae188 -> upstream HTTP 503 video_queue_full, busy retry 6/15 after 301 s wait. Free lane still saturated, so the reel's 'two frames + prompt' path is proven only up to submission; paid lanes unfunded.",
       "status": "used",
       "date": "2026-12-21",
       "tags": [
@@ -3686,8 +3686,8 @@
         "workspace",
         "self-hosted"
       ],
-      "stars": 2631,
-      "forks": 206,
+      "stars": 2632,
+      "forks": 207,
       "license": "Apache-2.0",
       "pushed": "2026-12-30",
       "archived": false
@@ -3782,8 +3782,8 @@
         "video",
         "cad"
       ],
-      "stars": 42503,
-      "forks": 4050,
+      "stars": 42504,
+      "forks": 4051,
       "license": "GPL-3.0",
       "pushed": "2026-12-29",
       "archived": false
@@ -3798,8 +3798,8 @@
       "tags": [
         "cad"
       ],
-      "stars": 37161,
-      "forks": 6709,
+      "stars": 37162,
+      "forks": 6710,
       "license": "LGPL-2.1",
       "pushed": "2026-12-30",
       "archived": false
@@ -3867,7 +3867,7 @@
         "cad"
       ],
       "stars": 16247,
-      "forks": 1714,
+      "forks": 1715,
       "license": "NOASSERTION",
       "pushed": "2025-10-28",
       "archived": false
