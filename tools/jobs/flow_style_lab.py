@@ -251,9 +251,33 @@ class StyleLab:
         raise ValueError(f"unknown style: {style}")
 
 
+def _ffmpeg_bin() -> str:
+    """Resolve ffmpeg for cron (PATH is not inherited by a Windows scheduled job).
+
+    Measured 2026-12-30: the 06:00 job died with FileNotFoundError on bare
+    "ffmpeg" because the cron environment has no ffmpeg on PATH. Honour
+    FFMPEG_BIN, then the Hermes bin dir, then whatever PATH has.
+    """
+    import os
+    import shutil
+    cand = os.environ.get("FFMPEG_BIN", "")
+    if cand and Path(cand).exists():
+        return cand
+    here = Path(__file__).resolve()
+    for base in (here.parents[4] / "bin", here.parents[3] / "workspace" / "team" / "bin"):
+        for name in ("ffmpeg.exe", "ffmpeg"):
+            p = base / name
+            if p.exists():
+                return str(p)
+    found = shutil.which("ffmpeg")
+    if found:
+        return found
+    raise RuntimeError("ffmpeg not found: set FFMPEG_BIN or install ffmpeg on PATH")
+
+
 def encode_frames(frames, out_path, width=W, height=H):
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
+    cmd = [_ffmpeg_bin(), "-y", "-hide_banner", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{width}x{height}",
            "-r", str(FPS), "-i", "-", "-an", "-c:v", "libx264",
            "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
