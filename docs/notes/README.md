@@ -5,6 +5,7 @@ sources that were live when it was written. If a note and a source disagree late
 
 | note | filed | one line |
 |---|---|---|
+| [key-skills-2030-2026-12-31.md](key-skills-2030-2026-12-31.md) | 2026-12-31 | bixa.ai «مهارت‌های کلیدی تا ۲۰۳۰» vs WEF Future of Jobs 2025: 39%/7-of-10/63% confirmed; WEF has 26 skills, the 34-in-five-groups is Bixa's split |
 | [glossary-of-design-2026-12-31.md](glossary-of-design-2026-12-31.md) | 2026-12-31 | `alirezach/glossary-of-design`: 531 Persian-named prompt styles counted (531/531 images, 169 prompts, 247 terms, 22 recipes), CC BY-SA 4.0, wired as a daily 9-style contact sheet |
 | [llmfit-2026-12-30.md](llmfit-2026-12-30.md) | 2026-12-30 | `AlexsJones/llmfit` installed via winget and run on this box: 17,195 models scored, top pick 11B Q4 at Good, but its tok/s is ~2.5x low vs our measured 3.5 t/s |
 | [uncensored-local-models-2026-12-29.md](uncensored-local-models-2026-12-29.md) | 2026-12-29 | Five uncensored GGUF picks from an X post: all links real, all 39 GB downloaded, all five load on CPU (2B 15.1 t/s down to 27B 1.4 t/s) |
