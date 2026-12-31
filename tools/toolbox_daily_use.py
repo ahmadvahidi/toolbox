@@ -27,6 +27,11 @@ AGNES_PY = "/opt/data/home/.venvs/agnes/bin/python"
 
 # tool name -> concrete, verifiable unit of work on this box
 JOBS = {
+    "glossary-of-design": {
+        "what": "9-style contact sheet from alirezach/glossary-of-design (531 styles, Persian name + English keyword), rotates by date",
+        "cmd": ["python3", os.path.join(ROOT, "tools", "jobs", "glossary_style.py"),
+                "--out", os.path.join(ROOT, "out", "glossary-{date}.html")],
+    },
     "sprite-normals": {
         "what": "one normal map + relit comparison panel from the newest diorama frame",
         "cmd": [PY_SKILLS, os.path.join(ROOT, "tools", "jobs", "sprite_normals.py"),
