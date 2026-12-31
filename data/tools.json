@@ -29,7 +29,7 @@
         "cuda",
         "windows"
       ],
-      "stars": 6291,
+      "stars": 6292,
       "forks": 822,
       "license": "NOASSERTION",
       "pushed": "2026-12-30",
@@ -223,8 +223,8 @@
         "mcp",
         "harness"
       ],
-      "stars": 332571,
-      "forks": 48369,
+      "stars": 332576,
+      "forks": 48370,
       "license": "MIT",
       "pushed": "2026-12-31",
       "archived": false
@@ -241,7 +241,7 @@
         "design",
         "video"
       ],
-      "stars": 1490,
+      "stars": 1491,
       "forks": 90,
       "license": "MIT",
       "pushed": "2026-12-21",
@@ -342,7 +342,7 @@
       "tags": [
         "desktop"
       ],
-      "stars": 8677,
+      "stars": 8678,
       "forks": 736,
       "license": "GPL-3.0",
       "pushed": "2026-12-31",
@@ -440,8 +440,8 @@
         "llm",
         "local"
       ],
-      "stars": 141426,
-      "forks": 28221,
+      "stars": 141425,
+      "forks": 28222,
       "license": "MIT",
       "pushed": "2026-12-31",
       "archived": false,
@@ -476,7 +476,7 @@
       "tags": [
         "video"
       ],
-      "stars": 101446,
+      "stars": 101447,
       "forks": 10197,
       "license": "MIT",
       "pushed": "2026-09-24",
@@ -493,8 +493,8 @@
         "audio",
         "gpu"
       ],
-      "stars": 138705,
-      "forks": 15559,
+      "stars": 138709,
+      "forks": 15561,
       "license": "AGPL-3.0",
       "pushed": "2026-12-31",
       "archived": false,
@@ -762,7 +762,7 @@
         "templates",
         "content"
       ],
-      "stars": 150155,
+      "stars": 150156,
       "forks": 22213,
       "license": "Apache-2.0",
       "pushed": "2026-12-31",
@@ -836,7 +836,7 @@
         "product",
         "video-format"
       ],
-      "stars": 13385,
+      "stars": 13389,
       "forks": 2438,
       "license": "MIT",
       "pushed": "2026-10-03",
@@ -902,7 +902,7 @@
         "mcp",
         "writing"
       ],
-      "stars": 181884,
+      "stars": 181883,
       "forks": 22983,
       "license": "NOASSERTION",
       "pushed": "2026-12-30",
@@ -935,7 +935,7 @@
       "what": "94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, plus an MCP route from blockout to engine export.",
       "verdict": "use",
       "verdict_note": "2026-11-17: shipped the 40 s tool-promo built from this repo - ALGORHYTHM youtube NuwRsp-nPRw, Instagram 18159702259524741. Facts re-verified on api.github.com (4,097 stars, MIT, 94 skills, last push 2026-11-06). Blender is not installed here, so the piece is a format-and-facts review, not a hands-on test.",
-      "stars": 10497,
+      "stars": 10501,
       "license": "MIT",
       "pushed": "2026-12-29",
       "tags": [
@@ -956,7 +956,7 @@
       "what": "Topic or keyword in, finished 9:16 video out: LLM script -> footage search keywords -> stock clips -> subtitles -> BGM -> render. WebUI plus HTTP API; provider-agnostic (many LLM keys, Pexels/Pixabay/Coverr or local material for footage).",
       "verdict": "consider",
       "verdict_note": "Checked 2026-11-18 by cloning it (341 MB, 359 py files, deps: moviepy 2.2.1, streamlit, faster-whisper, edge-tts, openai). Verified on api.github.com: 144,268 stars, MIT, created 2024-03-11, pushed 2026-11-18, not archived. NOT adopted as our engine, and the reason is measured, not aesthetic: it produces stock-footage explainers, and our channel's own retention data says the format that holds viewers is a made-up-looking claim proven by motion (35 s clip 53 % retention, 1038 views), not a stock-clip montage. Volume was never our bottleneck - topic consistency and retention were. It needs one free key we do not have (Pexels/Pixabay) OR video_source='local' with our own clips. Its 29 bundled mp3 beds under resource/songs are NOT usable: the repo is MIT for CODE, the audio provenance is unstated, so lifting them into monetised videos is a copyright risk. BEST POSITION: content. It is a strong dev-lane story (144k stars, one-keyword-to-video) and the cards for that short are built at team/formats/demo-moneyprinter/.",
-      "stars": 151620,
+      "stars": 151623,
       "license": "MIT",
       "pushed": "2026-12-30",
       "tags": [
@@ -968,7 +968,7 @@
       ],
       "status": "carded",
       "date": "2026-11-18",
-      "forks": 24542,
+      "forks": 24544,
       "archived": false
     },
     {
@@ -1092,7 +1092,7 @@
         "motion-design",
         "intake"
       ],
-      "stars": 30128,
+      "stars": 30129,
       "forks": 2769,
       "license": "Apache-2.0",
       "pushed": "2026-12-29",
@@ -1178,8 +1178,8 @@
         "motion",
         "html"
       ],
-      "stars": 117521,
-      "forks": 11483,
+      "stars": 117528,
+      "forks": 11484,
       "license": "Apache-2.0",
       "pushed": "2026-12-31",
       "archived": false
@@ -1197,7 +1197,7 @@
         "ffmpeg",
         "agent-tooling"
       ],
-      "stars": 19653,
+      "stars": 19660,
       "forks": 1564,
       "license": "NOASSERTION",
       "pushed": "2026-12-31",
@@ -1233,8 +1233,8 @@
         "download",
         "media"
       ],
-      "stars": 219830,
-      "forks": 19503,
+      "stars": 219834,
+      "forks": 19504,
       "license": "Unlicense",
       "pushed": "2026-12-26",
       "archived": false
@@ -1588,7 +1588,7 @@
         "video",
         "core"
       ],
-      "stars": 71344,
+      "stars": 71345,
       "forks": 15363,
       "license": "NOASSERTION",
       "pushed": "2026-12-31",
@@ -1625,7 +1625,7 @@
         "remotion",
         "video"
       ],
-      "stars": 10695,
+      "stars": 10696,
       "forks": 1232,
       "license": "NOASSERTION",
       "pushed": "2026-12-30",
@@ -1699,7 +1699,7 @@
         "animation",
         "js"
       ],
-      "stars": 33492,
+      "stars": 33493,
       "forks": 2726,
       "license": "none",
       "pushed": "2026-11-04",
@@ -1833,7 +1833,7 @@
         "agent-skill",
         "shorts"
       ],
-      "stars": 1109,
+      "stars": 1110,
       "forks": 131,
       "license": "Apache-2.0",
       "pushed": "2026-12-27",
@@ -1983,7 +1983,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 118,
+      "stars": 119,
       "forks": 23,
       "license": "MIT",
       "pushed": "2026-12-31",
@@ -2017,8 +2017,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 123649,
-      "forks": 37670,
+      "stars": 123650,
+      "forks": 37671,
       "license": "MIT",
       "pushed": "2026-12-31",
       "archived": false
@@ -2085,7 +2085,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 104035,
+      "stars": 104036,
       "forks": 7410,
       "license": "Apache-2.0",
       "pushed": "2026-12-31",
@@ -2367,7 +2367,7 @@
       "what": "244 pixel-art effects, each one a small piece of code; palette/mirror/reseed options and an act system for character moves",
       "verdict": "use",
       "why": "Ran on this CPU box 2026-12-04: campfire 90 frames in 0.85 s, check.mjs clean, --sheet gave a 1280x1152 Aseprite sheet, montage 12 effects to 1182x744 H.264 in 4.1 s; MIT, no install step, Node only. Reels DgTtfWuB5-a and DfSZuNNoIpN.",
-      "stars": 14695,
+      "stars": 14697,
       "forks": 1828,
       "license": "MIT",
       "pushed": "2026-11-13",
@@ -2621,7 +2621,7 @@
         "intake"
       ],
       "stars": 9996,
-      "forks": 1464,
+      "forks": 1465,
       "license": "NOASSERTION",
       "pushed": "2026-12-31",
       "archived": false
@@ -2840,8 +2840,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 3189,
-      "forks": 460,
+      "stars": 3191,
+      "forks": 461,
       "license": "Apache-2.0",
       "pushed": "2026-12-31",
       "archived": false
@@ -2925,7 +2925,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 34382,
+      "stars": 34383,
       "forks": 3361,
       "license": "Apache-2.0",
       "pushed": "2026-11-02",
@@ -2942,7 +2942,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 33768,
+      "stars": 33769,
       "forks": 4907,
       "license": "Apache-2.0",
       "pushed": "2026-12-31",
@@ -2976,8 +2976,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 223109,
-      "forks": 13314,
+      "stars": 223113,
+      "forks": 13315,
       "license": "MIT",
       "pushed": "2026-12-14",
       "archived": false
@@ -2993,8 +2993,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 149801,
-      "forks": 15828,
+      "stars": 149805,
+      "forks": 15829,
       "license": "MIT",
       "pushed": "2026-12-21",
       "archived": false
@@ -3027,8 +3027,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 124768,
-      "forks": 11078,
+      "stars": 124769,
+      "forks": 11080,
       "license": "Apache-2.0",
       "pushed": "2026-12-31",
       "archived": false
@@ -3084,7 +3084,7 @@
         "mcp",
         "video"
       ],
-      "stars": 42989,
+      "stars": 42996,
       "forks": 3303,
       "license": "MIT",
       "pushed": "2026-12-29",
@@ -3105,7 +3105,7 @@
         "video",
         "game"
       ],
-      "stars": 4038,
+      "stars": 4040,
       "forks": 322,
       "license": "MIT",
       "pushed": "2026-12-27",
@@ -3125,7 +3125,7 @@
         "mcp",
         "agent-tool"
       ],
-      "stars": 7434,
+      "stars": 7435,
       "forks": 949,
       "license": "Apache-2.0",
       "pushed": "2026-12-28",
@@ -3206,7 +3206,7 @@
         "explainer",
         "browser"
       ],
-      "stars": 49411,
+      "stars": 49413,
       "forks": 5305,
       "license": "MIT",
       "pushed": "2026-12-23",
@@ -3227,7 +3227,7 @@
         "art",
         "not-installed"
       ],
-      "stars": 11119,
+      "stars": 11120,
       "forks": 993,
       "license": "GPL-3.0",
       "pushed": "2026-12-31",
@@ -3247,7 +3247,7 @@
         "render",
         "styles"
       ],
-      "stars": 3413,
+      "stars": 3414,
       "forks": 492,
       "license": "MIT",
       "pushed": "2026-12-20",
@@ -3310,8 +3310,8 @@
         "zero-key"
       ],
       "why": "Ran with no API keys: `python3 render_demo.py world-in-numbers` produced a 23.061 s 1920x1080 H.264/AAC MP4, 690 frames, 4.4 MB. The daily rotation then rendered a second demo, stop-procrastinating-with-this-1-hack: 21.056 s, 1920x1080, 2.72 MB in 80.87 s. Installed the local `openmontage-video` skill and wired tools/jobs/openmontage_demo.py, which rotates all five checked-in demos. Generated-image/video provider paths were not exercised; those need their own keys. Reel card showed 86,234 stars on 8 Dec; live API at this read was 87,212.",
-      "stars": 92229,
-      "forks": 12635,
+      "stars": 92232,
+      "forks": 12637,
       "license": "AGPL-3.0",
       "pushed": "2026-12-28",
       "archived": false
@@ -3331,7 +3331,7 @@
         "agentskills"
       ],
       "why": "The Code Engine ran without a paid video model. b5-causal-interruption rendered 300 frames to a 10.0 s 1920x1080 H.264 clip (565,617 bytes). A second bundled example, b5-mei-event-relay, rendered 341 frames to 11.367 s 1920x1080 H.264 (409,686 bytes) in 4.67 s. Skill is installed and tools/jobs/stickman_director.py alternates both examples. These stage demos are silent, so narration/music must be added separately. Model Engine paths through Google Flow or paid providers were not exercised. The reel card claimed 15,302 stars; live API showed 11,446 at this read, so the card is not a current count.",
-      "stars": 15794,
+      "stars": 15796,
       "forks": 2596,
       "license": "MIT",
       "pushed": "2026-12-31",
@@ -3354,7 +3354,7 @@
       ],
       "why": "Installed as `cartoon-3d-short` and exercised two of its engines. Its original music code synthesized the 67.5 s 48 kHz stereo march in 17.88 s on CPU (19.44 MB WAV, 1.62 MB MP3). Its short_qa.py measured a real 6.421 s edit: 385 frames, no black/white/frozen spans, seven cut spikes, motion mean 0.38; report and six contact sheets were written. tools/jobs/cartoon_shorts.py alternates the synthesized score and QA of the newest real out/ clip. The full 55-70 s bridge visual template was not rendered: it expects a host Remotion project and its public bundle can consume about 1.3 GB per temp copy. That scope is recorded, not hidden.",
       "stars": 8210,
-      "forks": 1653,
+      "forks": 1654,
       "license": "MIT",
       "pushed": "2026-11-01",
       "archived": false
@@ -3373,7 +3373,7 @@
         "agentskills"
       ],
       "why": "The repo is eight files: English/Chinese prompt guides, not a video generator. Installed as `seedance-prompt-en` and used its structure to write a 15 s, three-segment 9:16 720p educational prompt with camera, sound and no-real-face constraints; a checker confirmed 15 s total, three segments, all required blocks. tools/jobs/seedance_prompt.py rotates five topics and repeats those checks. No Seedance generation call was made and no money was spent. This is prompt-authoring use only; the existing seedance-prompts skill remains the broader 2.0/2.5 reference.",
-      "stars": 4733,
+      "stars": 4732,
       "forks": 401,
       "license": "MIT",
       "pushed": "2026-09-19",
@@ -3458,8 +3458,8 @@
         "design-system",
         "agent-skill"
       ],
-      "stars": 177209,
-      "forks": 18295,
+      "stars": 177217,
+      "forks": 18296,
       "license": "MIT",
       "pushed": "2026-12-29",
       "archived": false
@@ -3479,8 +3479,8 @@
         "browser-qa",
         "agent-skill"
       ],
-      "stars": 135818,
-      "forks": 9241,
+      "stars": 135819,
+      "forks": 9243,
       "license": "MIT",
       "pushed": "2026-12-28",
       "archived": false
@@ -3500,8 +3500,8 @@
         "accessibility",
         "agent-skill"
       ],
-      "stars": 134549,
-      "forks": 8237,
+      "stars": 134553,
+      "forks": 8240,
       "license": "Apache-2.0",
       "pushed": "2026-12-31",
       "archived": false
@@ -3520,7 +3520,7 @@
         "mcp",
         "automation"
       ],
-      "stars": 11267,
+      "stars": 11268,
       "forks": 1284,
       "license": "MIT",
       "pushed": "2026-12-21",
@@ -3687,7 +3687,7 @@
         "self-hosted"
       ],
       "stars": 2664,
-      "forks": 226,
+      "forks": 227,
       "license": "Apache-2.0",
       "pushed": "2026-12-31",
       "archived": false
@@ -3782,7 +3782,7 @@
         "video",
         "cad"
       ],
-      "stars": 42858,
+      "stars": 42860,
       "forks": 4099,
       "license": "GPL-3.0",
       "pushed": "2026-12-29",
@@ -4126,7 +4126,7 @@
       "repo": "alirezach/glossary-of-design",
       "what": "Persian-first visual glossary for AI image/video prompts: 531 styles (Persian name + English keyword + sample image + prompt for 169), 247 design terms, 22 recipes; static site + open JSON",
       "verdict": "use",
-      "why": "Cloned 58 MB and counted the tree myself: data/styles.json has 531 styles, all 531 image refs resolve on disk (464 ai / 39 sample / 28 diagram), 169 carry ready prompts, 247 terms, 22 recipes; families poster 59 / art-movement 49 / graphic-design 44 / photography 37 / illustration 36. License CC BY-SA 4.0 content + MIT code (README; GitHub license field is null). Tool built: tool/glossary.py search/pick/stats (Persian+English+family+needs). Wired as daily job tools/jobs/glossary_style.py in toolbox_daily_use.py (JOBS['glossary-of-design']); first artifact a 3x3 contact sheet of 9 styles for our how-it-works videos (blueprint technical drawing, technical patent drawing, flat isometric illustration, isometric pixel art, haft-rang tilework, Persian moarraq mosaic, Ilkhanid Persian miniature, macro photography, dolly zoom), 9/9 images loaded at 640px in the browser, PNG 642 KB: docs/artifacts/glossary-of-design-2026-12-31/. Small repo (4 stars, single author, created 2026-11-16) - the value is the dataset, not the site.",
+      "why": "Cloned 58 MB and counted the tree myself: data/styles.json has 531 styles, all 531 image refs resolve on disk (464 ai / 39 sample / 28 diagram), 169 carry ready prompts, 247 terms, 22 recipes; families poster 59 / art-movement 49 / graphic-design 44 / photography 37 / illustration 36. License CC BY-SA 4.0 content + MIT code (README; GitHub license field is null). Tool built: tool/glossary.py search/pick/stats (Persian+English+family+needs). Wired as daily job tools/jobs/glossary_style.py in toolbox_daily_use.py (JOBS['glossary-of-design']); first artifact a 3x3 contact sheet of 9 styles for our how-it-works videos (blueprint technical drawing, technical patent drawing, flat isometric illustration, isometric pixel art, haft-rang tilework, Persian moarraq mosaic, Ilkhanid Persian miniature, macro photography, dolly zoom), 9/9 images loaded at 640px in the browser, PNG 642 KB: docs/artifacts/glossary-of-design-2026-12-31/. Small repo (4 stars, single author, created 2026-11-16) - the value is the dataset, not the site. | 2026-12-31 later: prompt pack workspace/team/outbox/glossary-of-design-prompt-pack.md (10 keywords for our backdrops + camera moves + 5 ready prompts) and one keyless image from keyword 'stained glass' (Gemini lane 429 free_tier limit 0; pollinations 896x1152 cropped 677x817; vision_analyze: stained glass style OK, numerals absent) -> workspace/team/outbox/glossary-demo-stained-glass.jpg.",
       "date": "2026-12-31",
       "tags": [
         "video",
@@ -4135,7 +4135,7 @@
         "persian",
         "dataset"
       ],
-      "stars": 5,
+      "stars": 6,
       "forks": 1,
       "license": "none",
       "pushed": "2026-11-30",
