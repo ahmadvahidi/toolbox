@@ -1,0 +1,31 @@
+ok  	github.com/net2share/dnstm/cmd	0.177s
+ok  	github.com/net2share/dnstm/internal/actions	0.017s
+ok  	github.com/net2share/dnstm/internal/binary	0.012s
+ok  	github.com/net2share/dnstm/internal/certs	0.276s
+ok  	github.com/net2share/dnstm/internal/clientcfg	0.094s
+ok  	github.com/net2share/dnstm/internal/config	0.125s
+ok  	github.com/net2share/dnstm/internal/dnsrouter	8.656s
+ok  	github.com/net2share/dnstm/internal/fsutil	0.009s
+?   	github.com/net2share/dnstm/internal/golden	[no test files]
+ok  	github.com/net2share/dnstm/internal/handlers	2.550s
+ok  	github.com/net2share/dnstm/internal/installer	0.035s
+ok  	github.com/net2share/dnstm/internal/keys	0.042s
+ok  	github.com/net2share/dnstm/internal/menu	0.036s
+ok  	github.com/net2share/dnstm/internal/network	0.566s
+ok  	github.com/net2share/dnstm/internal/notice	0.003s
+ok  	github.com/net2share/dnstm/internal/proxy	0.215s
+ok  	github.com/net2share/dnstm/internal/ratelog	0.064s
+ok  	github.com/net2share/dnstm/internal/reverse	2.300s
+ok  	github.com/net2share/dnstm/internal/reversesvc	1.044s
+ok  	github.com/net2share/dnstm/internal/router	0.044s
+ok  	github.com/net2share/dnstm/internal/service	0.018s
+ok  	github.com/net2share/dnstm/internal/socks	2.370s
+ok  	github.com/net2share/dnstm/internal/syscmd	0.009s
+ok  	github.com/net2share/dnstm/internal/system	0.005s
+ok  	github.com/net2share/dnstm/internal/testutil	0.004s
+ok  	github.com/net2share/dnstm/internal/transport	0.220s
+ok  	github.com/net2share/dnstm/internal/ui	0.018s
+?   	github.com/net2share/dnstm/internal/ui/uitest	[no test files]
+ok  	github.com/net2share/dnstm/internal/updater	0.005s
+ok  	github.com/net2share/dnstm/internal/version	0.002s
+ok  	github.com/net2share/dnstm/tests/integration	0.028s

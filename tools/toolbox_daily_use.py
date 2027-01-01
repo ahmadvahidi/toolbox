@@ -27,6 +27,11 @@ AGNES_PY = "/opt/data/home/.venvs/agnes/bin/python"
 
 # tool name -> concrete, verifiable unit of work on this box
 JOBS = {
+    "dnstm": {
+        "what": "end-to-end DNS tunnel check on DE1: vaydns-client -> :53/udp -> SOCKS -> egress IP + 1 MB download",
+        "cmd": ["python3", os.path.join(ROOT, "tools", "jobs", "dnstm_health.py"),
+                "--out", os.path.join(ROOT, "out", "dnstm-health-{date}.json")],
+    },
     "glossary-of-design": {
         "what": "9-style contact sheet from alirezach/glossary-of-design (531 styles, Persian name + English keyword), rotates by date",
         "cmd": ["python3", os.path.join(ROOT, "tools", "jobs", "glossary_style.py"),
@@ -276,6 +281,7 @@ JOBS = {
         "topic_cycle": ["Zahnradgetriebe", "TCP-Handshake", "Wasserschlag"],
     },
 }
+JOBS.setdefault("spritefusion-sprite-normals", JOBS["sprite-normals"])   # index name != JOBS key
 
 
 def load_tools():

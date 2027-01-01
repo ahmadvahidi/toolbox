@@ -1,0 +1,35 @@
+DNSTM live tunnel test — 2027-01-01 (UTC)
+==========================================
+Server: DE1 (<de1-ip>:53/udp), Ubuntu 24.04, 2 GB RAM, root + systemd.
+Install: dnstm v0.9.3 binary + transport binaries dnstt-server, slipstream-server,
+         vaydns-server, ssserver, sshtun-user; service dnstm-socks active;
+         ufw: 53/udp + 53/tcp allow (comment "dnstm").
+Mode: single. Tunnel: dns1 — transport VayDNS, backend socks (127.0.0.1:21584),
+      domain t.localhost1203.de, listens 0.0.0.0:53/udp.
+State after install: x-ui, hysteria, vpnsub all still active; existing ports unchanged.
+
+Client on the Hermes box: vaydns-client v0.4.1 (linux-amd64 release),
+  -udp <de1-ip>:53 -pubkey <pubkey> -domain t.localhost1203.de -listen 127.0.0.1:7000
+
+curl through socks5h://<socks-user>:<socks-pass>@127.0.0.1:7000:
+  egress IPv4 : <de1-ip>              (= DE1, traffic really leaves through the tunnel)
+  egress IPv6 : 2a02:7b40:5eb0:edae::1
+  1 MB  : size=1000000  time=0.698801  speed=1431022 B/s
+  5 MB  : size=5000000  time=2.161414  speed=2313300 B/s  (~18.5 Mbit/s)
+
+Server log (dnstm tunnel logs -t dns1):
+  serving domain: t.localhost1203.de
+  pubkey <pubkey> (printed by dnstm tunnel status; not stored here)
+  effective MTU 929
+  session 8a4b5116 ready / session 5d707a02 ready
+
+Caveat measured here: the client queried the server IP directly (no recursive resolver
+in the path). Real use inside Iran goes through a public/ISP resolver, which needs
+the NS delegation below. Until those two records exist, the tunnel answers only
+clients that query <de1-ip> directly.
+
+Pending DNS records (IONOS zone localhost1203.de), owner's step:
+  A  ns.localhost1203.de  -> <de1-ip>          (no AAAA, no proxy)
+  NS t.localhost1203.de   -> ns.localhost1203.de
+  zone currently has a wildcard CNAME * -> localhost1203.de and NS = ns1050.ui-dns.biz
+  etc., so ns needs an explicit A record and t an explicit NS record.

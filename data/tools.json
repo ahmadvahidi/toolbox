@@ -29,7 +29,7 @@
         "cuda",
         "windows"
       ],
-      "stars": 6351,
+      "stars": 6352,
       "forks": 825,
       "license": "NOASSERTION",
       "pushed": "2026-12-30",
@@ -135,7 +135,7 @@
         "cloudflare",
         "product-idea"
       ],
-      "stars": 2886,
+      "stars": 2885,
       "forks": 637,
       "license": "MIT",
       "pushed": "2026-12-22",
@@ -224,7 +224,7 @@
         "harness"
       ],
       "stars": 333130,
-      "forks": 48452,
+      "forks": 48454,
       "license": "MIT",
       "pushed": "2027-01-01",
       "archived": false
@@ -441,7 +441,7 @@
         "local"
       ],
       "stars": 141572,
-      "forks": 28280,
+      "forks": 28279,
       "license": "MIT",
       "pushed": "2027-01-01",
       "archived": false,
@@ -476,7 +476,7 @@
       "tags": [
         "video"
       ],
-      "stars": 101501,
+      "stars": 101500,
       "forks": 10199,
       "license": "MIT",
       "pushed": "2026-09-24",
@@ -493,7 +493,7 @@
         "audio",
         "gpu"
       ],
-      "stars": 139321,
+      "stars": 139322,
       "forks": 15628,
       "license": "AGPL-3.0",
       "pushed": "2027-01-01",
@@ -526,7 +526,7 @@
       "tags": [
         "productivity"
       ],
-      "stars": 81166,
+      "stars": 81167,
       "forks": 6557,
       "license": "AGPL-3.0",
       "pushed": "2026-12-23",
@@ -558,8 +558,8 @@
       "tags": [
         "business"
       ],
-      "stars": 42202,
-      "forks": 10308,
+      "stars": 42203,
+      "forks": 10309,
       "license": "NOASSERTION",
       "pushed": "2026-12-31",
       "archived": false
@@ -762,7 +762,7 @@
         "templates",
         "content"
       ],
-      "stars": 150262,
+      "stars": 150261,
       "forks": 22235,
       "license": "Apache-2.0",
       "pushed": "2027-01-01",
@@ -1178,8 +1178,8 @@
         "motion",
         "html"
       ],
-      "stars": 118192,
-      "forks": 11618,
+      "stars": 118196,
+      "forks": 11619,
       "license": "Apache-2.0",
       "pushed": "2027-01-01",
       "archived": false
@@ -1197,7 +1197,7 @@
         "ffmpeg",
         "agent-tooling"
       ],
-      "stars": 20084,
+      "stars": 20085,
       "forks": 1625,
       "license": "NOASSERTION",
       "pushed": "2027-01-01",
@@ -1233,7 +1233,7 @@
         "download",
         "media"
       ],
-      "stars": 220111,
+      "stars": 220113,
       "forks": 19520,
       "license": "Unlicense",
       "pushed": "2026-12-26",
@@ -1441,7 +1441,7 @@
         "editing",
         "silence"
       ],
-      "stars": 6732,
+      "stars": 6733,
       "forks": 893,
       "license": "Unlicense",
       "pushed": "2027-01-01",
@@ -1606,8 +1606,8 @@
         "video",
         "react"
       ],
-      "stars": 82932,
-      "forks": 7436,
+      "stars": 82935,
+      "forks": 7437,
       "license": "NOASSERTION",
       "pushed": "2027-01-01",
       "archived": false
@@ -1833,7 +1833,7 @@
         "agent-skill",
         "shorts"
       ],
-      "stars": 1125,
+      "stars": 1126,
       "forks": 136,
       "license": "Apache-2.0",
       "pushed": "2026-12-27",
@@ -2355,7 +2355,7 @@
         "codex",
         "devtools"
       ],
-      "stars": 13441,
+      "stars": 13442,
       "forks": 747,
       "license": "MIT",
       "pushed": "2027-01-01",
@@ -2367,7 +2367,7 @@
       "what": "244 pixel-art effects, each one a small piece of code; palette/mirror/reseed options and an act system for character moves",
       "verdict": "use",
       "why": "Ran on this CPU box 2026-12-04: campfire 90 frames in 0.85 s, check.mjs clean, --sheet gave a 1280x1152 Aseprite sheet, montage 12 effects to 1182x744 H.264 in 4.1 s; MIT, no install step, Node only. Reels DgTtfWuB5-a and DfSZuNNoIpN.",
-      "stars": 14787,
+      "stars": 14788,
       "forks": 1843,
       "license": "MIT",
       "pushed": "2026-11-13",
@@ -2620,7 +2620,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 10027,
+      "stars": 10028,
       "forks": 1468,
       "license": "NOASSERTION",
       "pushed": "2027-01-01",
@@ -2925,7 +2925,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 34527,
+      "stars": 34528,
       "forks": 3382,
       "license": "Apache-2.0",
       "pushed": "2026-11-02",
@@ -2976,8 +2976,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 223826,
-      "forks": 13387,
+      "stars": 223828,
+      "forks": 13388,
       "license": "MIT",
       "pushed": "2026-12-14",
       "archived": false
@@ -2993,7 +2993,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 150325,
+      "stars": 150327,
       "forks": 15869,
       "license": "MIT",
       "pushed": "2026-12-21",
@@ -3084,7 +3084,7 @@
         "mcp",
         "video"
       ],
-      "stars": 43653,
+      "stars": 43655,
       "forks": 3366,
       "license": "MIT",
       "pushed": "2026-12-29",
@@ -3105,7 +3105,7 @@
         "video",
         "game"
       ],
-      "stars": 4113,
+      "stars": 4114,
       "forks": 327,
       "license": "MIT",
       "pushed": "2026-12-27",
@@ -3247,7 +3247,7 @@
         "render",
         "styles"
       ],
-      "stars": 3506,
+      "stars": 3507,
       "forks": 502,
       "license": "MIT",
       "pushed": "2026-12-20",
@@ -3310,8 +3310,8 @@
         "zero-key"
       ],
       "why": "Ran with no API keys: `python3 render_demo.py world-in-numbers` produced a 23.061 s 1920x1080 H.264/AAC MP4, 690 frames, 4.4 MB. The daily rotation then rendered a second demo, stop-procrastinating-with-this-1-hack: 21.056 s, 1920x1080, 2.72 MB in 80.87 s. Installed the local `openmontage-video` skill and wired tools/jobs/openmontage_demo.py, which rotates all five checked-in demos. Generated-image/video provider paths were not exercised; those need their own keys. Reel card showed 86,234 stars on 8 Dec; live API at this read was 87,212.",
-      "stars": 92525,
-      "forks": 12677,
+      "stars": 92526,
+      "forks": 12679,
       "license": "AGPL-3.0",
       "pushed": "2026-12-28",
       "archived": false
@@ -3331,8 +3331,8 @@
         "agentskills"
       ],
       "why": "The Code Engine ran without a paid video model. b5-causal-interruption rendered 300 frames to a 10.0 s 1920x1080 H.264 clip (565,617 bytes). A second bundled example, b5-mei-event-relay, rendered 341 frames to 11.367 s 1920x1080 H.264 (409,686 bytes) in 4.67 s. Skill is installed and tools/jobs/stickman_director.py alternates both examples. These stage demos are silent, so narration/music must be added separately. Model Engine paths through Google Flow or paid providers were not exercised. The reel card claimed 15,302 stars; live API showed 11,446 at this read, so the card is not a current count.",
-      "stars": 16074,
-      "forks": 2629,
+      "stars": 16076,
+      "forks": 2630,
       "license": "MIT",
       "pushed": "2026-12-31",
       "archived": false
@@ -3479,8 +3479,8 @@
         "browser-qa",
         "agent-skill"
       ],
-      "stars": 136272,
-      "forks": 9284,
+      "stars": 136273,
+      "forks": 9285,
       "license": "MIT",
       "pushed": "2027-01-01",
       "archived": false
@@ -3782,7 +3782,7 @@
         "video",
         "cad"
       ],
-      "stars": 43078,
+      "stars": 43079,
       "forks": 4142,
       "license": "GPL-3.0",
       "pushed": "2026-12-29",
@@ -4096,7 +4096,7 @@
         "sizing",
         "windows"
       ],
-      "stars": 42445,
+      "stars": 42448,
       "forks": 2811,
       "license": "MIT",
       "pushed": "2027-01-01",
@@ -4200,10 +4200,29 @@
       "tags": [
         "intake"
       ],
-      "stars": 1651,
+      "stars": 1652,
       "forks": 162,
       "license": "AGPL-3.0",
       "pushed": "2026-11-03",
+      "archived": false
+    },
+    {
+      "name": "dnstm",
+      "repo": "net2share/dnstm",
+      "what": "DNS tunnel manager for Linux: installs and runs VayDNS/DNSTT/Slipstream tunnels on :53 with SOCKS/SSH/Shadowsocks backends, keys, firewall and systemd",
+      "verdict": "use",
+      "why": "Run, not read (2027-01-01). Built from a shallow clone with Go 1.26.12 in 11.1 s (15.7 MB); unit+integration go test 29 packages ok, 0 FAIL; the repo's own e2e suite 9 tests + 3 VayDNS subtests PASS in 15.1 s with real dnstt-server, slipstream-server and vaydns-server binaries over loopback UDP (DNSTT, 4 multi-tunnel config tests, reverse tunnel, Slipstream, Slipstream+Shadowsocks, VayDNS native/compat/record_type). Container gate: dnstm install answers 'this program must be run as root'; no systemd, no published 53, so it lives on a VPS. Installed on DE1 (v0.9.3): dnstt-server/slipstream-server/vaydns-server/ssserver/sshtun-user, dnstm-socks active, ufw 53/udp+tcp open, x-ui/hysteria/vpnsub untouched. Tunnel dns1 (VayDNS+SOCKS, t.localhost1203.de) on 0.0.0.0:53; vaydns-client 0.4.1 querying <de1-ip>:53 directly got egress <de1-ip> through SOCKS, 1 MB in 0.68 s (1.48 MB/s) and 5 MB in 2.16 s (2.31 MB/s, ~18.5 Mbit/s); daily check tools/jobs/dnstm_health.py wired in JOBS. Owner's remaining step: two IONOS records, A ns -> <de1-ip> and NS t -> ns.localhost1203.de (the zone has a wildcard CNAME to the apex, so ns needs an explicit A). Artifacts docs/artifacts/dnstm-2027-01-01/, note docs/notes/dnstm-2027-01-01.md, Persian manual in docs/fa/.",
+      "status": "used",
+      "date": "2027-01-01",
+      "tags": [
+        "vpn",
+        "dns",
+        "networking"
+      ],
+      "stars": 287,
+      "forks": 31,
+      "license": "MIT",
+      "pushed": "2027-01-01",
       "archived": false
     }
   ]

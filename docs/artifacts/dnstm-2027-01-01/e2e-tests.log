@@ -1,0 +1,41 @@
+=== RUN   TestDNSTT_LocalMode
+    dnstt_test.go:30: Generated DNSTT public key: d31f6195cf152faa710572842b7f51bbeefa2140c478cb06de40b20ea05f254d
+    dnstt_test.go:79: DNSTT tunnel established successfully
+--- PASS: TestDNSTT_LocalMode (0.12s)
+=== RUN   TestMultiTunnel_Configuration
+    multi_test.go:135: Multi-tunnel configuration validated successfully
+--- PASS: TestMultiTunnel_Configuration (0.00s)
+=== RUN   TestMultiTunnel_EnabledState
+--- PASS: TestMultiTunnel_EnabledState (0.00s)
+=== RUN   TestMultiTunnel_ModeSwitch
+--- PASS: TestMultiTunnel_ModeSwitch (0.00s)
+=== RUN   TestMultiTunnel_DefaultRoute
+--- PASS: TestMultiTunnel_DefaultRoute (0.00s)
+=== RUN   TestReverseTunnel
+time="2027-01-01 22:47:15" level=info msg="using domain: r.example.com"
+time="2027-01-01 22:47:15" level=info msg="settings: -record-type=txt -dnstt-compat=false -clientid-size=auto -max-qname-len=253 -max-num-labels=0 -rps=0 -rps-per-resolver=700 -idle-timeout=10s -keepalive=2s -open-stream-timeout=30s -max-streams=0 -reconnect-min=1s -reconnect-max=30s -session-check-interval=500ms handshake-timeout=15s -queue-size=512 -kcp-window-size=256 -queue-overflow=drop -udp-workers=100 -udp-timeout=500ms -udp-shared-socket=false -udp-queries-per-socket=50 -udp-accept-errors=false"
+time="2027-01-01 22:47:15" level=info msg="effective MTU 141"
+time="2027-01-01 22:47:15" level=info msg="listening on 127.0.0.1:55187"
+time="2027-01-01 22:47:15" level=info msg="resolver tcp 127.0.0.1:15003 works (1ms)"
+time="2027-01-01 22:47:15" level=info msg="resolver udp 127.0.0.1:15003 works (1ms)"
+time="2027-01-01 22:47:15" level=info msg="session 39e9eac8 ready"
+--- PASS: TestReverseTunnel (0.49s)
+=== RUN   TestSlipstream_LocalMode
+    slipstream_test.go:30: Generated certificate with fingerprint: fd8ac44afcea9d763caaf8705e260779b6e88661db43c28a7c018fd100447954
+    slipstream_test.go:82: Slipstream tunnel established successfully
+    slipstream_test.go:89: SOCKS proxy test passed
+--- PASS: TestSlipstream_LocalMode (0.19s)
+=== RUN   TestSlipstream_WithShadowsocks
+    slipstream_test.go:168: Slipstream + Shadowsocks tunnel established successfully
+    slipstream_test.go:175: SOCKS proxy test passed
+--- PASS: TestSlipstream_WithShadowsocks (0.16s)
+=== RUN   TestVayDNS_LocalMode
+=== RUN   TestVayDNS_LocalMode/native
+=== RUN   TestVayDNS_LocalMode/dnstt-compat
+=== RUN   TestVayDNS_LocalMode/record_type
+--- PASS: TestVayDNS_LocalMode (0.38s)
+    --- PASS: TestVayDNS_LocalMode/native (0.12s)
+    --- PASS: TestVayDNS_LocalMode/dnstt-compat (0.12s)
+    --- PASS: TestVayDNS_LocalMode/record_type (0.13s)
+PASS
+ok  	github.com/net2share/dnstm/tests/e2e	15.122s
