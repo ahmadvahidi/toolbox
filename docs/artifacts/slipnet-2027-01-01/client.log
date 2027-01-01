@@ -1,0 +1,31 @@
+  Using custom DNS: 127.0.0.1:5353
+
+╔══════════════════════════════════════════════════╗
+║          SlipNet CLI  v2.5.3                     ║
+╚══════════════════════════════════════════════════╝
+
+  Profile:    localtest
+  Type:       dnstt
+  Domain:     t.example.com
+  DNS:        127.0.0.1:5353
+              (direct to server, auto-detected)
+  Transport:  udp
+  Auth Mode:  true
+  Public Key: 87f1395f...eb82fb12
+
+  SOCKS5 Proxy: 127.0.0.1:1081
+
+  Connecting...
+
+  Connected! SOCKS5 proxy listening on 127.0.0.1:1081
+
+  Configure your apps to use:
+    SOCKS5 proxy: 127.0.0.1:1081
+
+  Or use with curl:
+    curl --socks5-hostname 127.0.0.1:1081 https://ifconfig.me
+
+  Press Ctrl+C to disconnect.
+
+  Disconnecting...
+  Done.

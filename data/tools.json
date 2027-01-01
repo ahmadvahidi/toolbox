@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "tools": [
     {
       "name": "age",
@@ -223,8 +223,8 @@
         "mcp",
         "harness"
       ],
-      "stars": 333130,
-      "forks": 48454,
+      "stars": 333129,
+      "forks": 48455,
       "license": "MIT",
       "pushed": "2027-01-01",
       "archived": false
@@ -440,7 +440,7 @@
         "llm",
         "local"
       ],
-      "stars": 141572,
+      "stars": 141573,
       "forks": 28279,
       "license": "MIT",
       "pushed": "2027-01-01",
@@ -493,7 +493,7 @@
         "audio",
         "gpu"
       ],
-      "stars": 139322,
+      "stars": 139324,
       "forks": 15628,
       "license": "AGPL-3.0",
       "pushed": "2027-01-01",
@@ -575,7 +575,7 @@
         "video"
       ],
       "stars": 27418,
-      "forks": 2760,
+      "forks": 2761,
       "license": "NOASSERTION",
       "pushed": "2027-01-01",
       "archived": false
@@ -762,7 +762,7 @@
         "templates",
         "content"
       ],
-      "stars": 150261,
+      "stars": 150262,
       "forks": 22235,
       "license": "Apache-2.0",
       "pushed": "2027-01-01",
@@ -903,7 +903,7 @@
         "writing"
       ],
       "stars": 181932,
-      "forks": 22989,
+      "forks": 22990,
       "license": "NOASSERTION",
       "pushed": "2026-12-30",
       "archived": false
@@ -935,7 +935,7 @@
       "what": "94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, plus an MCP route from blockout to engine export.",
       "verdict": "use",
       "verdict_note": "2026-11-17: shipped the 40 s tool-promo built from this repo - ALGORHYTHM youtube NuwRsp-nPRw, Instagram 18159702259524741. Facts re-verified on api.github.com (4,097 stars, MIT, 94 skills, last push 2026-11-06). Blender is not installed here, so the piece is a format-and-facts review, not a hands-on test.",
-      "stars": 10656,
+      "stars": 10657,
       "license": "MIT",
       "pushed": "2026-12-29",
       "tags": [
@@ -1178,8 +1178,8 @@
         "motion",
         "html"
       ],
-      "stars": 118196,
-      "forks": 11619,
+      "stars": 118199,
+      "forks": 11620,
       "license": "Apache-2.0",
       "pushed": "2027-01-01",
       "archived": false
@@ -1215,7 +1215,7 @@
         "asr",
         "transcription"
       ],
-      "stars": 117265,
+      "stars": 117268,
       "forks": 14287,
       "license": "MIT",
       "pushed": "2026-08-31",
@@ -1233,7 +1233,7 @@
         "download",
         "media"
       ],
-      "stars": 220113,
+      "stars": 220115,
       "forks": 19520,
       "license": "Unlicense",
       "pushed": "2026-12-26",
@@ -1327,7 +1327,7 @@
         "skills",
         "3d"
       ],
-      "stars": 5965,
+      "stars": 5966,
       "forks": 720,
       "license": "MIT",
       "pushed": "2026-12-23",
@@ -1588,7 +1588,7 @@
         "video",
         "core"
       ],
-      "stars": 71513,
+      "stars": 71515,
       "forks": 15394,
       "license": "NOASSERTION",
       "pushed": "2027-01-01",
@@ -2017,7 +2017,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 123855,
+      "stars": 123856,
       "forks": 37718,
       "license": "MIT",
       "pushed": "2027-01-01",
@@ -2085,7 +2085,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 104145,
+      "stars": 104146,
       "forks": 7428,
       "license": "Apache-2.0",
       "pushed": "2027-01-01",
@@ -2355,7 +2355,7 @@
         "codex",
         "devtools"
       ],
-      "stars": 13442,
+      "stars": 13444,
       "forks": 747,
       "license": "MIT",
       "pushed": "2027-01-01",
@@ -2367,8 +2367,8 @@
       "what": "244 pixel-art effects, each one a small piece of code; palette/mirror/reseed options and an act system for character moves",
       "verdict": "use",
       "why": "Ran on this CPU box 2026-12-04: campfire 90 frames in 0.85 s, check.mjs clean, --sheet gave a 1280x1152 Aseprite sheet, montage 12 effects to 1182x744 H.264 in 4.1 s; MIT, no install step, Node only. Reels DgTtfWuB5-a and DfSZuNNoIpN.",
-      "stars": 14788,
-      "forks": 1843,
+      "stars": 14789,
+      "forks": 1844,
       "license": "MIT",
       "pushed": "2026-11-13",
       "archived": false
@@ -2840,7 +2840,7 @@
       "tags": [
         "intake"
       ],
-      "stars": 3231,
+      "stars": 3232,
       "forks": 463,
       "license": "Apache-2.0",
       "pushed": "2027-01-01",
@@ -2976,8 +2976,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 223828,
-      "forks": 13388,
+      "stars": 223835,
+      "forks": 13390,
       "license": "MIT",
       "pushed": "2026-12-14",
       "archived": false
@@ -2993,8 +2993,8 @@
       "tags": [
         "intake"
       ],
-      "stars": 150327,
-      "forks": 15869,
+      "stars": 150329,
+      "forks": 15870,
       "license": "MIT",
       "pushed": "2026-12-21",
       "archived": false
@@ -3085,7 +3085,7 @@
         "video"
       ],
       "stars": 43655,
-      "forks": 3366,
+      "forks": 3367,
       "license": "MIT",
       "pushed": "2026-12-29",
       "archived": false
@@ -3105,7 +3105,7 @@
         "video",
         "game"
       ],
-      "stars": 4114,
+      "stars": 4115,
       "forks": 327,
       "license": "MIT",
       "pushed": "2026-12-27",
@@ -3125,7 +3125,7 @@
         "mcp",
         "agent-tool"
       ],
-      "stars": 7541,
+      "stars": 7542,
       "forks": 967,
       "license": "Apache-2.0",
       "pushed": "2026-12-28",
@@ -3247,7 +3247,7 @@
         "render",
         "styles"
       ],
-      "stars": 3507,
+      "stars": 3508,
       "forks": 502,
       "license": "MIT",
       "pushed": "2026-12-20",
@@ -3331,7 +3331,7 @@
         "agentskills"
       ],
       "why": "The Code Engine ran without a paid video model. b5-causal-interruption rendered 300 frames to a 10.0 s 1920x1080 H.264 clip (565,617 bytes). A second bundled example, b5-mei-event-relay, rendered 341 frames to 11.367 s 1920x1080 H.264 (409,686 bytes) in 4.67 s. Skill is installed and tools/jobs/stickman_director.py alternates both examples. These stage demos are silent, so narration/music must be added separately. Model Engine paths through Google Flow or paid providers were not exercised. The reel card claimed 15,302 stars; live API showed 11,446 at this read, so the card is not a current count.",
-      "stars": 16076,
+      "stars": 16077,
       "forks": 2630,
       "license": "MIT",
       "pushed": "2026-12-31",
@@ -3458,8 +3458,8 @@
         "design-system",
         "agent-skill"
       ],
-      "stars": 177945,
-      "forks": 18368,
+      "stars": 177948,
+      "forks": 18369,
       "license": "MIT",
       "pushed": "2027-01-01",
       "archived": false
@@ -3500,8 +3500,8 @@
         "accessibility",
         "agent-skill"
       ],
-      "stars": 135096,
-      "forks": 8287,
+      "stars": 135097,
+      "forks": 8288,
       "license": "Apache-2.0",
       "pushed": "2027-01-01",
       "archived": false
@@ -4190,23 +4190,6 @@
       "archived": false
     },
     {
-      "name": "SlipNet",
-      "repo": "anonvector/SlipNet",
-      "what": "DNS-tunnel VPN client (Android Jetpack Compose + Go CLI). Built the CLI from source with Go 1.27.5 and ran real loopback tunnels for all three CLI protocols: dnstt-server / noizdns-server / vaydns-server -> local SOCKS5; 1 MB through each tunnel matched sha256 (16.8 / 18.6 / 17.0 MB/s loopback, not internet) and gstatic generate_204 returned 204; killing the server broke curl (http=000). Build quirks: cli/resolvers.txt missing, vaydns submodule needs --force, dnstt-mobile is private. CLI has DNSTT, NoizDNS, VayDNS, SSH, SOCKS5, VLESS, DoH + scanner, but NOT Slipstream/Soar/Naive/Tor (Android only). Needs root VPS with UDP/53 + NS delegation. Lab: workspace/slipnet-lab.",
-      "verdict": "consider",
-      "why": "DNS-tunnel VPN client (Android Jetpack Compose + Go CLI). Built the CLI from source with Go 1.27.5 and ran real loopback tunnels for all three CLI protocols: dnstt-server / noizdns-server / vaydns-server -> local SOCKS5; 1 MB through each tunnel matched sha256 (16.8 / 18.6 / 17.0 MB/s loopback, not internet) and gstatic generate_204 returned 204; killing the server broke curl (http=000). Build quirks: cli/resolvers.txt missing, vaydns submodule needs --force, dnstt-mobile is private. CLI has DNSTT, NoizDNS, VayDNS, SSH, SOCKS5, VLESS, DoH + scanner, but NOT Slipstream/Soar/Naive/Tor (Android only). Needs root VPS with UDP/53 + NS delegation. Lab: workspace/slipnet-lab.",
-      "status": "checked",
-      "date": "2027-01-01",
-      "tags": [
-        "intake"
-      ],
-      "stars": 1652,
-      "forks": 162,
-      "license": "AGPL-3.0",
-      "pushed": "2026-11-03",
-      "archived": false
-    },
-    {
       "name": "dnstm",
       "repo": "net2share/dnstm",
       "what": "DNS tunnel manager for Linux: installs and runs VayDNS/DNSTT/Slipstream tunnels on :53 with SOCKS/SSH/Shadowsocks backends, keys, firewall and systemd",
@@ -4223,6 +4206,26 @@
       "forks": 31,
       "license": "MIT",
       "pushed": "2027-01-01",
+      "archived": false
+    },
+    {
+      "name": "SlipNet",
+      "repo": "anonvector/SlipNet",
+      "what": "Android VPN client + Go CLI for DNS tunnelling (DNSTT, NoizDNS, VayDNS, Soar; Slipstream/Naive/Tor in the app only) with a built-in DNS resolver scanner and a Persian user guide; server side is SlipGate",
+      "verdict": "consider",
+      "why": "Run 2027-01-01 on this box: CLI v2.5.3 (Windows exe 11,692,032 B sha256 cfac92a6...a912; Linux bin 2,967,336 B) works against OUR live DE1 tunnel - dnstm v0.9.3 dns1 (VayDNS+SOCKS, t.localhost1203.de, direct at DE1:53): slipnet:// profile built in app field order, curl via its SOCKS5 -> api.ipify.org = 94.176.237.174 (DE1 egress), example.com 577 B HTTP 200 in 0.52 s, 512 KB in 1.26 s (415 KB/s ~3.3 Mbit/s). Local loopback DNSTT run against SlipGate v1.6.8 dnstt-server: ifconfig.me 200, example.com 0.19 s; scanner scored 127.0.0.1 5/6 (NS->A missing, no delegation). v2.5.6 release ships APKs only, last CLI binaries are v2.5.3 (no Go needed). CLI supports dnstt/noizdns/vaydns/ssh/socks5/vless/doh and REFUSES slipstream, naive, tor (Android-only). Persian guide docs/SlipNet_User_Guide_FA.pdf, 18 pages, 559 KB. Decision left: adopt the Android app (+ this CLI) as the user-side client for the DNS fallback; real use from Iran still waits on the IONOS NS records for t.localhost1203.de. Artifact: docs/artifacts/slipnet-2027-01-01/ (results.md, scripts, logs).",
+      "date": "2027-01-01",
+      "tags": [
+        "network",
+        "vpn",
+        "censorship",
+        "cli",
+        "android"
+      ],
+      "stars": 1652,
+      "forks": 162,
+      "license": "AGPL-3.0",
+      "pushed": "2026-11-03",
       "archived": false
     }
   ]

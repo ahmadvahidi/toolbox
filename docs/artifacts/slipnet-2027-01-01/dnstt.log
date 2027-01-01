@@ -1,0 +1,16 @@
+2027/01/01 22:51:22 listening on 127.0.0.1:5353
+2027/01/01 22:51:22 pubkey 87f1395f59fb92fd2aa51db54613c6368f16a4115a1ecae1c43c93b4eb82fb12
+2027/01/01 22:51:22 effective MTU 932
+2027/01/01 22:51:24 NXDOMAIN: not authoritative for 9hl6car9.example.com
+2027/01/01 22:51:24 NXDOMAIN: not authoritative for uyvn03x77ifd.invalid
+2027/01/01 22:51:24 NXDOMAIN: not authoritative for example.com
+2027/01/01 22:51:24 NXDOMAIN: not authoritative for hkgs9ot0.example.com
+2027/01/01 22:51:24 FORMERR: requester payload size 512 is too small (minimum 1232)
+2027/01/01 22:51:24 NXDOMAIN: not authoritative for 8746ex9fyw4w.invalid
+2027/01/01 22:51:24 NXDOMAIN: not authoritative for zlrcnsyz.example.com
+2027/01/01 22:51:24 NXDOMAIN: not authoritative for huivjeaf.example.com
+2027/01/01 22:51:24 NXDOMAIN: not authoritative for mygfrk4i1sur.invalid
+2027/01/01 22:51:24 NXDOMAIN: not authoritative for 5gck27kc.example.com
+2027/01/01 22:51:44 caught signal "terminated", exiting
+2027/01/01 22:51:44 recvLoop: read udp 127.0.0.1:5353: use of closed network connection
+2027/01/01 22:51:44 acceptSessions: io: read/write on closed pipe

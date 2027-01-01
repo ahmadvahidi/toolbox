@@ -1,0 +1,32 @@
+  Using custom DNS: 94.176.237.174:53
+
+╔══════════════════════════════════════════════════╗
+║          SlipNet CLI  v2.5.3                     ║
+╚══════════════════════════════════════════════════╝
+
+  Profile:    dns1-de1
+  Type:       vaydns
+  Domain:     t.localhost1203.de
+  DNS:        94.176.237.174:53
+  Transport:  udp
+  Auth Mode:  false
+  Public Key: 7661db13...da8b404c
+
+  SOCKS5 Proxy: 127.0.0.1:1081
+
+  Connecting...
+  SOCKS5 Auth: enabled (injected automatically)
+
+  Connected! SOCKS5 proxy listening on 127.0.0.1:1081
+
+  Configure your apps to use:
+    SOCKS5 proxy: 127.0.0.1:1081
+
+  Or use with curl:
+    curl --socks5-hostname 127.0.0.1:1081 https://ifconfig.me
+
+  Press Ctrl+C to disconnect.
+
+  Disconnecting...
+  Done.
+time="2027-01-02T00:01:58+01:00" level=error msg="recvLoop: read udp [::]:58873: use of closed network connection"
